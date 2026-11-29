@@ -1,7 +1,7 @@
 {
   "revenue": {
     "kind": "revenue",
-    "ts": "2026-11-29T14:29:13",
+    "ts": "2026-11-29T20:25:03",
     "fetch": "latest 2026-10 rows 1989 high12 0 changed False\n",
     "status": "nochange"
   },
@@ -19,9 +19,9 @@
   },
   "material": {
     "kind": "material",
-    "ts": "2026-11-29T17:15:01",
-    "fetch": "no change 830\n",
-    "status": "nochange"
+    "ts": "2026-11-29T21:15:03",
+    "fetch": "wrote 834 details 2 days 8\n",
+    "status": "pushed"
   },
   "dbupdate": {
     "kind": "dbupdate",
