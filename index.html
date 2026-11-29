@@ -249,7 +249,7 @@
     <h1 class="logo">旺來<small>台股情報站</small></h1>
     <div class="head-right">
       <div style="display:flex;gap:10px;align-items:center;">
-        <div class="stamp" id="updated">2026/11/29（週日）收盤場次</div>
+        <div class="stamp" id="updated">2026/11/29（週日）盤後場次</div>
         <div class="setwrap">
           <button class="setbtn" id="setbtn" title="顯示設定" aria-label="顯示設定"><svg class="wl-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg>設定</button>
           <div class="setpanel" id="setpanel">
@@ -294,7 +294,7 @@
   <!-- ===== /WL:FEATURE ===== -->
 
   <!-- ===== DATA:MARKET ===== -->
-  <h2 id="mkt">大盤速覽<span class="muted" style="font-size:.75rem;letter-spacing:0;">（11/29 收盤場．週日休市；加權、成交值、融資餘額、大盤融資維持率、信用風險戶數皆為證交所 11/27 官方值；費城半導體為 11/27 美股收盤）</span></h2>
+  <h2 id="mkt">大盤速覽<span class="muted" style="font-size:.75rem;letter-spacing:0;">（11/29 盤後場．週日休市；加權、成交值、融資餘額、大盤融資維持率、信用風險戶數皆為證交所 11/27 官方值；費城半導體為 11/27 美股收盤）</span></h2>
   <div class="mkt">
     <div class="m"><div class="lbl">加權指數</div><div class="val">39,308.08</div><div class="chg up">+156.27（+0.40%）（11/27）</div></div>
     <div class="m"><div class="lbl">成交值（上市）</div><div class="val">6,947 億</div><div class="chg down">較前日 -17.8%（11/27）</div></div>
@@ -391,7 +391,35 @@
   </div>
 <!-- ===== /DATA:PREOPEN ===== -->
   <!-- ===== DATA:FOCUS_NEWS ===== -->
-  <h2 id="focus">今日焦點<span class="muted" style="font-size:.75rem;letter-spacing:0;">（11/29 收盤場．週日休市．依時間由新到舊．共 20 則）</span></h2>
+  <h2 id="focus">今日焦點<span class="muted" style="font-size:.75rem;letter-spacing:0;">（11/29 盤後場．週日休市．依時間由新到舊．共 20 則）</span></h2>
+  <div class="card">
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">11/29 17:40</span>台股年線附近震盪 永豐投顧：本週區間看 36,000～40,000 點、關鍵在外資何時歸隊 <a class="ref" href="#src-4700">[4700]</a></div>
+    <div class="news-body">經濟日報：永豐投顧指 10 月證券劃撥餘額單月減逾 5,000 億元、為有統計以來最大減幅，外資賣超止穩、新台幣止貶才有資金回流基礎；本週留意黃仁勳 12/1 眾院閉門訪談、12/2 輝達法務長訪談，以及 Marvell、Credo、Salesforce 財報指引。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">國際</span><span class="ntime">11/29 17:21</span>美國聯合富達銀行遭接管 2 年多來最大宗銀行倒閉案 <a class="ref" href="#src-4701">[4701]</a></div>
+    <div class="news-body">經濟日報引述中央社外電：資產約 59 億美元、22 家分行的聯合富達銀行 11/27 遭美國通貨監理局關閉，存款與資產由第一市民銀行承接，分行最晚 11/30 以新名義營業；FDIC 估存款保險基金支出 18.3 億美元。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">國際</span><span class="ntime">11/29 16:58</span>升息預期、長債殖利率居高不下 AI 行情還能走多遠？ <a class="ref" href="#src-4702">[4702]</a></div>
+    <div class="news-body">經濟日報評析：利率與長天期美債殖利率維持高檔，AI 科技股評價承受壓力，後續焦點在企業獲利能否支撐估值。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">11/29 16:47</span>主動式 ETF 上週加碼前十名金融占六檔 長榮航(2618) 獲 12,780 張居冠 <a class="ref" href="#src-4703">[4703]</a></div>
+    <div class="news-body">經濟日報：上週台股反彈 3,274 點，主動式 ETF 加碼前十名中金融股占六檔，長榮航(2618) 12,780 張第一、國泰金(2882) 12,666 張次之，中信金(2891) 第三。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">產業</span><span class="ntime">11/29 15:30</span>台積電(2330) 展示 AI 設計套件 A14 布局布線可由 AI 輔助 <a class="ref" href="#src-4704">[4704]</a></div>
+    <div class="news-body">鉅亨網轉載優分析：台積電 11/24 慕尼黑 OIP 研討會展示 AI 設計套件（ADK），讓 AI 代理程式搭配既有 EDA 工具產生 1.4 奈米級 A14 製程布局布線參考流程；A14 預計 2027 年試產、2028 年量產。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">個股</span><span class="ntime">11/29 15:16</span>和碩(4938) 10 月營收優於市場預期 法人估今年 EPS 約 6.3 元 <a class="ref" href="#src-4705">[4705]</a></div>
+    <div class="news-body">經濟日報：和碩 10 月營收表現優於市場預期，法人預估今年每股純益約 6.3 元。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">11/29 14:40</span>經濟日報周末精選：選後市場回歸基本面 專家多數不看空 <a class="ref" href="#src-4706">[4706]</a></div>
+    <div class="news-body">經濟日報彙整周末重點報導：多數專家認為選舉變數消除後，台股焦點回到企業基本面與國際股市表現。</div>
+  </div>
   <div class="card">
     <div class="news-title"><span class="cat">時事</span><span class="ntime">11/29 13:19</span>廢除非核家園公投逾 743 萬人支持 彭博：晶片重鎮台灣迎核能政策轉折 <a class="ref" href="#src-4690">[4690]</a></div>
     <div class="news-body">聯合新聞網引述彭博：與九合一同日舉行的核電公投同意票逾 743 萬，外媒關注半導體用電需求龐大的台灣能源政策方向轉變，後續法規與執行方式待觀察。</div>
@@ -399,6 +427,10 @@
   <div class="card">
     <div class="news-title"><span class="cat">時事</span><span class="ntime">11/29 12:06</span>選後北京重申統一立場 陸委會：應尊重台灣人民選擇 <a class="ref" href="#src-4691">[4691]</a></div>
     <div class="news-body">鉅亨網：民進黨地方執政縣市數翻倍，國台辦稱結果不改兩岸關係方向；陸委會促北京在不設前提、平等基礎上與民選政府對話，外界焦點轉向 2028 年大選。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">11/29 11:59</span>安聯投信：台股進入震盪築底 本週緊盯 MSCI、非農與外資三關鍵 <a class="ref" href="#src-4707">[4707]</a></div>
+    <div class="news-body">鉅亨網：安聯投信蕭惠中指急跌強彈後資金分化、權值股撐盤、中小型股修正；本週聚焦 MSCI 季度調整、美國非農就業與聯準會 12 月利率預期，並觀察指數能否站穩年線，提醒大幅反彈後避免追高。</div>
   </div>
   <div class="card">
     <div class="news-title"><span class="cat">產業</span><span class="ntime">11/29 11:20</span>2027 台股新戰場：ASIC 出貨看增、電源散熱與 CCL 規格升級 <a class="ref" href="#src-4692">[4692]</a></div>
@@ -416,6 +448,11 @@
     <div class="news-title"><span class="cat">國際</span><span class="ntime">11/29 10:10</span>輝達豪擲千億美元建構「AI 永動機」 擔保曝險達 1,180 億美元 <a class="ref" href="#src-4695">[4695]</a></div>
     <div class="news-body">自由財經：輝達股權投資達 990 億美元、另有 250 億美元承諾，各項擔保最高總曝險 1,180 億美元（含 SB Energy 俄亥俄資料中心 1,050 億美元），報導指供應商與投資者角色交疊，客戶營運與信用風險隨之升溫。</div>
   </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">11/29 09:49</span>中央社：投顧看選後台股 聚焦黃仁勳聽證會與美國利率決策 <a class="ref" href="#src-4708">[4708]</a></div>
+    <div class="news-body">兆豐國際投顧黃國偉認為 AI 算力仍供不應求，出口管制僅使供需缺口縮小；萬寶投顧王榮旭估行情轉折點可能落在 12 月中旬，反彈第一階段先看站回 4 萬點；台指期 11/27 盤後收 39,153 點。</div>
+  </div>
+  <details class="more"><summary>▾ 更多焦點（再看 5 則）</summary>
   <div class="card">
     <div class="news-title"><span class="cat">台股</span><span class="ntime">11/29 09:23</span>近十年台股 12 月八度收紅 主動式 ETF 本波反彈平均 13.38% <a class="ref" href="#src-4696">[4696]</a></div>
     <div class="news-body">經濟日報：2016～2025 年台股 12 月有 8 年上漲、平均漲 2.18%；CMoney 統計 11/19～25 低點至 11/27，主動式台股 ETF 平均反彈 13.38%、被動式 8.40%；野村投信提醒仍需留意政策不確定性與外資動向。</div>
@@ -435,43 +472,6 @@
   <div class="card">
     <div class="news-title"><span class="cat">個股</span><span class="ntime">11/29 03:12</span>17 檔勝選受惠股慶功 台積電(2330)、世芯-KY(3661) 等搭上市政題材 <a class="ref" href="#src-4665">[4665]</a></div>
     <div class="news-body">經濟日報整理 17 檔與各縣市當選人市政規劃相關的題材股，包含台積電(2330)、世芯-KY(3661) 等。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">11/29 03:07</span>五大投顧負責人：選後回歸基本面 11/30 開盤短多主導 <a class="ref" href="#src-4666">[4666]</a></div>
-    <div class="news-body">經濟日報：統一、兆豐、富邦、永豐、台新投顧負責人認為選舉變數消弭，選後看基本面與國際股市；並提及 12 月歷年上漲機率高、各公司本週公布 11 月營收，也提醒避免槓桿與擴張信用。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">11/29 03:04</span>歷史經驗：過去三屆九合一選後一週台股皆上漲 <a class="ref" href="#src-4667">[4667]</a></div>
-    <div class="news-body">經濟日報：統計 2014、2018、2022 年九合一選後一週上漲機率 100%、一個月逾六成；法人提醒留意 12 月初黃仁勳國會約談與聯準會利率決策。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">11/29 03:00</span>近 11 次縣市長選後 1～60 日勝率皆逾 6 成 MSCI 11/30 尾盤生效 <a class="ref" href="#src-4668">[4668]</a></div>
-    <div class="news-body">工商時報：選後 1、3、5、10、20、60 日平均漲幅 0.49%～5.66%；富邦投顧陳奕光指 MSCI 調整被動買盤將於 11/30 13:25～13:30 尾盤集合競價湧現，第一金投顧黃詣庭預期本週先挑戰年線。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">個股</span><span class="ntime">11/29 03:00</span>選後拚經濟 15 檔政策概念股 投信周買超逾 2 千張 <a class="ref" href="#src-4669">[4669]</a></div>
-    <div class="news-body">工商時報：以投信周買超逾 2 千張且前三季 EPS 創高篩選，包括光寶科(2301)、台積電(2330)、群聯(8299)、貿聯-KY(3665)、金像電(2368)、文曄(3036)、智邦(2345)、台達電(2308)、奇鋐(3017)、緯創(3231)、台光電(2383) 等。</div>
-  </div>
-  <details class="more"><summary>▾ 更多焦點（再看 5 則）</summary>
-  <div class="card">
-    <div class="news-title"><span class="cat">美股</span><span class="ntime">11/29 03:00</span>AI 股領軍 美股四大指數周線齊紅 費半周漲 9.3% <a class="ref" href="#src-4670">[4670]</a></div>
-    <div class="news-body">工商時報：11/27 費半收 9,186.71 點（+4.7%）、那指 24,129.50 點、道瓊 50,774.94 點；台積電 ADR 漲 3.2%。下週焦點為 12/4 美國 11 月非農（預期新增 9 萬人）、黃仁勳 12/1 與 12/3 國會會議，以及 Marvell 等財報。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">時事</span><span class="ntime">11/29 02:58</span>九合一選舉：藍守北北基桃 綠翻轉台中 執政黨拿下 10 縣市 <a class="ref" href="#src-4671">[4671]</a></div>
-    <div class="news-body">經濟日報：國民黨拿下 11 縣市、較上屆減 3 席；民進黨 10 縣市、增 5 席；無黨籍高虹安連任新竹市。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">時事</span><span class="ntime">11/29 02:47</span>賴政府備戰 2028 內閣動向四大劇本 最快農曆年前後調整 <a class="ref" href="#src-4672">[4672]</a></div>
-    <div class="news-body">經濟日報：選後內閣是否改組受關注，外界列出行政院長續留或由陳其邁、潘孟安、鄭麗君等人組閣等選項。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">產業</span><span class="ntime">11/29 02:10</span>美光目標價遭大幅下修 記憶體明年價格走勢受關注 <a class="ref" href="#src-4673">[4673]</a></div>
-    <div class="news-body">三立新聞網：報導聚焦外資下修美光目標價與記憶體 2027 年價格可能轉弱的討論。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">11/29 02:00</span>分析師周代運：選後半導體與地方建設、民生傳產兩族群受關注 <a class="ref" href="#src-4674">[4674]</a></div>
-    <div class="news-body">三立新聞網：周代運認為選後觀望資金回流，點名台積電(2330)、聯發科(2454) 與營建、水泥、觀光、零售等族群，並提醒高位階缺乏業績支撐的題材股風險。</div>
   </div>
   </details>
 <!-- ===== /DATA:FOCUS_NEWS ===== -->
@@ -547,6 +547,15 @@
   <details class="srcbox">
   <summary>📎 點開查看本日全部引用來源</summary>
   <ol class="srcs">
+    <li id="src-4700"><a href="https://money.udn.com/money/story/5607/9909337" target="_blank" rel="noopener">經濟日報｜台股持續年線上下震盪 法人：看外資何時歸隊（11/29 17:40）</a></li>
+    <li id="src-4701"><a href="https://money.udn.com/money/story/5599/9909308" target="_blank" rel="noopener">經濟日報（中央社）｜美國2年多來最大宗銀行倒閉案 聯合富達銀行遭接管（11/29 17:21）</a></li>
+    <li id="src-4702"><a href="https://money.udn.com/money/story/5607/9909287" target="_blank" rel="noopener">經濟日報｜升息、長債殖利率居高不下 AI 行情還能走多遠？（11/29 16:58）</a></li>
+    <li id="src-4703"><a href="https://money.udn.com/money/story/5607/9909280" target="_blank" rel="noopener">經濟日報｜主動式 ETF 上周加碼 TOP10 金融高達六檔 這檔獲1.2萬張加碼最多（11/29 16:47）</a></li>
+    <li id="src-4704"><a href="https://news.cnyes.com/news/id/6674827" target="_blank" rel="noopener">鉅亨網（優分析）｜台積電展示AI設計套件A14布局布線可由AI輔助（11/29 15:30）</a></li>
+    <li id="src-4705"><a href="https://money.udn.com/money/story/5710/9909189" target="_blank" rel="noopener">經濟日報｜和碩10月營收優於市場預期 法人估今年 EPS 為6.3元（11/29 15:16）</a></li>
+    <li id="src-4706"><a href="https://money.udn.com/money/story/5607/9909155" target="_blank" rel="noopener">經濟日報｜周末精選／選舉完了台股還會漲？專家普遍不看空...市場回歸基本面（11/29 14:40）</a></li>
+    <li id="src-4707"><a href="https://news.cnyes.com/news/id/6674738" target="_blank" rel="noopener">鉅亨網｜台股大怒神後進入築底期 緊盯MSCI、非農、外資動向三大關鍵（11/29 11:59）</a></li>
+    <li id="src-4708"><a href="https://news.cts.com.tw/cna/money/202611/202611293106449.html" target="_blank" rel="noopener">中央社（華視新聞網）｜台股選後動向 投顧：聚焦黃仁勳聽證會、美利率決策（11/29 09:49）</a></li>
     <li id="src-4690"><a href="https://udn.com/news/story/125076/9909045" target="_blank" rel="noopener">聯合新聞網｜廢除非核家園公投743萬人力挺！彭博：晶片重鎮台灣迎核能政策轉折（11/29 13:19）</a></li>
     <li id="src-4691"><a href="https://news.cnyes.com/news/id/6674743" target="_blank" rel="noopener">鉅亨網｜民進黨九合一選舉掌握縣市數翻倍、陸重申統一立場！陸委會：應尊重台灣人民選擇（11/29 12:06）</a></li>
     <li id="src-4692"><a href="https://ec.ltn.com.tw/article/breakingnews/5657042" target="_blank" rel="noopener">自由財經｜2027台股新戰場：ASIC出貨看增、電源散熱迎升級（11/29 11:20）</a></li>
@@ -558,15 +567,6 @@
     <li id="src-4663"><a href="https://tw.news.yahoo.com/11%E6%9C%88%E5%A4%96%E8%B3%87%E8%B3%A3%E7%A0%B4%E5%85%86-ai%E4%BC%B0%E5%80%BC%E5%82%B7%E5%8F%B0%E8%82%A1-201000509.html" target="_blank" rel="noopener">Yahoo新聞｜11月外資賣破兆 AI估值傷台股（11/29 04:10）</a></li>
     <li id="src-4664"><a href="https://money.udn.com/money/story/5607/9908592" target="_blank" rel="noopener">經濟日報｜11月29日 五件財經大事搶先看（11/29 04:01）</a></li>
     <li id="src-4665"><a href="https://money.udn.com/money/story/5607/9908410" target="_blank" rel="noopener">經濟日報｜17檔勝選受惠股慶功 台積、世芯等搭上市政題材吸引目光（11/29 03:12）</a></li>
-    <li id="src-4666"><a href="https://money.udn.com/money/story/5607/9908324" target="_blank" rel="noopener">經濟日報｜選後拚台股 五大名師看好回歸基本面 短多主導明日盤勢（11/29 03:07）</a></li>
-    <li id="src-4667"><a href="https://money.udn.com/money/story/5607/9908307" target="_blank" rel="noopener">經濟日報｜歷史經驗…選後上漲機率高（11/29 03:04）</a></li>
-    <li id="src-4668"><a href="https://www.ctee.com.tw/news/20261129700049-439901" target="_blank" rel="noopener">工商時報｜2026九合一選舉》台股選後勝率逾6成 先戰年線（11/29 03:00）</a></li>
-    <li id="src-4669"><a href="https://www.ctee.com.tw/news/20261129700036-439901" target="_blank" rel="noopener">工商時報｜2026九合一選舉》選後拚經濟 15檔政策沾光股扮急先鋒（11/29 03:00）</a></li>
-    <li id="src-4670"><a href="https://www.ctee.com.tw/news/20261129700092-439901" target="_blank" rel="noopener">工商時報｜AI股領軍 美股強勢反攻（11/29 03:00）</a></li>
-    <li id="src-4671"><a href="https://money.udn.com/money/story/7307/9908413" target="_blank" rel="noopener">經濟日報｜九合一選舉「藍」保北北桃 「綠」翻轉台中 執政黨地方版圖擴大（11/29 02:58）</a></li>
-    <li id="src-4672"><a href="https://money.udn.com/money/story/7307/9908402" target="_blank" rel="noopener">經濟日報｜賴政府備戰2028年 內閣新動向有四大劇本 最快農曆年前後有動作（11/29 02:47）</a></li>
-    <li id="src-4673"><a href="https://www.setn.com/news/1945446" target="_blank" rel="noopener">三立新聞網｜美光目標價腰斬！記憶體明年跌價？（11/29 02:10）</a></li>
-    <li id="src-4674"><a href="https://www.setn.com/news/1946564" target="_blank" rel="noopener">三立新聞網｜選後台股行情來了？專家點名「2大補漲族群」：週一到週三找低點（11/29 02:00）</a></li>
     <li id="src-4698"><a href="https://news.cnyes.com/news/id/6674424" target="_blank" rel="noopener">鉅亨網｜野村重申「這幾檔」台股「買入」評級！看好2027年AI伺服器市場、上調營收預估（11/28 17:10）</a></li>
     <li id="src-4699"><a href="https://news.tvbs.com.tw/money/4057555" target="_blank" rel="noopener">TVBS新聞網｜搶單大贏家！銅箔基板廠台光電通吃AI大單　大摩目標價喊8800元（11/28 16:01）</a></li>
     <li id="src-4679"><a href="https://news.cnyes.com/news/id/6674396" target="_blank" rel="noopener">鉅亨網｜瑞銀稱美國出口管制衝擊有限！看好AI晶片供應鏈：台積電、鴻海等6檔獲買進評級（11/28 18:10）</a></li>
@@ -575,7 +575,7 @@
     <li id="src-4582"><a href="https://tw.stock.yahoo.com/news/339%E5%85%83%E8%B2%B7%E9%80%B2%E5%9C%8B%E5%B7%A8%E4%B8%8D%E5%86%8D%E6%82%B2%E5%8A%87-ai%E7%87%9F%E6%94%B6%E5%8D%A0%E6%AF%94%E8%A1%9D20-%E5%A4%96%E8%B3%87%E6%9C%80%E6%96%B0%E7%9B%AE%E6%A8%99%E5%83%B9-%E5%90%8C%E6%A5%AD%E6%B0%B4%E6%BA%96-%E9%82%84%E6%9C%89195-223730483.html" target="_blank" rel="noopener">Yahoo股市（旺得富理財網）｜339元買進國巨不再悲劇？AI營收占比衝20％ 外資最新目標價「同業水準」：還有195％上漲空間（11/26 14:37）</a></li>
     <li id="src-4103"><a href="https://www.chinatimes.com/realtimenews/20261125002796-260410" target="_blank" rel="noopener">中時新聞網（時報資訊）｜《電零組》嘉澤明年營收加速成長 外資喊買目標價2500元（11/25 13:30）</a></li>
     <li id="src-4115"><a href="https://www.chinatimes.com/realtimenews/20261125001809-260410" target="_blank" rel="noopener">中時新聞網（時報資訊）｜《電零組》台光電明年續拚全產全銷 外資喊目標價8800元（11/25 09:59）</a></li>
-    <li id="src-4613">臺灣證券交易所官方數據（旺來資料分支 data/market latest.json 11/28 07:27 版，11/29 收盤場覆核無新交易日；11/28、11/29 週末休市）：加權指數 39,308.08（+156.27，+0.40%）、成交值 6,947 億元（較前日 -17.8%）；融資餘額 4,301.7 億元（單日 -43.1 億）、大盤融資維持率 158.41%（較前日 -1.26）、信用風險戶數 19 戶（維持率不足 13／追繳 3／處分 3，較前日 -13 戶），皆為 11/27；費城半導體 11/27 美股收盤 9,186.71（+4.69%，中央社 11/28 04:02 報導）</li>
+    <li id="src-4613">臺灣證券交易所官方數據（旺來資料分支 data/market latest.json 11/28 07:27 版，11/29 盤後場覆核無新交易日；11/28、11/29 週末休市）：加權指數 39,308.08（+156.27，+0.40%）、成交值 6,947 億元（較前日 -17.8%）；融資餘額 4,301.7 億元（單日 -43.1 億）、大盤融資維持率 158.41%（較前日 -1.26）、信用風險戶數 19 戶（維持率不足 13／追繳 3／處分 3，較前日 -13 戶），皆為 11/27；費城半導體 11/27 美股收盤 9,186.71（+4.69%，中央社 11/28 04:02 報導）</li>
     <li id="src-4614">臺灣證券交易所 每日收盤行情 MI_INDEX（自動擷取，資料日 11/27）</li>
 </ol>
   </details>
