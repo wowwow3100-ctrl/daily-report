@@ -1,73 +1,67 @@
 {
- "updated": "2026-12-01 06:42",
- "date": "2026-12-01",
- "label": "12/01 06:42",
+ "updated": "2026-12-02 06:41",
+ "date": "2026-12-02",
+ "label": "12/02 06:41",
  "items": [
   {
    "cat": "美股",
-   "title": "〈美股盤後〉AI股強彈難救11月！費半漲近3%、Anthropic飆近16%",
-   "url": "https://news.cnyes.com/news/id/6676331",
+   "title": "〈美股盤後〉AI交易熱再起 標普、那指12月開紅盤 輝達等晶片股續反彈",
+   "url": "https://news.cnyes.com/news/id/6677098",
    "src": "鉅亨網"
   },
   {
    "cat": "美股",
-   "title": "希捷重挫49%後反彈9% 硬碟供應短缺料延續至2028年",
-   "url": "https://news.cnyes.com/news/id/6676350",
-   "src": "鉅亨網"
-  },
-  {
-   "cat": "ADR",
-   "title": "11/30台積電等6家ADR收盤報價簡訊",
-   "url": "https://m.esunsec.com.tw/news/instant-detail.aspx?id=%7B695BC44D-1B91-4E28-AA87-F6DFAC6CD749%7D",
-   "src": "玉山證券"
-  },
-  {
-   "cat": "期貨",
-   "title": "【盤前】費半勁揚Anthropic飆近16%！台指夜盤卻跌120點 台股拚續攻",
-   "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E8%B2%BB%E5%8D%8A%E5%8B%81%E6%8F%9Aanthropic%E9%A3%86%E8%BF%9116-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E5%8D%BB%E8%B7%8C120%E9%BB%9E-%E5%8F%B0%E8%82%A1%E6%8B%9A%E7%BA%8C%E6%94%BB-222400996.html",
-   "src": "Yahoo新聞"
-  },
-  {
-   "cat": "期貨",
-   "title": "台指期夜盤翻黑陷41K保衛戰 科技股領漲 費半早盤漲逾3％",
-   "url": "https://www.chinatimes.com/realtimenews/20261130004516-260410",
+   "title": "美股AI反彈！費半飆444點、台指期夜盤漲743點",
+   "url": "https://www.chinatimes.com/realtimenews/20261202000948-260410",
    "src": "中時新聞網"
   },
   {
-   "cat": "國際",
-   "title": "〈能源盤後〉油價11月重挫近兩成！中東原油出口回升抵銷戰事風險",
-   "url": "https://news.cnyes.com/news/id/6676215",
+   "cat": "期貨",
+   "title": "台指期夜盤由黑翻紅 多空激戰42K",
+   "url": "https://udn.com/news/story/7255/9914039",
+   "src": "聯合新聞網"
+  },
+  {
+   "cat": "數據",
+   "title": "美國11月ISM製造業指數超預期！訂單、就業升溫 價格壓力緩解",
+   "url": "https://news.cnyes.com/news/id/6677503",
    "src": "鉅亨網"
   },
   {
    "cat": "國際",
-   "title": "12月新台幣匯率怎麼走？33元防線或有支撐 外資、央行態度成變數",
-   "url": "https://www.ctee.com.tw/news/20261129700084-430302",
-   "src": "工商時報"
+   "title": "全球股市12月開局走高 美元高檔回落市場靜待聯準會決策",
+   "url": "https://finance.ftvnews.com.tw/news/detail/2026C01W0663",
+   "src": "民視財經網"
+  },
+  {
+   "cat": "國際",
+   "title": "日元觸及7月以來最弱水平，160關口失守",
+   "url": "https://www.fxstreet.hk/news/ri-yuan-chu-ji-7yue-yi-lai-zui-ruo-shui-ping-160guan-kou-shi-shou-202612011808",
+   "src": "FXStreet"
   },
   {
    "cat": "個股",
-   "title": "台股收漲1811點史上第4大漲點 台積電勁揚100元",
-   "url": "https://money.udn.com/money/story/5607/9910873",
+   "title": "12月2日 五件財經大事搶先看",
+   "url": "https://money.udn.com/money/story/5607/9914410",
    "src": "經濟日報"
   },
   {
    "cat": "個股",
-   "title": "外資11月賣超1.12兆創紀錄！台股選後回歸基本面 法人揭AI多頭關鍵",
-   "url": "https://www.ctee.com.tw/news/20261130700050-430201",
+   "title": "台股12月開門紅 年底戰46,000點",
+   "url": "https://www.ctee.com.tw/news/20261202700087-439901",
    "src": "工商時報"
   },
   {
-   "cat": "數據",
-   "title": "12月1日 五件財經大事搶先看",
-   "url": "https://money.udn.com/money/story/5607/9912002",
-   "src": "經濟日報"
+   "cat": "個股",
+   "title": "12檔PCB、被動元件股強勢 吸引買盤追價",
+   "url": "https://udn.com/news/story/7252/9913925",
+   "src": "聯合新聞網"
   },
   {
-   "cat": "數據",
-   "title": "下週市場五大看點：英偉達黃仁勳出席國會、非農就業報告即將公布",
-   "url": "https://hk.investing.com/news/economy-news/article-1781772",
-   "src": "Investing.com"
+   "cat": "個股",
+   "title": "回歸基本面 台股科技ETF俏",
+   "url": "https://www.ctee.com.tw/news/20261202700291-439901",
+   "src": "工商時報"
   }
  ]
 }
