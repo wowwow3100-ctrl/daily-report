@@ -53,9 +53,20 @@ def log(msg):
         pass
 
 
+ALT_REPO = os.path.join(os.path.dirname(HERE), "_wl_main_repo")
+
+
+def git_env():
+    """原本的 .git 壞了會改用上一層 _wl_main_repo 的乾淨 .git（工作檔還是這個資料夾）。"""
+    g = os.path.join(ALT_REPO, ".git")
+    if os.path.isdir(g):
+        return dict(os.environ, GIT_DIR=g, GIT_WORK_TREE=HERE)
+    return None
+
+
 def git(args, timeout=180):
     try:
-        p = subprocess.run(["git"] + args, cwd=HERE, capture_output=True,
+        p = subprocess.run(["git"] + args, cwd=HERE, capture_output=True, env=git_env(),
                            text=True, encoding="utf-8", errors="replace", timeout=timeout,
                            creationflags=(0x08000000 if os.name == "nt" else 0))
         return p.returncode, (p.stdout or ""), (p.stderr or "")
@@ -81,10 +92,57 @@ def clear_locks():
             pass
 
 
+def repair_main_git():
+    """.git 壞了：在上一層 clone 一份乾淨的 _wl_main_repo，之後 git 都改用它（舊 .git 不動、工作檔不動）。"""
+    stamp = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
+    parent = os.path.dirname(HERE)
+    url = "https://github.com/wowwow3100-ctrl/daily-report.git"
+    try:
+        if os.path.exists(ALT_REPO):
+            os.replace(ALT_REPO, ALT_REPO + "_broken_" + stamp)
+        p = subprocess.run(["git", "clone", "--depth", "50", "--branch", "main", "--single-branch", "--no-checkout", url, ALT_REPO],
+                           cwd=parent, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=900,
+                           creationflags=(0x08000000 if os.name == "nt" else 0))
+        if p.returncode != 0:
+            log("repair clone failed: %s" % (p.stderr or "")[-300:])
+            return False
+        rr, _, re_ = git(["reset", "-q"])
+        log("switched to clean repo %s; reset rc=%s %r" % (ALT_REPO, rr, re_[-200:]))
+        return rr == 0
+    except Exception as e:
+        log("repair_main_git error: %s" % e)
+        return False
+
+
 def changed_files():
+    idx = os.path.join(ALT_REPO, ".git", "index") if git_env() else os.path.join(HERE, ".git", "index")
+    if not os.path.exists(idx) or os.path.exists(os.path.join(HERE, ".push_repair")):
+        try:
+            os.remove(os.path.join(HERE, ".push_repair"))
+        except OSError:
+            pass
+        if not repair_main_git():
+            return None, "repo repair failed"
     rc, out, err = git(["status", "--porcelain"])
     if rc != 0:
-        return None, err
+        rc2, out2, err2 = git(["status", "--porcelain", "--untracked-files=no"])
+        log("git status rc=%s err=%r out=%r | retry rc=%s err=%r" % (rc, err[-300:], out[-300:], rc2, err2[-300:]))
+        if rc2 != 0 and rc in (3221225478, -1073741818):
+            # 0xC0000006 讀檔失敗（通常是 .git/index 壞掉）：把 index 改名，從 HEAD 重建一份，工作檔不動
+            try:
+                bad = os.path.join(HERE, ".git", "index")
+                if os.path.exists(bad):
+                    os.replace(bad, bad + ".bad_%d" % int(time.time()))
+                rr, _, re_ = git(["reset", "-q"])
+                log("index rebuilt rc=%s %r" % (rr, re_[-200:]))
+                if rr != 0:
+                    repair_main_git()
+                rc2, out2, err2 = git(["status", "--porcelain"])
+            except Exception as e:
+                log("index rebuild failed: %s" % e)
+        if rc2 != 0:
+            return None, "rc=%s %s %s" % (rc, err[-300:], out[-200:])
+        out = out2
     files = [ln[3:].strip().strip('"') for ln in out.splitlines() if ln.strip()]
     return files, ""
 
