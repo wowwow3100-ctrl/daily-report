@@ -249,7 +249,7 @@
     <h1 class="logo">旺來<small>台股情報站</small></h1>
     <div class="head-right">
       <div style="display:flex;gap:10px;align-items:center;">
-        <div class="stamp" id="updated">2026/12/03（週四）早盤場次</div>
+        <div class="stamp" id="updated">2026/12/03（週四）收盤場次</div>
         <div class="setwrap">
           <button class="setbtn" id="setbtn" title="顯示設定" aria-label="顯示設定"><svg class="wl-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg>設定</button>
           <div class="setpanel" id="setpanel">
@@ -294,14 +294,14 @@
   <!-- ===== /WL:FEATURE ===== -->
 
   <!-- ===== DATA:MARKET ===== -->
-  <h2 id="mkt">大盤速覽<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/03 早盤場．加權與成交值為證交所 12/02 官方值；融資、維持率與風險戶為證交所 12/01 官方值，較新值由前端自動更新；費城半導體為 12/02 美股收盤）</span></h2>
+  <h2 id="mkt">大盤速覽<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/03 收盤場．加權與成交值為證交所 12/02 官方值，今日收盤值由前端自動更新；融資餘額為 12/01、維持率與風險戶為證交所 12/02 官方值；費城半導體為 12/02 美股收盤）</span></h2>
   <div class="mkt">
     <div class="m"><div class="lbl">加權指數</div><div class="val">41,252.01</div><div class="chg down">-288.03（-0.69%）（12/02）</div></div>
     <div class="m"><div class="lbl">成交值（上市）</div><div class="val">10,225 億</div><div class="chg down">較前日 -2.0%（12/02）</div></div>
     <div class="m"><div class="lbl">融資餘額（上市）</div><div class="val">4,341 億</div><div class="chg up">單日 +29.9 億（12/01）</div></div>
     <div class="m"><div class="lbl">費城半導體 SOX</div><div class="val">9,627</div><div class="chg down">-2.59%（12/02 美股，前日 +4.71%）</div></div>
-    <div class="m"><div class="lbl">大盤融資維持率</div><div class="val">172.89%</div><div class="chg up">較前日 +4.77（12/01）</div><div class="sub">130% 為追繳線｜一般落在 130%～180%</div></div>
-    <div class="m"><div class="lbl">信用風險戶數</div><div class="val">19 戶</div><div class="chg up">較前日 +6 戶</div><div class="sub">維持率不足 14｜追繳 3｜處分 2（12/01）</div></div>
+    <div class="m"><div class="lbl">大盤融資維持率</div><div class="val">168.53%</div><div class="chg down">較前日 -4.33（12/02）</div><div class="sub">130% 為追繳線｜一般落在 130%～180%</div></div>
+    <div class="m"><div class="lbl">信用風險戶數</div><div class="val">19 戶</div><div class="chg">較前日 ±0 戶</div><div class="sub">維持率不足 15｜追繳 2｜處分 2（12/02）</div></div>
   </div>
 <!-- ===== /DATA:MARKET ===== -->
 
@@ -393,87 +393,87 @@
   </div>
 <!-- ===== /DATA:PREOPEN ===== -->
   <!-- ===== DATA:FOCUS_NEWS ===== -->
-  <h2 id="focus">今日焦點<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/03 早盤場．依時間由新到舊．共 20 則）</span></h2>
+  <h2 id="focus">今日焦點<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/03 收盤場．依時間由新到舊．共 20 則）</span></h2>
   <div class="card">
-    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/03 06:46</span>輝達跌 3% 黃仁勳近 12 小時閉門作證未解疑慮 將赴參院公開作證 <a class="ref" href="#src-4889">[4889]</a></div>
-    <div class="news-body">鉅亨網：輝達 2 日收跌 3% 報 151.72 美元；黃仁勳在眾院近 12 小時閉門詢問後，遭議員批評對晶片流向中國與國安風險說明不夠透明，民主黨議員米克斯稱其承認部分晶片遭轉運至中國；黃仁勳 3 日將出席參議院銀行委員會公開聽證。</div>
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/03 12:37</span>台燿(6274) 亮燈漲停 高階 CCL 題材成盤中主軸 <a class="ref" href="#src-4909">[4909]</a></div>
+    <div class="news-body">CMoney：台燿盤中報 862 元、漲 9.95% 攻上漲停，高階 CCL 題材成為盤中資金焦點。</div>
   </div>
   <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/03 06:45</span>12 月 3 日重要財經行事曆：00946、勤益控除息 南光等 8 家法說 <a class="ref" href="#src-4890">[4890]</a></div>
-    <div class="news-body">經濟日報：今日除權息有群益科技高息成長(00946)、勤益控(1437)、欣技；南光、光群雷、皇翔、凱基金、歐格、零壹、上洋、潤泰新舉行法說會；國際關注歐美 11 月綜合 PMI、黃仁勳赴參院銀行委員會作證與美國初領失業金人數。</div>
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/03 12:29</span>盤中速報：加權指數上漲 824.07 點至 42,076.08 點 漲幅 2% <a class="ref" href="#src-4910">[4910]</a></div>
+    <div class="news-body">鉅亨網：12:29 加權指數暫報 42,076.08 點、漲 824.07 點；盤中台積電(2330) 小跌約 0.2%，漲勢由 PCB、被動元件等族群帶動。</div>
   </div>
   <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/03 06:23</span>輝達跌 3%、費半重挫 2.5% 台指期夜盤逆勢漲 277 點 <a class="ref" href="#src-4891">[4891]</a></div>
-    <div class="news-body">三立新聞網：美股費半重挫 2.59%，台指期夜盤卻上漲 277 點；台積電(2330) ADR 跌 2.04%、日月光投控 ADR 跌 3.88%、聯電(2303) ADR 跌 4.51%，資金由 AI 與半導體轉向醫療保健、金融類股。</div>
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/03 11:31</span>CCL 族群走強 台光電(2383)、聯茂(6213) 亮燈漲停 <a class="ref" href="#src-4911">[4911]</a></div>
+    <div class="news-body">三立新聞網：CCL 族群集體上攻，龍頭台光電與聯茂雙雙亮燈漲停，族群中僅一檔逆勢跌逾 3%。</div>
   </div>
   <div class="card">
-    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/03 05:33</span>國際油價震盪收高 布蘭特原油收 95.33 美元 <a class="ref" href="#src-4892">[4892]</a></div>
-    <div class="news-body">Yahoo股市：國際油價震盪收高，紐約輕原油收每桶 86.99 美元、漲 0.67%，布蘭特原油收 95.33 美元、漲 0.57%，市場關注中東地緣政治風險。</div>
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/03 11:10</span>台股漲 676 點逼近 42,000 點 CCL、電源股漲停 欣興(3037) 漲逾 8% <a class="ref" href="#src-4912">[4912]</a></div>
+    <div class="news-body">FTNN：台股盤中大漲 676 點逼近 42,000 點，CCL 與電源指標股漲停，欣興漲幅逾 8%、成交額約 237 億元居前。</div>
   </div>
   <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/03 04:54</span>12 月 3 日五件財經大事：黃仁勳改口、富邦金法說、伺服器廠現金流吃緊 <a class="ref" href="#src-4893">[4893]</a></div>
-    <div class="news-body">經濟日報：清晨整理五件大事，包括黃仁勳閉門詢問承認輝達晶片曾被走私大陸、富邦金(2881) 法說維持四至五成配息率、十大 AI 伺服器廠九家前三季自由現金流為負、輝達推 Vera RTX PRO 伺服器、生策會發布生醫十年策略。</div>
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/03 10:58</span>台股盤中 電子、傳產走強 指數漲逾 600 點 <a class="ref" href="#src-4913">[4913]</a></div>
+    <div class="news-body">Yahoo股市：台股盤中電子與傳產同步走強，加權指數漲幅擴大至逾 600 點。</div>
   </div>
   <div class="card">
-    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/03 04:08</span>輝達協力廠資金壓力沉重 十大 AI 伺服器廠九家前三季自由現金流為負 <a class="ref" href="#src-4894">[4894]</a></div>
-    <div class="news-body">經濟日報引述日經：十大 AI 伺服器供應商有九家今年前三季累計自由現金流為負，包括鴻海(2317)、緯創(3231)、緯穎(6669)、和碩(4938)、英業達(2356)，十家業者第 3 季存貨都升至多年高點。</div>
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/03 10:24</span>PCB 族群集體走強 欣興(3037)、楠梓電(2316) 攻漲停 <a class="ref" href="#src-4914">[4914]</a></div>
+    <div class="news-body">三立新聞網：PCB 族群集體上攻，欣興、楠梓電強攻漲停，南電(8046)、景碩(3189) 等指標股大漲逾 8%。</div>
   </div>
   <div class="card">
-    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/03 01:49</span>眾院閉門詢問 12 小時 黃仁勳改口承認輝達晶片曾被走私大陸 <a class="ref" href="#src-4895">[4895]</a></div>
-    <div class="news-body">經濟日報：黃仁勳接受眾院兩委員會近 12 小時閉門詢問，多次以「不知道」「不記得」回應關鍵問題，國會指他一改多年否認立場，承認輝達晶片曾被走私到大陸。</div>
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/03 08:42</span>券商晨訊台股摘要 2026 年 12 月 3 日 <a class="ref" href="#src-4915">[4915]</a></div>
+    <div class="news-body">Yahoo股市：彙整各券商 12/3 晨訊對台股盤勢與產業的看法。</div>
   </div>
   <div class="card">
-    <div class="news-title"><span class="cat">美股</span><span class="ntime">12/03</span>美股盤後：黃仁勳突現 GTC 難擋賣壓 輝達跌 3% 道瓊逆勢連 7 紅 <a class="ref" href="#src-4896">[4896]</a></div>
-    <div class="news-body">鉅亨網：美股 2 日漲跌互見，道瓊逆勢收高、連 7 日上漲，輝達跌 3%，AI 股賣壓沉重。</div>
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/03</span>日韓股齊揚 台股黑翻紅漲近 500 點 資金回流電子股 <a class="ref" href="#src-4916">[4916]</a></div>
+    <div class="news-body">新頭殼：日韓股市同步走揚，台股由黑翻紅、漲近 500 點，資金回流電子股，台光電(2383)、欣興(3037) 亮燈。</div>
   </div>
   <div class="card">
-    <div class="news-title"><span class="cat">美股</span><span class="ntime">12/03</span>AI 股賣壓重 費半跌 2.59% 台積電(2330) ADR 跌逾 2% <a class="ref" href="#src-4897">[4897]</a></div>
-    <div class="news-body">自由財經：費城半導體指數下挫 2.59%，台積電 ADR 跌 2.04% 收 370.61 美元。</div>
+    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/03</span>被動元件續揚 華新科(2492)、禾伸堂(3026) 漲停 國巨(2327) 勁揚 <a class="ref" href="#src-4917">[4917]</a></div>
+    <div class="news-body">FTNN：被動元件族群續強，華新科、禾伸堂、金山電等亮燈漲停，龍頭國巨盤中漲約 6%。</div>
   </div>
   <div class="card">
-    <div class="news-title"><span class="cat">個股</span><span class="ntime">12/03</span>富邦金(2881) 看好 AI 產業 明年營運樂觀 配息率維持四至五成 <a class="ref" href="#src-4898">[4898]</a></div>
-    <div class="news-body">經濟日報：富邦金法說會表示股利政策不變、配發率維持四至五成，富邦人壽上繳約占可發放股利六成；看好 AI 產業基本面，預期台灣明年經濟成長率仍可達 6%至 7%。</div>
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/03</span>台股開盤 台積電(2330) 休息 PCB 及被動元件撐盤 開低翻紅 <a class="ref" href="#src-4918">[4918]</a></div>
+    <div class="news-body">鉅亨網：台股開低後翻紅、漲逾 200 點，台積電走弱，由 PCB 與被動元件族群接棒撐盤。</div>
   </div>
   <div class="card">
-    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/03</span>輝達推 Vera RTX PRO 伺服器 技嘉(2376)、仁寶(2324) 推對應產品 <a class="ref" href="#src-4899">[4899]</a></div>
-    <div class="news-body">經濟日報：輝達 GTC DC 推出 Vera RTX PRO 伺服器，定位企業知識存取與代理工作的全新運算平台，技嘉、仁寶隨即推出對應產品。</div>
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/03</span>台股開低翻紅一度漲逾 200 點 PCB、被動元件接棒權值股 <a class="ref" href="#src-4919">[4919]</a></div>
+    <div class="news-body">經濟日報：台股開低後翻紅，一度漲逾 200 點，PCB 與被動元件接棒權值股成為盤面焦點。</div>
   </div>
   <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/03</span>台指期短線震盪加劇 2 日一度大漲逾千點後翻黑 <a class="ref" href="#src-4900">[4900]</a></div>
-    <div class="news-body">工商時報：美股科技股回穩激勵台股 2 日早盤一度大漲逾千點，但短線獲利了結賣壓湧現，加權指數終場收 41,252 點、跌 288 點，台指期短線震盪加劇。</div>
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/03</span>台積電(2330) 跌 15 元至 2,295 元 台股翻紅後震盪 <a class="ref" href="#src-4920">[4920]</a></div>
+    <div class="news-body">ETtoday：台股以 41,212 點開出、跌 40 點，隨後翻紅漲 21 點後震盪；台積電開低至 2,295 元附近。</div>
   </div>
   <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/03</span>台股後市 聚焦獲利成長企業 <a class="ref" href="#src-4901">[4901]</a></div>
-    <div class="news-body">工商時報：報導指 AI 產業成長與年底作帳行情為台股主要支撐，但追價力道不足，後市聚焦獲利成長企業。</div>
+    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/03</span>黃仁勳醜聞後首度公開作證 參院證詞相較眾院版有 3 點變化 <a class="ref" href="#src-4921">[4921]</a></div>
+    <div class="news-body">聯合新聞網：黃仁勳 3 日出席參議院銀行委員會公開聽證，書面證詞相較眾院版本有三點變化，包括對 Megaspeed 晶片轉運案改口「要查個水落石出」。</div>
   </div>
   <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/03</span>兩大投顧展望明年 指數上攻 55,000 點 走勢倒吃甘蔗 <a class="ref" href="#src-4902">[4902]</a></div>
-    <div class="news-body">經濟日報：兩大投顧展望 2027 年台股，預估指數有機會上攻 55,000 點，走勢呈前低後高。</div>
+    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/03</span>黃仁勳參院聲明全文曝光 承諾徹查 Megaspeed 晶片轉運 <a class="ref" href="#src-4922">[4922]</a></div>
+    <div class="news-body">ETtoday：黃仁勳參院聲明稿表示輝達未蓄意出貨給轉運至中國的實體，並推出 Fleet Intelligence 技術偵測防堵晶片走私。</div>
   </div>
   <div class="card">
-    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/03</span>金仁寶許勝雄：AI 產能供不應求 美擴大管制對台商是利多 <a class="ref" href="#src-4903">[4903]</a></div>
-    <div class="news-body">經濟日報：金仁寶集團總裁許勝雄表示 AI 產能供不應求，並認為美國擴大管制對台商是利多。</div>
+    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/03</span>黃仁勳參院聽證證詞亮底牌：違規轉運絕不姑息 <a class="ref" href="#src-4923">[4923]</a></div>
+    <div class="news-body">今周刊：整理黃仁勳參院聽證時程與證詞要點，包括三項政策原則與美國應優先取得最先進晶片的立場。</div>
   </div>
   <details class="more"><summary>▾ 更多焦點（再看 5 則）</summary>
   <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/03</span>2026 十大政經熱點：台股波瀾壯闊 連寫新紀錄 <a class="ref" href="#src-4904">[4904]</a></div>
-    <div class="news-body">工商時報：年度十大政經熱點回顧，台股今年多項紀錄刷新，加權指數 10/6 盤中一度衝上 49,968 點。</div>
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/03</span>半導體支撐 台指期偏多 <a class="ref" href="#src-4924">[4924]</a></div>
+    <div class="news-body">工商時報：美股主要指數走揚帶動風險偏好回升，資金回到台積電與 AI 供應鏈，分析師認為台股短線偏多，仍需留意利率與資金面變化。</div>
   </div>
   <div class="card">
-    <div class="news-title"><span class="cat">美股</span><span class="ntime">12/02</span>輝達盤中跌逾 2% 黃仁勳證詞難消疑慮 國會調查恐延續至明年 <a class="ref" href="#src-4905">[4905]</a></div>
-    <div class="news-body">鉅亨網：輝達 2 日盤中跌逾 2%，黃仁勳證詞未能平息疑慮，報導指國會調查恐延續至明年，成為股價潛在壓力。</div>
+    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/03</span>日搶先進製程、陸廠擴成熟晶片 專家：台灣半導體遭夾擊 <a class="ref" href="#src-4925">[4925]</a></div>
+    <div class="news-body">工商時報：國研院學者指出台積電(2330) 赴美設廠後台灣先進製程全球占比可能下降，中國大陸持續擴增成熟製程，對台廠形成雙重壓力。</div>
   </div>
   <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/02</span>台指期夜盤反彈 美股開盤四大指數漲跌互見 <a class="ref" href="#src-4906">[4906]</a></div>
-    <div class="news-body">TVBS新聞網：台指期夜盤以 41,128 點開出，盤中最高 41,394 點、最低 40,954 點；美股開盤四大指數漲跌互見、道瓊小幅上揚。</div>
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/03</span>12 月 3 日盤前：AI 概念議題眾多 留意指數反彈進入下降壓力帶 <a class="ref" href="#src-4926">[4926]</a></div>
+    <div class="news-body">經濟日報：盤前分析指 AI 概念議題多，但台股指數反彈行情已進入下降壓力帶。</div>
   </div>
   <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/02 21:04</span>黃仁勳國會聽證 美股漲跌不一 台指期夜盤以盤待變 <a class="ref" href="#src-4907">[4907]</a></div>
-    <div class="news-body">經濟日報：台指期夜盤受黃仁勳聽證消息影響高低震盪，晚間 21 點約 41,186 點、漲 69 點，台積電(2330) 期約 2,300 元；專家認為後續首重 41,000 點能否守穩。</div>
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/03</span>台指期夜盤上漲 法人：輝達晶片轉運中國發展受矚 <a class="ref" href="#src-4927">[4927]</a></div>
+    <div class="news-body">中央社：台指期夜盤上漲，法人表示輝達晶片轉運中國案的後續發展受市場關注。</div>
   </div>
   <div class="card">
-    <div class="news-title"><span class="cat">法人</span><span class="ntime">12/02 20:20</span>大摩看好 Kyber Galaxy 供應鏈 台光電(2383)、嘉澤(3533)、鴻海(2317) 皆優於大盤 <a class="ref" href="#src-4908">[4908]</a></div>
-    <div class="news-body">經濟日報：輝達與 SpaceX 推出 Kyber Galaxy 太空運算平台，摩根士丹利看好台光電、嘉澤與鴻海，均給「優於大盤」，目標價分別為 8,800 元、2,500 元、310 元。</div>
+    <div class="news-title"><span class="cat">美股</span><span class="ntime">12/03</span>C3.ai 營收銳減、撤回財測 盤後崩近二成 <a class="ref" href="#src-4928">[4928]</a></div>
+    <div class="news-body">MoneyDJ：C3.ai 上季營收年減近三成並撤回全年財測，盤後股價重挫近兩成。</div>
   </div>
   </details>
 <!-- ===== /DATA:FOCUS_NEWS ===== -->
@@ -545,30 +545,31 @@
   <details class="srcbox">
   <summary>📎 點開查看本日全部引用來源</summary>
   <ol class="srcs">
-    <li id="src-4889"><a href="https://news.cnyes.com/news/id/6678788" target="_blank" rel="noopener">鉅亨網｜輝達跌3%！黃仁勳近12小時閉門作證未解疑慮 將赴參院公開作證（12/03 06:46）</a></li>
-    <li id="src-4890"><a href="https://money.udn.com/money/story/5607/9916940" target="_blank" rel="noopener">經濟日報｜12月3日重要財經行事曆（12/03 06:45）</a></li>
-    <li id="src-4891"><a href="https://www.setn.com/news/1948716" target="_blank" rel="noopener">三立新聞網｜【盤前】輝達跌3%費半重挫2.5%！台指夜盤漲277點 台股今拚反攻（12/03 06:23）</a></li>
-    <li id="src-4892"><a href="https://tw.stock.yahoo.com/news/%E8%83%BD%E6%BA%90%E7%9B%A4%E5%BE%8C-%E9%9C%87%E7%9B%AA%E6%94%B6%E9%AB%98-213345097.html" target="_blank" rel="noopener">Yahoo股市｜【能源盤後】震盪收高（12/03 05:33）</a></li>
-    <li id="src-4893"><a href="https://money.udn.com/money/story/5607/9916875" target="_blank" rel="noopener">經濟日報｜12月3日 五件財經大事搶先看（12/03 04:54）</a></li>
-    <li id="src-4894"><a href="https://money.udn.com/money/story/5612/9916602" target="_blank" rel="noopener">經濟日報｜輝達協力廠資金壓力沉重 十大伺服器廠有九家前三季自由現金流為負（12/03 04:08）</a></li>
-    <li id="src-4895"><a href="https://money.udn.com/money/story/5599/9916707" target="_blank" rel="noopener">經濟日報｜眾議院閉門詢問 12 小時 黃仁勳改口認了：輝達晶片曾被走私大陸（12/03 01:49）</a></li>
-    <li id="src-4896"><a href="https://news.cnyes.com/news/id/6678765" target="_blank" rel="noopener">鉅亨網｜〈美股盤後〉黃仁勳突現GTC難擋賣壓！輝達跌3% 道瓊逆勢連七紅（12/03）</a></li>
-    <li id="src-4897"><a href="https://ec.ltn.com.tw/article/breakingnews/5661334" target="_blank" rel="noopener">自由財經｜美股收盤》AI股賣壓重！費半下挫2.59％ 台積電ADR跌逾2％（12/03）</a></li>
-    <li id="src-4898"><a href="https://money.udn.com/money/story/5613/9916636" target="_blank" rel="noopener">經濟日報｜富邦金按讚 AI 產業 明年營運樂觀 配息率四至五成（12/03）</a></li>
-    <li id="src-4899"><a href="https://money.udn.com/money/story/5612/9916612" target="_blank" rel="noopener">經濟日報｜輝達新運算平台問世 技嘉、仁寶跟著推出應對產品（12/03）</a></li>
-    <li id="src-4900"><a href="https://www.ctee.com.tw/news/20261203700353-439901" target="_blank" rel="noopener">工商時報｜台指期 短線震盪加劇（12/03）</a></li>
-    <li id="src-4901"><a href="https://www.ctee.com.tw/news/20261203700392-439901" target="_blank" rel="noopener">工商時報｜台股後市 聚焦獲利成長企業（12/03）</a></li>
-    <li id="src-4902"><a href="https://money.udn.com/money/story/5607/9916670" target="_blank" rel="noopener">經濟日報｜兩大投顧展望明年 指數上攻 55,000 走勢倒吃甘蔗（12/03）</a></li>
-    <li id="src-4903"><a href="https://money.udn.com/money/story/5607/9916684" target="_blank" rel="noopener">經濟日報｜金仁寶集團總裁許勝雄：AI 產能供不應求 美擴大管制對台商是利多（12/03）</a></li>
-    <li id="src-4904"><a href="https://www.ctee.com.tw/news/20261203700199-439901" target="_blank" rel="noopener">工商時報｜2026十大政經熱點》台股波瀾壯闊 連寫新紀錄（12/03）</a></li>
-    <li id="src-4905"><a href="https://news.cnyes.com/news/id/6678732" target="_blank" rel="noopener">鉅亨網｜輝達盤中跌逾2%！黃仁勳證詞難消疑慮 國會調查恐延續至明年（12/02）</a></li>
-    <li id="src-4906"><a href="https://news.tvbs.com.tw/money/4059866" target="_blank" rel="noopener">TVBS新聞網｜快訊／台指期夜盤反彈！美股開盤4大指數漲跌互見 道瓊小幅上揚（12/02）</a></li>
-    <li id="src-4907"><a href="https://money.udn.com/money/story/11112/9916473" target="_blank" rel="noopener">經濟日報｜黃仁勳國會聽證 美股漲跌不一 台股期夜盤以盤待變（12/02 21:04）</a></li>
+    <li id="src-4909"><a href="https://www.cmoney.tw/notes/note-detail.aspx?nid=1302948" target="_blank" rel="noopener">CMoney｜【12:37 即時新聞】台燿(6274)亮燈漲停，高階CCL題材成盤中主軸（12/03 12:37）</a></li>
+    <li id="src-4910"><a href="https://news.cnyes.com/news/id/6679125" target="_blank" rel="noopener">鉅亨網｜盤中速報 - 集中市場加權指數上漲824.07點至42076.08點，漲幅2%（12/03 12:29）</a></li>
+    <li id="src-4911"><a href="https://tw.news.yahoo.com/%E5%A4%A7%E5%93%A5-%E4%B8%89%E5%93%A5%E4%BA%AE%E7%87%88%E6%BC%B2%E5%81%9C-ccl%E6%97%8F%E7%BE%A4%E9%96%8B%E7%B4%85%E7%85%99%E7%81%AB%E6%B4%BE%E5%B0%8D-%E5%AE%83-%E6%88%90%E9%82%8A%E7%B7%A3%E4%BA%BA%E8%B7%8C%E9%80%BE3-033100597.html" target="_blank" rel="noopener">三立新聞網（Yahoo）｜大哥、三哥亮燈漲停 CCL族群開紅煙火派對！「它」成邊緣人跌逾3%（12/03 11:31）</a></li>
+    <li id="src-4912"><a href="https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%8B%82%E6%BC%B2676%E9%BB%9E%E9%80%BC%E8%BF%914%E8%90%AC2-ccl-%E9%9B%BB%E6%BA%90%E5%B7%A8%E9%A0%AD-%E6%BC%B2%E5%81%9C%E5%90%B8%E9%87%91466%E5%84%84-%E6%AC%A3%E8%88%88%E6%BC%B2%E7%A0%B48-031000787.html" target="_blank" rel="noopener">FTNN新聞網（Yahoo）｜台股狂漲676點逼近4萬2！「CCL、電源巨頭」漲停吸金466億 欣興漲破8%成交額飆237億（12/03 11:10）</a></li>
+    <li id="src-4913"><a href="https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%9B%A4%E4%B8%AD-%E9%9B%BB%E5%AD%90-%E5%82%B3%E7%94%A2%E8%B5%B0%E5%BC%B7-%E6%BC%B2%E9%80%BE600%E9%BB%9E-025835521.html" target="_blank" rel="noopener">Yahoo股市｜【台股盤中】電子、傳產走強 漲逾600點（12/03 10:58）</a></li>
+    <li id="src-4914"><a href="https://tw.news.yahoo.com/pcb%E4%BA%8C%E5%93%A5%E7%8E%87%E5%85%88%E4%BA%AE%E7%87%88%E6%BC%B2%E5%81%9C-%E6%97%8F%E7%BE%A4%E9%9B%86%E9%AB%94%E5%99%B4%E5%87%BA-%E5%94%AF%E7%8D%A8-%E5%AE%83-%E8%B9%B2%E8%A7%92%E8%90%BD%E6%B5%81%E7%B6%A0%E6%B7%9A-022400164.html" target="_blank" rel="noopener">三立新聞網（Yahoo）｜PCB二哥率先亮燈漲停 族群集體噴出！唯獨「它」蹲角落流綠淚（12/03 10:24）</a></li>
+    <li id="src-4915"><a href="https://tw.stock.yahoo.com/news/%E5%88%B8%E5%95%86%E6%99%A8%E8%A8%8A%E5%8F%B0%E8%82%A1%E6%8A%95%E8%B3%87%E5%BB%BA%E8%AD%B0%E6%91%98%E8%A6%81-1-2026%E5%B9%B412%E6%9C%883%E6%97%A5-004207442.html" target="_blank" rel="noopener">Yahoo股市｜券商晨訊台股投資建議摘要 (1) 2026年12月3日（12/03 08:42）</a></li>
+    <li id="src-4916"><a href="https://newtalk.tw/news/view/2026-12-03/1075159" target="_blank" rel="noopener">新頭殼｜日韓股齊揚、台股「黑翻紅」漲近500點！資金回流電子股 台光電、欣興亮燈（12/03）</a></li>
+    <li id="src-4917"><a href="https://www.ftnn.com.tw/news/601950" target="_blank" rel="noopener">FTNN新聞網｜被動元件續揚！「這檔」拔本週第3根領華新科、禾伸堂、金山電漲停 國巨勁揚6%（12/03）</a></li>
+    <li id="src-4918"><a href="https://news.cnyes.com/news/id/6678935" target="_blank" rel="noopener">鉅亨網｜〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點（12/03）</a></li>
+    <li id="src-4919"><a href="https://money.udn.com/money/story/5607/9917076" target="_blank" rel="noopener">經濟日報｜台股開低翻紅一度漲逾200點！PCB、被動元件接棒權值股成盤面焦點（12/03）</a></li>
+    <li id="src-4920"><a href="https://finance.ettoday.net/news/3282561" target="_blank" rel="noopener">ETtoday財經｜台積電跌15元至2295 台股翻紅漲21點後震盪（12/03）</a></li>
+    <li id="src-4921"><a href="https://udn.com/news/story/6813/9917685" target="_blank" rel="noopener">聯合新聞網｜黃仁勳醜聞後首度公開作證！參院證詞相比眾院版有3點變化（12/03）</a></li>
+    <li id="src-4922"><a href="https://www.ettoday.net/news/20261203/3282760.htm" target="_blank" rel="noopener">ETtoday｜黃仁勳參院聲明全文曝光 徹查Megaspeed晶片轉運（12/03）</a></li>
+    <li id="src-4923"><a href="https://www.businesstoday.com.tw/article/category/183025/post/202612030017/" target="_blank" rel="noopener">今周刊｜黃仁勳參院聽證時間12/3！證詞全文亮底牌：違規轉運絕不姑息徹查到底、輝達推防走私技術（12/03）</a></li>
+    <li id="src-4924"><a href="https://www.ctee.com.tw/news/20261203700356-430202" target="_blank" rel="noopener">工商時報｜半導體支撐 台指期偏多（12/03）</a></li>
+    <li id="src-4925"><a href="https://www.ctee.com.tw/news/20261203700151-430501" target="_blank" rel="noopener">工商時報｜日搶先進製程、陸廠猛擴成熟晶片 專家：台灣半導體遭夾擊（12/03）</a></li>
+    <li id="src-4926"><a href="https://money.udn.com/money/story/5607/9917013" target="_blank" rel="noopener">經濟日報｜12月3日盤前／AI 概念議題眾多 但留意台股指數反彈行情進入下降壓力帶（12/03）</a></li>
+    <li id="src-4927"><a href="https://news.cts.com.tw/cna/money/202612/202612033107882.html" target="_blank" rel="noopener">中央社（華視轉載）｜台指期夜盤上漲 法人：輝達晶片轉運中國發展受矚（12/03）</a></li>
+    <li id="src-4928"><a href="https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=36187411-4a14-48a6-8f23-0282676949f1" target="_blank" rel="noopener">MoneyDJ｜C3.ai營收銳減、撤回財測 盤後崩近二成（12/03）</a></li>
     <li id="src-4908"><a href="https://money.udn.com/money/story/5607/9916409" target="_blank" rel="noopener">經濟日報｜輝達與 SpaceX 合作推出 Kyber Galaxy 大摩看好台光電、嘉澤與鴻海（12/02 20:20）</a></li>
     <li id="src-4871"><a href="https://www.ctee.com.tw/news/20261201700234-430201" target="_blank" rel="noopener">工商時報｜高價股人氣旺 外資挺金像電、南電重返千金 台燿目標價喊到3,460元 潛在漲幅超過3.3倍（12/01 03:00）</a></li>
     <li id="src-4829"><a href="https://www.mirrormedia.mg/external/setn_1948030" target="_blank" rel="noopener">三立新聞網（鏡週刊轉載）｜AI高價股失寵了！「38檔」目標價大洗牌（12/01 21:00）</a></li>
-    <li id="src-4872"><a href="https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&amp;response=json" target="_blank" rel="noopener">加權指數、成交值為臺灣證券交易所 12/02 官方值；融資餘額、大盤融資維持率、信用風險戶數為證交所 12/01 官方值（data/market 自動擷取，更新 12/02 17:30）；費城半導體 12/01 收盤依鉅亨網、自由財經</a></li>
-    <li id="src-4873"><a href="https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261202&amp;type=IND&amp;response=json" target="_blank" rel="noopener">臺灣證券交易所 每日收盤行情 MI_INDEX（自動擷取，資料日 12/02）</a></li>
+    <li id="src-4929"><a href="https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&amp;response=json" target="_blank" rel="noopener">加權指數、成交值為臺灣證券交易所 12/02 官方值（12/03 收盤值本場次未及取得，由前端 data/market 自動更新）；融資餘額為證交所 12/01 官方值；大盤融資維持率、信用風險戶數為證交所 12/02 官方值（data/market 自動擷取，12/03 07:12）；費城半導體 12/02 收盤依自由財經、三立新聞網</a></li>
+    <li id="src-4930"><a href="https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261202&amp;type=IND&amp;response=json" target="_blank" rel="noopener">臺灣證券交易所 每日收盤行情 MI_INDEX（自動擷取，資料日 12/02；12/03 收盤後由前端 data/sectors 自動更新）</a></li>
 </ol>
   </details>
 <!-- ===== /DATA:SOURCES ===== -->
