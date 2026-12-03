@@ -1,78 +1,66 @@
 {
- "updated": "2026-12-03 06:41",
- "date": "2026-12-03",
- "label": "12/03 06:41",
+ "updated": "2026-12-04 06:41",
+ "date": "2026-12-04",
+ "label": "12/04 06:41",
  "items": [
   {
    "cat": "美股",
-   "title": "〈美股盤後〉黃仁勳突現GTC難擋賣壓！輝達跌3% 道瓊逆勢連七紅",
-   "url": "https://news.cnyes.com/news/id/6678765",
-   "src": "鉅亨網"
-  },
-  {
-   "cat": "ADR",
-   "title": "美股收盤》AI股賣壓重！費半下挫2.59％ 台積電ADR跌逾2％",
-   "url": "https://ec.ltn.com.tw/article/breakingnews/5661334",
+   "title": "美股收盤》道瓊中止連7紅！費半勁揚3.9％ 台積電ADR漲逾1％",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5662480",
    "src": "自由財經"
   },
   {
-   "cat": "期貨",
-   "title": "【盤前】輝達跌3%費半重挫2.5%！台指夜盤漲277點 台股今拚止跌反攻",
-   "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E8%BC%9D%E9%81%94%E8%B7%8C3-%E8%B2%BB%E5%8D%8A%E9%87%8D%E6%8C%AB2-5-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E6%BC%B2277%E9%BB%9E-222300015.html",
-   "src": "Yahoo新聞"
-  },
-  {
-   "cat": "期貨",
-   "title": "台指期夜盤力守41K！ AI交易降溫 費半走跌逾2％",
-   "url": "https://www.chinatimes.com/realtimenews/20261202004998-260410",
-   "src": "中時新聞網"
-  },
-  {
-   "cat": "期貨",
-   "title": "期貨最新報價12／2期交所夜盤行情",
-   "url": "https://www.ctee.com.tw/news/20261202701815-430202",
-   "src": "工商時報"
-  },
-  {
-   "cat": "國際",
-   "title": "美元強勢 新台幣貶4.8分收32.991元",
-   "url": "https://money.udn.com/money/story/5616/9916183",
-   "src": "經濟日報"
-  },
-  {
-   "cat": "數據",
-   "title": "美國11月私人就業人數增至7.6萬——ADP報告",
-   "url": "https://hk.investing.com/news/economic-indicators/article-1786856",
-   "src": "Investing.com"
-  },
-  {
-   "cat": "數據",
-   "title": "12月3日 五件財經大事搶先看",
-   "url": "https://money.udn.com/money/story/5607/9916875",
-   "src": "經濟日報"
-  },
-  {
-   "cat": "個股",
-   "title": "台股下跌288點 外資調節記憶體及成熟製程族群 反手敲進台積電",
-   "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E4%B8%8B%E8%B7%8C288%E9%BB%9E-%E5%A4%96%E8%B3%87%E8%AA%BF%E7%AF%80%E8%A8%98%E6%86%B6%E9%AB%94%E5%8F%8A%E6%88%90%E7%86%9F%E8%A3%BD%E7%A8%8B%E6%97%8F%E7%BE%A4-%E5%8F%8D%E6%89%8B%E6%95%B2%E9%80%B2%E5%8F%B0%E7%A9%8D%E9%9B%BB-100847471.html",
+   "cat": "ADR",
+   "title": "台積電ADR3日上漲5.44美元漲幅1.47%折台股2477.87元",
+   "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr3%E6%97%A5%E4%B8%8A%E6%BC%B25-44%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%851-47-%E6%8A%98%E5%8F%B0%E8%82%A12477-87%E5%85%83-214648896.html",
    "src": "Yahoo股市"
   },
   {
-   "cat": "個股",
-   "title": "信邦營收連八月創高",
-   "url": "https://money.udn.com/money/story/5710/9916688",
-   "src": "經濟日報"
+   "cat": "期貨",
+   "title": "【盤前】比特幣慘跌費半飆漲3.9%！台指夜盤漲239點 台股今拚續攻",
+   "url": "https://www.setn.com/news/1949274",
+   "src": "三立新聞網"
+  },
+  {
+   "cat": "期貨",
+   "title": "AI威脅加密技術比特幣暴跌12％！美股費半破萬點、台指期夜盤漲239點",
+   "url": "https://www.chinatimes.com/realtimenews/20261204000956-260410",
+   "src": "中時新聞網"
+  },
+  {
+   "cat": "國際",
+   "title": "川普透露與Fed主席通話 讚經濟強勁但重申應降息",
+   "url": "https://www.ftvnews.com.tw/news/detail/2026C04W0048",
+   "src": "民視新聞網"
+  },
+  {
+   "cat": "國際",
+   "title": "黃仁勳參院聽證再談對中晶片出口：與中國脫鉤等於讓出半個世界市場",
+   "url": "https://news.cnyes.com/news/id/6679853",
+   "src": "鉅亨網"
+  },
+  {
+   "cat": "數據",
+   "title": "美國初領失業金人數降至18.1萬人 創1960年代以來新低",
+   "url": "https://www.cna.com.tw/news/aopl/202612030328.aspx",
+   "src": "中央社"
+  },
+  {
+   "cat": "數據",
+   "title": "營收速報 - 2026年12月3日台股中小型公司11月營收一覽（新增56家）",
+   "url": "https://news.cnyes.com/news/id/6678825",
+   "src": "鉅亨網"
   },
   {
    "cat": "個股",
-   "title": "洋基工程在手訂單逾千億",
-   "url": "https://money.udn.com/money/story/5710/9916694",
-   "src": "經濟日報"
+   "title": "南亞科營收／11月473億元、年增365% 連13個月創新高",
+   "url": "https://udn.com/news/story/7252/9918178",
+   "src": "聯合新聞網"
   },
   {
    "cat": "個股",
-   "title": "千附、千附精密法說會：明年半導體成長動能強勁 預估雙位數成長",
-   "url": "https://money.udn.com/money/story/5612/9916521",
+   "title": "精測營收／11月首破8億元、年增逾一倍 連9月創高",
+   "url": "https://money.udn.com/money/story/11074/9918523",
    "src": "經濟日報"
   }
  ]
