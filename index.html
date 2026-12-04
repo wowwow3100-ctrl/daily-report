@@ -249,7 +249,7 @@
     <h1 class="logo">旺來<small>台股情報站</small></h1>
     <div class="head-right">
       <div style="display:flex;gap:10px;align-items:center;">
-        <div class="stamp" id="updated">2026/12/04（週五）盤後場次</div>
+        <div class="stamp" id="updated">2026/12/04（週五）夜間場次</div>
         <div class="setwrap">
           <button class="setbtn" id="setbtn" title="顯示設定" aria-label="顯示設定"><svg class="wl-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg>設定</button>
           <div class="setpanel" id="setpanel">
@@ -294,14 +294,14 @@
   <!-- ===== /WL:FEATURE ===== -->
 
   <!-- ===== DATA:MARKET ===== -->
-  <h2 id="mkt">大盤速覽<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/04 盤後場．加權指數、成交值為證交所 12/04 官方值；融資餘額、大盤融資維持率、信用風險戶數為證交所 12/03 官方值（12/04 資料晚間發布）；費城半導體為 12/03 美股收盤）</span></h2>
+  <h2 id="mkt">大盤速覽<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/04 夜間場．加權指數、成交值、融資餘額、大盤融資維持率、信用風險戶數皆為證交所 12/04 官方值；費城半導體為 12/03 美股收盤）</span></h2>
   <div class="mkt">
     <div class="m"><div class="lbl">加權指數</div><div class="val">40,963.46</div><div class="chg down">-1,079.63（-2.57%）（12/04）</div></div>
     <div class="m"><div class="lbl">成交值（上市）</div><div class="val">8,834 億</div><div class="chg up">較前日 +12.8%（12/04）</div></div>
-    <div class="m"><div class="lbl">融資餘額（上市）</div><div class="val">4,379 億</div><div class="chg up">單日 +37.1 億（12/03）</div></div>
+    <div class="m"><div class="lbl">融資餘額（上市）</div><div class="val">4,370 億</div><div class="chg down">單日 -9.1 億（12/04）</div></div>
     <div class="m"><div class="lbl">費城半導體 SOX</div><div class="val">10,002</div><div class="chg up">+3.90%（12/03 美股，前日 -2.59%）</div></div>
-    <div class="m"><div class="lbl">大盤融資維持率</div><div class="val">175.55%</div><div class="chg up">較前日 +7.02（12/03）</div><div class="sub">130% 為追繳線｜一般落在 130%～180%</div></div>
-    <div class="m"><div class="lbl">信用風險戶數</div><div class="val">7 戶</div><div class="chg down">較前日 -12 戶</div><div class="sub">維持率不足 5｜追繳 0｜處分 2（12/03）</div></div>
+    <div class="m"><div class="lbl">大盤融資維持率</div><div class="val">169.67%</div><div class="chg down">較前日 -5.77（12/04）</div><div class="sub">130% 為追繳線｜一般落在 130%～180%</div></div>
+    <div class="m"><div class="lbl">信用風險戶數</div><div class="val">10 戶</div><div class="chg up">較前日 +3 戶</div><div class="sub">維持率不足 8｜追繳 0｜處分 2（12/04）</div></div>
   </div>
 <!-- ===== /DATA:MARKET ===== -->
 
@@ -393,7 +393,43 @@
   </div>
 <!-- ===== /DATA:PREOPEN ===== -->
   <!-- ===== DATA:FOCUS_NEWS ===== -->
-  <h2 id="focus">今日焦點<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/04 盤後場．依時間由新到舊．共 20 則）</span></h2>
+  <h2 id="focus">今日焦點<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/04 夜間場．依時間由新到舊．共 20 則）</span></h2>
+  <div class="card">
+    <div class="news-title"><span class="cat">個股</span><span class="ntime">12/04 20:45</span>台燿(6274) 第 3 季 EPS 12.88 元創新高 單季賺贏上半年 <a class="ref" href="#src-5023">[5023]</a></div>
+    <div class="news-body">FTNN：銅箔基板廠台燿第 3 季營收 179.48 億元、毛利率 36.9%，前三季 EPS 25.41 元；法人看好 ASIC 專案放量與 M8 等高階材料市占提升，2027 年營運延續成長。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">法人</span><span class="ntime">12/04 20:30</span>第一金(2892) 遭外資賣超 35 萬張 居外資賣超王 <a class="ref" href="#src-5024">[5024]</a></div>
+    <div class="news-body">FTNN：第一金雖新入列 00878 成分股，週五仍遭外資大賣約 35 萬張；報導另提及具 CPO 題材的面板股同遭外資調節。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">個股</span><span class="ntime">12/04 20:00</span>PCB 族群走弱 聯茂(6213) 逆勢連 5 漲累計 40.87% <a class="ref" href="#src-5025">[5025]</a></div>
+    <div class="news-body">FTNN：PCB 類股週五多數收黑，聯茂連 5 個交易日上漲、累計漲幅 40.87%，外資連 2 日買超約 20.14 億元。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">營收</span><span class="ntime">12/04 19:45</span>一詮(2486) 11 月營收 8.52 億元年增 65.55% 連 3 個月創新高 <a class="ref" href="#src-5026">[5026]</a></div>
+    <div class="news-body">FTNN：一詮散熱元件單月營收 4.19 億元、年增 142%，占比升至 49.21%；公司預期明年散熱業務營收占比可望突破五成。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">法人</span><span class="ntime">12/04 19:30</span>投信連 3 日調節金像電(2368) 合計約 83.1 億元 低軌衛星股遭減碼 <a class="ref" href="#src-5027">[5027]</a></div>
+    <div class="news-body">FTNN：投信週五同步減持兩檔低軌衛星概念股合計 6 千多張，並連續第 3 天賣超金像電，三日金額約 83.1 億元。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/04 19:15</span>矽晶圓股全面收黑 台勝科(3532) 挫 8% 嘉晶(3016) 失守百元 <a class="ref" href="#src-5028">[5028]</a></div>
+    <div class="news-body">FTNN：矽晶圓三檔指標股週五同步走低，台勝科跌約 8%、嘉晶跌破 100 元、昇陽半導體(8028) 跌 4.72%。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/04 19:13</span>川普出席台積電(2330) 亞利桑那第五期擴建動土 下一站評估德州 <a class="ref" href="#src-5029">[5029]</a></div>
+    <div class="news-body">鉅亨網引述路透：台積電美國總投資 2,650 億美元，亞利桑那將涵蓋 12 座晶圓與先進封裝設施及 1 座研發中心，第二座廠預定 2027 年第 3 季量產；白宮官員表示未安排黃仁勳隨行。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">法人</span><span class="ntime">12/04 19:00</span>永豐金(2890) 入列 00878 成分股 投信買超約 38 萬張居冠 <a class="ref" href="#src-5030">[5030]</a></div>
+    <div class="news-body">FTNN：永豐金因納入 00878 成分股，週五獲投信大買約 38 萬張，為當日投信買超第一名。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">個股</span><span class="ntime">12/04 18:45</span>美系外資首評世芯-KY(3661)「買進」目標價 5,774 元 <a class="ref" href="#src-5031">[5031]</a></div>
+    <div class="news-body">FTNN：美系外資看好 ASIC 滲透率提升、N3 平台 2027 年放量並自 2028 年轉向 N2，美系 CSP 新客戶 2027 年起貢獻營收；預估 2026～2028 年稅後淨利年複合成長 43%，毛利率可能由 21% 降至 20%。</div>
+  </div>
   <div class="card">
     <div class="news-title"><span class="cat">大盤</span><span class="ntime">12/04 17:10</span>台股本週仍漲 1,655 點 上市公司總市值重回 130 兆元 <a class="ref" href="#src-5006">[5006]</a></div>
     <div class="news-body">中央社：週五指數雖下跌 1,079.63 點，全週仍上漲 4.21%、週線連 2 紅；證交所統計上市公司總市值回升至 134 兆 2,617 億元。本週玻璃陶瓷類指數漲 16.28% 居冠，半導體類成交金額占全體 34.88%。</div>
@@ -418,9 +454,14 @@
     <div class="news-title"><span class="cat">營收</span><span class="ntime">12/04</span>展碁(6776) 11 月營收 36.28 億元年增近 4 成 連 2 個月寫新高 <a class="ref" href="#src-5011">[5011]</a></div>
     <div class="news-body">中央社：展碁 11 月營收 36.28 億元，年增 39.36%，連續兩個月創單月新高。</div>
   </div>
+  <details class="more"><summary>▾ 更多焦點（再看 5 則）</summary>
   <div class="card">
     <div class="news-title"><span class="cat">匯率</span><span class="ntime">12/04 16:06</span>新台幣貶 3.5 分 收 32.981 元 <a class="ref" href="#src-5012">[5012]</a></div>
     <div class="news-body">中央社：新台幣兌美元收 32.981 元，成交金額 23.88 億美元；盤中最低 33.074 元，一度貶破 33 元。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">期貨</span><span class="ntime">12/04 15:49</span>市場變數升溫 台指期夜盤回防 4 萬點關卡 <a class="ref" href="#src-5032">[5032]</a></div>
+    <div class="news-body">工商時報：黃仁勳國會聽證與市場預期聯準會 12 月升息，夜盤盤中跌 81 點暫報 40,601 點；群益期貨指外資期現貨與自營商選擇權籌碼偏保守，11/30 多方缺口未破前短線拉回仍可審慎看待。</div>
   </div>
   <div class="card">
     <div class="news-title"><span class="cat">法人</span><span class="ntime">12/04 15:23</span>外資反手提款 412 億元 台股重挫千點丟 5 日線 <a class="ref" href="#src-5013">[5013]</a></div>
@@ -434,47 +475,6 @@
     <div class="news-title"><span class="cat">大盤</span><span class="ntime">12/04 15:09</span>台股開高走低震盪達 1,528 點 收跌 1,079 點週線連 2 紅 <a class="ref" href="#src-5015">[5015]</a></div>
     <div class="news-body">中央社：8 大類股皆墨，僅資訊服務、數位雲端類股收紅；成交金額 8,507.67 億元。投顧人士指市場預期下週聯準會利率決議，買盤轉趨觀望。</div>
   </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">期貨</span><span class="ntime">12/04 14:03</span>12 月台股期指跌 1,332 點 收 40,690 點 <a class="ref" href="#src-5016">[5016]</a></div>
-    <div class="news-body">中央社（Yahoo股市轉載）：12 月台指期收 40,690 點，跌 1,332 點，跌幅大於現貨，轉為逆價差。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">大盤</span><span class="ntime">12/04 13:40</span>台股收盤重挫 1,079.63 點 收 40,963.46 點失守 41,000 點 台積電(2330) 跌 55 元 <a class="ref" href="#src-4983">[4983]</a></div>
-    <div class="news-body">NOWnews：加權指數以 42,348.64 點開出、盤中最高 42,466.63 點，隨後一路走低，收盤距盤中低點僅約 25 點，跌幅 2.57%。台積電收 2,260 元、聯發科(2454) 跌 145 元、鴻海(2317) 跌 5 元；信驊(5274) 逆勢漲 610 元收 12,135 元。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/04 13:19</span>半導體類股盤中跌 2.09% 成交額 2,296 億元占大盤逾三成 <a class="ref" href="#src-4984">[4984]</a></div>
-    <div class="news-body">鉅亨網：13:19 半導體業指數下跌 2.09%，上漲 13 家、下跌 81 家；台勝科(3532) 跌 8.52% 領跌。該類股近 5 日漲 8.61%，仍優於加權指數同期 7.38%。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/04 13:11</span>實體 AI 蓄勢待發 法人看好矽力-KY(6415)、祥碩(5269) 等 IC 設計股 <a class="ref" href="#src-5017">[5017]</a></div>
-    <div class="news-body">經濟日報：法人指實體人工智慧短期最明確商機在零組件用量提升，IC 設計廠商風險較整機低，可望較早反映於營運表現。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/04 13:03</span>明年半導體 IP 股 法人點名力旺(3529)、M31(6643)、晶心科(6533) <a class="ref" href="#src-5018">[5018]</a></div>
-    <div class="news-body">經濟日報：異質整合、Chiplet 及 HBM 需求升溫，IP 價值量與權利金收入可望同步提升，法人看好 2027 年產業成長動能轉強。</div>
-  </div>
-  <details class="more"><summary>▾ 更多焦點（再看 5 則）</summary>
-  <div class="card">
-    <div class="news-title"><span class="cat">個股</span><span class="ntime">12/04 12:02</span>比特幣崩、資安股噴出 安碁資訊(6690) 獲投顧上調目標價至 305 元 <a class="ref" href="#src-5019">[5019]</a></div>
-    <div class="news-body">Yahoo股市：龍頭券商旗下投顧指安碁資訊受惠企業擴大資安支出，並以 AI 提升營運效率，上修今、明兩年獲利預估，目標價由 215 元調升至 305 元；同日中華資安、驊宏資等資安股走強。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/04 11:49</span>龍科擴建案核定 台積電(2330)：持續與主管機關合作評估建廠用地 <a class="ref" href="#src-4985">[4985]</a></div>
-    <div class="news-body">中央社：龍潭科學園區擴建計畫獲核定，台積電回應將持續與主管機關合作評估建廠用地；中央社早安世界報導目標 2028 年底進駐建廠。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/04 11:46</span>川普稱與聯準會主席華許通話 談美國經濟強勁表現 <a class="ref" href="#src-4986">[4986]</a></div>
-    <div class="news-body">中央社：美國總統川普表示與聯準會主席華許通話，討論美國經濟表現；市場關注 12/9 聯準會利率決議。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">總經</span><span class="ntime">12/04 11:35</span>AI 改寫經濟結構 今年民間消費占 GDP 比重估跌破 4 成 <a class="ref" href="#src-4987">[4987]</a></div>
-    <div class="news-body">中央社：AI 相關投資與出口大幅成長，推升 GDP 規模，民間消費占比估將降至 4 成以下。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/04 11:17</span>川普：共和黨可放手調查黃仁勳 不排除改變支持立場 <a class="ref" href="#src-4988">[4988]</a></div>
-    <div class="news-body">中央社：黃仁勳參院聽證後，川普表態共和黨議員可自行調查，並未排除調整對輝達執行長的支持。</div>
-  </div>
   </details>
 <!-- ===== /DATA:FOCUS_NEWS ===== -->
 
@@ -482,6 +482,7 @@
   <h2 id="broker">12/04 券商報告摘要</h2>
   <div class="card">
     <ul class="sum-list">
+      <li>世芯-KY（3661）：美系外資首次納入研究範圍，給予「買進」、目標價 5,774 元；看好 ASIC 滲透率提升、N3 平台 2027 年放量並於 2028 年轉向 N2，美系 CSP 新客戶 2027 年起貢獻營收、可望成為第二大客戶；風險為一站式業務占比提升使毛利率由 21% 降至 20%（FTNN 12/04 18:45，券商名稱未載）<a class="ref" href="#src-5031">[5031]</a></li>
       <li>安碁資訊（6690）：龍頭券商旗下投顧維持「買進」、目標價 305 元（前值 215 元）；看好企業擴大資安支出，公司並以 AI 提升營運效率，上修今、明兩年獲利預估，以明年獲利約 20 倍本益比評價（Yahoo股市 12/04 12:02，券商名稱未載）<a class="ref" href="#src-5019">[5019]</a></li>
       <li>聯亞（3081）：麥格理證券對聯亞 2028 年擴產展望樂觀，給予目標價 3,370 元，報導未揭露評等；聯亞 12/03 股價亮燈漲停（工商時報 12/03 11:35）<a class="ref" href="#src-4959">[4959]</a></li>
       <li>台達電（2308）：摩根大通維持「加碼」、目標價 2,150 元；看好與施耐德電機的研發合作，認為台達電具成為施耐德運動控制方案 ODM 夥伴的潛力，並估第 4 季營收可望破 2,000 億元（旺得富理財網 12/03 11:12）<a class="ref" href="#src-4951">[4951]</a></li>
@@ -490,6 +491,11 @@
   </div>
   <table>
     <tr><th>日期</th><th>券商</th><th>個股</th><th>評等</th><th>目標價</th><th>一句話重點</th></tr>
+    <tr>
+      <td class="num">12/04</td><td><span class="tag">外資</span>★未具名美系外資</td><td>世芯-KY (3661)</td><td><span class="up">買進</span><br><span class="muted">首次納入</span></td>
+      <td class="num">5,774<br><span class="muted">首評</span></td>
+      <td class="muted">ASIC 滲透率提升、N3／N2 放量、美系 CSP 新客戶 2027 年起貢獻（FTNN 12/04 18:45）<a class="ref" href="#src-5031">[5031]</a></td>
+    </tr>
     <tr>
       <td class="num">12/04</td><td><span class="tag">內資</span>★未具名投顧</td><td>安碁資訊 (6690)</td><td><span class="up">買進</span><br><span class="muted">維持．調升目標價</span></td>
       <td class="num">305<br><span class="muted">前值 215</span></td>
@@ -525,11 +531,6 @@
       <td class="num">8,800<br><span class="muted">前值 待確認</span></td>
       <td class="muted">Kyber Galaxy 中背板採 M10 等級 CCL 受惠（經濟日報 12/02 20:20）<a class="ref" href="#src-4908">[4908]</a></td>
     </tr>
-    <tr>
-      <td class="num">12/02</td><td><span class="tag">外資</span>摩根士丹利</td><td>嘉澤 (3533)</td><td><span class="up">優於大盤</span><br><span class="muted">報導未揭露是否調整</span></td>
-      <td class="num">2,500<br><span class="muted">前值 待確認</span></td>
-      <td class="muted">SOCAMM 連接器主要受惠廠商（經濟日報 12/02 20:20）<a class="ref" href="#src-4908">[4908]</a></td>
-    </tr>
   </table>
 <!-- ===== /DATA:BROKER ===== -->
 
@@ -545,6 +546,16 @@
   <details class="srcbox">
   <summary>📎 點開查看本日全部引用來源</summary>
   <ol class="srcs">
+    <li id="src-5023"><a href="https://www.ftnn.com.tw/news/602512" target="_blank" rel="noopener">FTNN新聞網｜Q3狂賺12.88元創歷史新高、超越上半年總和！「銅箔基板大廠」ASIC專案持續放量（12/04 20:45）</a></li>
+    <li id="src-5024"><a href="https://www.ftnn.com.tw/news/602517" target="_blank" rel="noopener">FTNN新聞網｜成為00878新血還不夠？第一金遭外資狠砍35萬張淪賣超王（12/04 20:30）</a></li>
+    <li id="src-5025"><a href="https://www.ftnn.com.tw/news/602486" target="_blank" rel="noopener">FTNN新聞網｜PCB唯一贏家！「這檔」狂飆連5漲40.87%　外資投20.14億元連2天進場（12/04 20:00）</a></li>
+    <li id="src-5026"><a href="https://www.ftnn.com.tw/news/602506" target="_blank" rel="noopener">FTNN新聞網｜明年散熱業務營收占比有望突破5成！「散熱元件廠」11月營收年增逾6成（12/04 19:45）</a></li>
+    <li id="src-5027"><a href="https://www.ftnn.com.tw/news/602484" target="_blank" rel="noopener">FTNN新聞網｜低軌衛星遭殺！投信減倉「這2檔」6千多張　連砍金像電3刀帶走83.1億元（12/04 19:30）</a></li>
+    <li id="src-5028"><a href="https://www.ftnn.com.tw/news/602464" target="_blank" rel="noopener">FTNN新聞網｜矽晶圓收一片慘綠！3檔指標股全收黑「台勝科挫8%」（12/04 19:15）</a></li>
+    <li id="src-5029"><a href="https://news.cnyes.com/news/id/6680687" target="_blank" rel="noopener">鉅亨網｜川普親赴動土！台積電2650億美元美國布局再推進 下一站瞄準德州（12/04 19:13）</a></li>
+    <li id="src-5030"><a href="https://www.ftnn.com.tw/news/602498" target="_blank" rel="noopener">FTNN新聞網｜入列00878成分股帶旺！永豐金獲投信瘋搶38萬張奪買超王（12/04 19:00）</a></li>
+    <li id="src-5031"><a href="https://www.ftnn.com.tw/news/602469" target="_blank" rel="noopener">FTNN新聞網｜外資高喊買進！「這檔」目標價5774元、三大成長動能助力挹注（12/04 18:45）</a></li>
+    <li id="src-5032"><a href="https://www.ctee.com.tw/news/20261204701227-430202" target="_blank" rel="noopener">工商時報｜市場變數升溫 台指期夜盤回防4萬關卡（12/04 15:49）</a></li>
     <li id="src-5006"><a href="https://www.cna.com.tw/news/afe/202612040215.aspx" target="_blank" rel="noopener">中央社｜台股本週震盪上漲1655點　上市公司總市值重回130兆元（12/04 17:10）</a></li>
     <li id="src-5007"><a href="https://www.cna.com.tw/news/afe/202612040198.aspx" target="_blank" rel="noopener">中央社｜台積電獲准赴日投資18.8億美元　與Sony合攻影像感測器（12/04）</a></li>
     <li id="src-5008"><a href="https://www.cna.com.tw/news/afe/202612040193.aspx" target="_blank" rel="noopener">中央社｜貿聯11月營收110億元歷史次高　全年衝千億（12/04）</a></li>
@@ -555,21 +566,12 @@
     <li id="src-5013"><a href="https://udn.com/news/story/7251/9920454" target="_blank" rel="noopener">經濟日報（聯合新聞網）｜外資一夕變臉！反手提款412億元 台股重挫千點丟5日線（12/04 15:23）</a></li>
     <li id="src-5014"><a href="https://www.cna.com.tw/news/afe/202612040152.aspx" target="_blank" rel="noopener">中央社｜三大法人賣超台股411.47億元（12/04 15:10）；MoneyDJ｜12/4櫃買市場三大法人合計賣超102.00億元</a></li>
     <li id="src-5015"><a href="https://www.cna.com.tw/news/afe/202612040151.aspx" target="_blank" rel="noopener">中央社｜台股開高走低震盪達1528點　收跌1079點週線連2紅（12/04 15:09）</a></li>
-    <li id="src-5016"><a href="https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E6%9C%9F%E6%8C%87-12%E6%9C%88%E5%8F%B0%E8%82%A1%E6%9C%9F%E6%8C%87%E8%B7%8C1332%E9%BB%9E-060321200.html" target="_blank" rel="noopener">中央社（Yahoo股市）｜【台股期指】12月台股期指跌1332點（12/04 14:03）</a></li>
-    <li id="src-4983"><a href="https://www.nownews.com/news/6898173" target="_blank" rel="noopener">NOWnews｜台股收盤重挫逾千點！加權指數跌2.57%失守41K關卡 台積電跌55元（12/04 13:40）</a></li>
-    <li id="src-4984"><a href="https://news.cnyes.com/news/id/6680283" target="_blank" rel="noopener">鉅亨網｜盤中速報 - 半導體業類股表現疲軟，跌幅2.09%，總成交額2,296.20億（12/04 13:19）</a></li>
-    <li id="src-5017"><a href="https://udn.com/news/story/7251/9920112" target="_blank" rel="noopener">經濟日報（聯合新聞網）｜實體AI蓄勢待發 法人看好兩檔IC設計股可望受惠（12/04 13:11）</a></li>
-    <li id="src-5018"><a href="https://udn.com/news/story/7251/9920094" target="_blank" rel="noopener">經濟日報（聯合新聞網）｜明年半導體IP股誰最旺？法人點名力旺、M31、晶心科等受惠（12/04 13:03）</a></li>
     <li id="src-5019"><a href="https://tw.stock.yahoo.com/news/%E6%AF%94%E7%89%B9%E5%B9%A3%E6%85%98%E5%B4%A9-%E8%B3%87%E5%AE%89%E8%82%A1%E5%8D%BB%E5%99%B4%E5%87%BA-%E5%AE%89%E7%A2%81%E8%B3%87%E8%A8%8A-%E4%B8%AD%E8%8F%AF%E8%B3%87%E5%AE%89-%E9%A9%8A%E5%AE%8F%E8%B3%87-040254792.html" target="_blank" rel="noopener">Yahoo股市｜比特幣慘崩、資安股卻噴出！安碁資訊、中華資安、驊宏資…這檔靠AI放大獲利：目標價大升42％（12/04 12:02）</a></li>
-    <li id="src-4985"><a href="https://www.cna.com.tw/news/afe/202612040081.aspx" target="_blank" rel="noopener">中央社｜龍科擴建案核定　台積電：持續與主管機關合作評估建廠用地（12/04 11:49）</a></li>
-    <li id="src-4986"><a href="https://www.cna.com.tw/news/aopl/202612040080.aspx" target="_blank" rel="noopener">中央社｜川普稱與聯準會主席華許通話　談美國經濟強勁表現（12/04 11:46）</a></li>
-    <li id="src-4987"><a href="https://www.cna.com.tw/news/afe/202612040078.aspx" target="_blank" rel="noopener">中央社｜AI改寫經濟結構　今年民間消費占GDP比重估跌破4成（12/04 11:35）</a></li>
-    <li id="src-4988"><a href="https://www.cna.com.tw/news/aopl/202612040061.aspx" target="_blank" rel="noopener">中央社｜川普：共和黨可放手調查黃仁勳　不排除改變支持立場（12/04 11:17）</a></li>
     <li id="src-4959"><a href="https://www.ctee.com.tw/news/20261203700989-430201" target="_blank" rel="noopener">工商時報｜12／3盤中熱門焦點股（12/03 11:35）</a></li>
     <li id="src-4951"><a href="https://tw.stock.yahoo.com/news/%E5%8F%B0%E9%81%94%E9%9B%BB%E6%BC%B2%E5%81%9C%E5%8E%9F%E5%9B%A0%E6%89%BE%E5%88%B0%E4%BA%86-%E5%B0%8F%E6%91%A9-1%E7%90%86%E7%94%B1-%E5%96%8A%E5%8A%A0%E7%A2%BC-%E6%9C%80%E6%96%B0%E7%9B%AE%E6%A8%99%E5%83%B9%E6%9B%9D%E5%85%89-031212859.html" target="_blank" rel="noopener">旺得富理財網（Yahoo）｜台達電漲停原因找到了！小摩「1理由」喊加碼 最新目標價曝光（12/03 11:12）</a></li>
     <li id="src-4933"><a href="https://tw.stock.yahoo.com/news/eps%E4%BC%B0322-59%E5%89%A9284-45%E5%85%83-%E9%BE%8D%E9%A0%AD%E6%B3%95%E4%BA%BA%E6%90%96%E9%A0%AD-%E9%80%99%E5%A4%A7%E5%BB%A0-092600835.html" target="_blank" rel="noopener">FTNN新聞網（Yahoo）｜EPS估322.59剩284.45元！龍頭法人搖頭「這大廠」目標價砍19%（12/03 17:26）</a></li>
     <li id="src-4908"><a href="https://money.udn.com/money/story/5607/9916409" target="_blank" rel="noopener">經濟日報｜輝達與 SpaceX 合作推出 Kyber Galaxy 大摩看好台光電、嘉澤與鴻海（12/02 20:20）</a></li>
-    <li id="src-5020"><a href="https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&amp;response=json" target="_blank" rel="noopener">臺灣證券交易所 FMTQIK／MI_MARGN／BFIJ4U_TREND 與大盤融資維持率：加權指數、成交值 12/04 官方值；融資餘額、大盤融資維持率、信用風險戶數 12/03 官方值（data/market 自動擷取，12/04 17:40 版）</a></li>
+    <li id="src-5020"><a href="https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&amp;response=json" target="_blank" rel="noopener">臺灣證券交易所 FMTQIK／MI_MARGN／BFIJ4U_TREND 與大盤融資維持率：加權指數、成交值、融資餘額、大盤融資維持率、信用風險戶數皆為 12/04 官方值（data/market 自動擷取，12/04 20:43 版）</a></li>
     <li id="src-5021"><a href="https://ec.ltn.com.tw/article/breakingnews/5662480" target="_blank" rel="noopener">費城半導體 SOX 12/03 美股收盤 10,002.29 點、+3.90%（自由財經 12/04 06:04）</a></li>
     <li id="src-5022"><a href="https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261204&amp;type=IND&amp;response=json" target="_blank" rel="noopener">臺灣證券交易所 每日收盤行情 MI_INDEX（自動擷取，資料日 12/04）</a></li>
 </ol>
