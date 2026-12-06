@@ -1,7 +1,7 @@
 {
   "revenue": {
     "kind": "revenue",
-    "ts": "2026-12-06T20:05:02",
+    "ts": "2026-12-06T23:05:01",
     "fetch": "mops 2026-11 243 {'L0': 127, 'L1': 13, 'O0': 99, 'O1': 4}\nlatest 2026-11 rows 243 high12 0 changed False\n",
     "status": "nochange"
   },
@@ -19,7 +19,7 @@
   },
   "material": {
     "kind": "material",
-    "ts": "2026-12-06T20:15:04",
+    "ts": "2026-12-06T23:15:03",
     "fetch": "no change 891\n",
     "status": "nochange"
   },
