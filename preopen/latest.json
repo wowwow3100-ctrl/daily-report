@@ -1,67 +1,79 @@
 {
- "updated": "2026-12-04 06:41",
- "date": "2026-12-04",
- "label": "12/04 06:41",
+ "updated": "2026-12-07 06:41",
+ "date": "2026-12-07",
+ "label": "12/07 06:41",
  "items": [
   {
    "cat": "美股",
-   "title": "美股收盤》道瓊中止連7紅！費半勁揚3.9％ 台積電ADR漲逾1％",
-   "url": "https://ec.ltn.com.tw/article/breakingnews/5662480",
-   "src": "自由財經"
+   "title": "〈美股盤後〉非農意外爆冷 輝達下殺近8% 台積電ADR跌超4% 費半崩逾6%",
+   "url": "https://news.cnyes.com/news/id/6681027",
+   "src": "鉅亨網"
+  },
+  {
+   "cat": "美股",
+   "title": "美股23小時交易12/7登場！台灣投資人怎參與 5大重點一次看",
+   "url": "https://news.tvbs.com.tw/money/4061365",
+   "src": "TVBS"
   },
   {
    "cat": "ADR",
-   "title": "台積電ADR3日上漲5.44美元漲幅1.47%折台股2477.87元",
-   "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr3%E6%97%A5%E4%B8%8A%E6%BC%B25-44%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%851-47-%E6%8A%98%E5%8F%B0%E8%82%A12477-87%E5%85%83-214648896.html",
-   "src": "Yahoo股市"
+   "title": "盤中速報 - 台積電ADR(TSM-US)大跌5.02%，報357.18美元",
+   "url": "https://news.cnyes.com/news/id/6680932",
+   "src": "鉅亨網"
+  },
+  {
+   "cat": "ADR",
+   "title": "費半週線仍收紅 日月光ADR週漲9%",
+   "url": "https://tw.news.yahoo.com/%E8%B2%BB%E5%8D%8A%E9%80%B1%E7%B7%9A%E4%BB%8D%E6%94%B6%E7%B4%85-%E6%97%A5%E6%9C%88%E5%85%89adr%E9%80%B1%E6%BC%B29-230000426.html",
+   "src": "Yahoo新聞"
   },
   {
    "cat": "期貨",
-   "title": "【盤前】比特幣慘跌費半飆漲3.9%！台指夜盤漲239點 台股今拚續攻",
-   "url": "https://www.setn.com/news/1949274",
-   "src": "三立新聞網"
+   "title": "台指期夜盤守4萬「不代表利空不存在」！AI股逆風中",
+   "url": "https://www.businesstoday.com.tw/article/category/183008/post/202612050002/",
+   "src": "今周刊"
   },
   {
-   "cat": "期貨",
-   "title": "AI威脅加密技術比特幣暴跌12％！美股費半破萬點、台指期夜盤漲239點",
-   "url": "https://www.chinatimes.com/realtimenews/20261204000956-260410",
-   "src": "中時新聞網"
-  },
-  {
-   "cat": "國際",
-   "title": "川普透露與Fed主席通話 讚經濟強勁但重申應降息",
-   "url": "https://www.ftvnews.com.tw/news/detail/2026C04W0048",
-   "src": "民視新聞網"
-  },
-  {
-   "cat": "國際",
-   "title": "黃仁勳參院聽證再談對中晶片出口：與中國脫鉤等於讓出半個世界市場",
-   "url": "https://news.cnyes.com/news/id/6679853",
+   "cat": "數據",
+   "title": "美國非農爆冷！11月就業意外減少6千人 Fed升息路徑添變數",
+   "url": "https://news.cnyes.com/news/id/6680679",
    "src": "鉅亨網"
   },
   {
    "cat": "數據",
-   "title": "美國初領失業金人數降至18.1萬人 創1960年代以來新低",
-   "url": "https://www.cna.com.tw/news/aopl/202612030328.aspx",
-   "src": "中央社"
+   "title": "12月7日 五件財經大事搶先看",
+   "url": "https://money.udn.com/money/story/5607/9924030",
+   "src": "經濟日報"
   },
   {
-   "cat": "數據",
-   "title": "營收速報 - 2026年12月3日台股中小型公司11月營收一覽（新增56家）",
-   "url": "https://news.cnyes.com/news/id/6678825",
-   "src": "鉅亨網"
-  },
-  {
-   "cat": "個股",
-   "title": "南亞科營收／11月473億元、年增365% 連13個月創新高",
-   "url": "https://udn.com/news/story/7252/9918178",
+   "cat": "國際",
+   "title": "Fed本周調升利率1碼已成市場共識 美明年升息次數盯兩大指標",
+   "url": "https://udn.com/news/story/6811/9922593",
    "src": "聯合新聞網"
   },
   {
+   "cat": "國際",
+   "title": "〈台幣〉股匯雙殺力守33元內 外匯局長：聯準會恐一路升息到明年Q1",
+   "url": "https://news.cnyes.com/news/id/6680489",
+   "src": "鉅亨網"
+  },
+  {
+   "cat": "國際",
+   "title": "日美財長會談後 日圓盤中一度貶至161.1",
+   "url": "https://www.cna.com.tw/news/aopl/202612040090.aspx",
+   "src": "中央社"
+  },
+  {
    "cat": "個股",
-   "title": "精測營收／11月首破8億元、年增逾一倍 連9月創高",
-   "url": "https://money.udn.com/money/story/11074/9918523",
-   "src": "經濟日報"
+   "title": "輝達嚴查台灣出貨 供應鏈應變",
+   "url": "https://www.ctee.com.tw/news/20261207700040-439901",
+   "src": "工商時報"
+  },
+  {
+   "cat": "個股",
+   "title": "科技巨頭重摔+輝達調查台廠出貨 週一台股首當其衝",
+   "url": "https://tw.stock.yahoo.com/news/%E7%A7%91%E6%8A%80%E5%B7%A8%E9%A0%AD%E9%87%8D%E6%91%94-%E8%BC%9D%E9%81%94%E8%AA%BF%E6%9F%A5%E5%8F%B0%E5%BB%A0%E5%87%BA%E8%B2%A8-%E9%80%B1-%E5%8F%B0%E8%82%A1%E9%A6%96%E7%95%B6%E5%85%B6%E8%A1%9D-041902146.html",
+   "src": "Yahoo股市"
   }
  ]
 }
