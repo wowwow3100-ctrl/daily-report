@@ -249,7 +249,7 @@
     <h1 class="logo">旺來<small>台股情報站</small></h1>
     <div class="head-right">
       <div style="display:flex;gap:10px;align-items:center;">
-        <div class="stamp" id="updated">2026/12/06（週日）收盤場次</div>
+        <div class="stamp" id="updated">2026/12/06（週日）盤後場次</div>
         <div class="setwrap">
           <button class="setbtn" id="setbtn" title="顯示設定" aria-label="顯示設定"><svg class="wl-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg>設定</button>
           <div class="setpanel" id="setpanel">
@@ -390,7 +390,23 @@
   </div>
 <!-- ===== /DATA:PREOPEN ===== -->
   <!-- ===== DATA:FOCUS_NEWS ===== -->
-  <h2 id="focus">今日焦點<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/06 收盤場．依時間由新到舊．共 20 則）</span></h2>
+  <h2 id="focus">今日焦點<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/06 盤後場．依時間由新到舊．共 20 則）</span></h2>
+  <div class="card">
+    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/06 16:30</span>輝達重查出貨震動供應鏈 法人估伺服器組裝影響較直接、ASIC 相對無礙 <a class="ref" href="#src-5116">[5116]</a></div>
+    <div class="news-body">經濟日報（中央社）：兆豐國際投顧留政鈺分析，已核准未出貨訂單可能也須重新接受輝達全球貿易合規審查、通常超過 8 週；散熱、滑軌、機殼、電源、PCB 與 CCL 等機櫃零組件影響看停貨時程，晶圓代工、封測與 AWS、Google 等 ASIC 供應鏈相對不受影響。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/06 14:39</span>華碩(2357) 發重訊駁斥輝達暫停 AI 伺服器出貨傳聞 仁寶(2324) 跟進否認 <a class="ref" href="#src-5117">[5117]</a></div>
+    <div class="news-body">鉅亨網：華碩回應證交所詢問，強調伺服器營運與出貨遵循規範正常進行，已核准客戶專案未遞延；仁寶同步發重訊澄清。華碩並稱對明年伺服器營收至少雙位數成長具高度把握。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">觀點</span><span class="ntime">12/06 13:22</span>安聯投信：台股進入類股分化期 聚焦 FOMC 與美國 CPI 兩大變數 <a class="ref" href="#src-5118">[5118]</a></div>
+    <div class="news-body">鉅亨網：安聯投信台股團隊認為 12/4 爆量收黑後，觀察重點從「反彈能走多遠」轉向「高檔籌碼能否穩定」；FOMC 12/8～9 召開、隨後公布 11 月 CPI，將牽動美債殖利率與科技股評價。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">觀點</span><span class="ntime">12/06 12:46</span>台股本週面臨四大變數 富邦投顧：16 日結算前不排除跌破 4 萬點 <a class="ref" href="#src-5119">[5119]</a></div>
+    <div class="news-body">自由財經：法人點名輝達季報、聯準會會議、CPI、台積電(2330) 營收與除息四大變數；富邦投顧維持明年底 55,000 點看法但過程顛簸，統一投顧估 2027 年指數區間 33,000～48,000 點。</div>
+  </div>
   <div class="card">
     <div class="news-title"><span class="cat">國際</span><span class="ntime">12/06 11:10</span>美國 10 月通膨創 3 年新高 市場預期聯準會下週重啟升息 <a class="ref" href="#src-5107">[5107]</a></div>
     <div class="news-body">中央社：FOMC 12/8～9 召開會議，聯準會偏好的 10 月通膨指標升至 3.8%、創 3 年新高；11 月非農就業意外萎縮但失業率降至 4.0%，KPMG 經濟學家認為控制通膨一方將占上風。</div>
@@ -400,33 +416,42 @@
     <div class="news-body">TVBS新聞網：分析師林漢偉認為週一台股面臨 4 萬點保衛戰，防守重點在月線與 4 萬點年線，並觀察台積電 11 月營收與國安基金動向；點名馬斯克概念股與資安軟體股為下週盤面焦點。</div>
   </div>
   <div class="card">
+    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/06 10:00</span>高盛：2028 年後 AI 半導體重心轉向先進封裝、ASIC、背面供電 <a class="ref" href="#src-5120">[5120]</a></div>
+    <div class="news-body">鉅亨網：高盛報告估 2028 年客製化 ASIC 將占 AI 加速器出貨約 60%，GPU 仍占營收約 75%；看好台積電(2330) A16 背面供電與 CoWoS、CoPoS、SoIC 先進封裝，聯電(2303)、世界(5347) 則聚焦特殊製程與矽中介層。</div>
+  </div>
+  <div class="card">
     <div class="news-title"><span class="cat">美股</span><span class="ntime">12/06 09:39</span>美股 23 小時交易 12/7 上路 台灣白天時段即可交易美股 <a class="ref" href="#src-5109">[5109]</a></div>
     <div class="news-body">經濟日報（Yahoo新聞）：那斯達克與 NYSE Arca 延長交易於美東 12/6 晚間 9 時（台北 12/7 上午 10 時）啟動，冬令夜盤對應台灣 10 時至 17 時；金管會表示台股延長交易未取得社會共識前暫不實施。</div>
   </div>
   <div class="card">
-    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/06 09:21</span>輝達加強審查台灣出口 AI 伺服器 傳要求仁寶(2324)、華碩(2357) 暫停出貨 <a class="ref" href="#src-5110">[5110]</a></div>
-    <div class="news-body">TVBS新聞網：配合美國 11/19 生效的出口管制新規，輝達要求合作夥伴提交更多文件、逐批核實最終使用者；業界評估若出貨延誤，輝達每季恐有 30～40 億美元營收受波及，台灣客戶占其營收 26%～28%。</div>
+    <div class="news-title"><span class="cat">金融</span><span class="ntime">12/06</span>台灣人壽資安事件涉客戶個資 籲民眾留意冒名聯繫與詐騙 <a class="ref" href="#src-5121">[5121]</a></div>
+    <div class="news-body">中央社（華視新聞網）：中信金(2891) 子公司台灣人壽表示，行動投保建議書系統遭未經授權查詢，部分客戶姓名、身分證字號、地址及電話可能外洩，提醒民眾接獲可疑訊息應保留紀錄並與公司聯繫。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">民生</span><span class="ntime">12/06</span>台塑石化(6505)：12/7 起汽柴油不調整 連續 12 週未動 <a class="ref" href="#src-5122">[5122]</a></div>
+    <div class="news-body">中央社（華視新聞網）：台塑石化網站顯示，7 日起汽柴油價格維持不變，已連續 12 週未調整油價。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/06</span>日銀傳本月再度升息 若成真為今年第三次 <a class="ref" href="#src-5123">[5123]</a></div>
+    <div class="news-body">經濟日報：市場傳出日本央行準備在本月會議再度升息，將是今年第三度升息；同一週美國聯準會也被預期升息 1 碼，日美利率動向成為本月市場焦點。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/06</span>銅退光進 凱旭投顧估 2027 年 CPO 出貨增 7 倍 <a class="ref" href="#src-5124">[5124]</a></div>
+    <div class="news-body">鉅亨網：凱旭投顧陳智霖分析光通訊從銅纜轉向光纖，2027 年共封裝光學（CPO）出貨估大增 7 倍，聯亞(3081)、全新(2455)、達發(6526) 等台廠搶進亞微米光學與 FAU、連接器新商機。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/06</span>手機漲價催出「修機潮」 維修業 5 年營收增 6 成破千億 <a class="ref" href="#src-5125">[5125]</a></div>
+    <div class="news-body">鉅亨網：財政部統計處資料顯示，手機漲價使消費者延後換機，維修店營收 5 年成長約 6 成、衝破新台幣千億元。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/06</span>慧友(5484) 明年本業力拚損平 攜手亞元搶攻機器人與智慧工廠 <a class="ref" href="#src-5126">[5126]</a></div>
+    <div class="news-body">鉅亨網：慧友表示明年本業目標損益兩平，並與亞元合作切入機器人與智慧工廠應用，車用與 AI 影像產品為成長方向。</div>
   </div>
   <div class="card">
     <div class="news-title"><span class="cat">觀點</span><span class="ntime">12/06 03:00</span>2027 台股八大投顧展望出爐 高點預估介於 50,000～57,000 點 <a class="ref" href="#src-5087">[5087]</a></div>
     <div class="news-body">工商時報：群益、凱基、中信、第一金、永豐、富邦、兆豐、統一八大投顧預估明年台股高點 50,000～57,000 點、低點 33,000～37,500 點，其中中信投顧 57,000 點最樂觀；法人估明年企業獲利年增約 25%～30%，並稱行情由「瘋牛」轉向「慢牛」。</div>
   </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">籌碼</span><span class="ntime">12/06 03:00</span>上週收復月線及年線 15 檔外資買超、技術面轉強個股整理 <a class="ref" href="#src-5088">[5088]</a></div>
-    <div class="news-body">工商時報：台股上週收復月線及年線，整理外資買超、技術與籌碼面同步轉強的 15 檔個股，包括長榮(2603)、中鼎(9933)、定穎投控(3715) 等。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">觀點</span><span class="ntime">12/06 03:00</span>摩爾投顧林鈺凱：本週聚焦 Fed 與外資動向 估指數 40,000～43,000 點區間震盪 <a class="ref" href="#src-5089">[5089]</a></div>
-    <div class="news-body">工商時報專家看盤：林鈺凱認為 12/4 重挫後台股將回歸區間整理，資金可能在中小型股間輪動。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">觀點</span><span class="ntime">12/06 03:00</span>葉良超：外資買賣方向反覆、台指期淨空單仍多 上檔賣壓重 <a class="ref" href="#src-5090">[5090]</a></div>
-    <div class="news-body">工商時報專家看盤：外資現貨進出反覆，加上台指期仍維持大量淨空單，反彈缺乏穩定的法人資金支撐，須留意買盤動向。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">觀點</span><span class="ntime">12/06 03:00</span>趙彭博：台積電(2330) 扮反彈先鋒 半導體與 AI 族群輪動為觀察重點 <a class="ref" href="#src-5091">[5091]</a></div>
-    <div class="news-body">工商時報專家看盤：若台積電維持強勢，搭配半導體及 AI 族群輪動，指數有機會向上挑戰季線。</div>
-  </div>
+  <details class="more"><summary>▾ 更多焦點（再看 5 則）</summary>
   <div class="card">
     <div class="news-title"><span class="cat">產業</span><span class="ntime">12/06 02:38</span>台積電(2330) 亞利桑那新廠動工 川普現場把投資額喊到 4,000 億美元 <a class="ref" href="#src-5092">[5092]</a></div>
     <div class="news-body">經濟日報：魏哲家致詞指鳳凰城廠累計投資上看 2,650 億美元，為美國單一外商投資最大紀錄；川普現場順勢喊價 3,650 億美元，並說不如湊整數到 4,000 億美元。</div>
@@ -446,31 +471,6 @@
   <div class="card">
     <div class="news-title"><span class="cat">產業</span><span class="ntime">12/06 02:13</span>蘇姿丰、陳福陽、艾蒙在台積電(2330) 動土典禮上直接要產能 <a class="ref" href="#src-5095">[5095]</a></div>
     <div class="news-body">經濟日報：超微、博通、高通執行長上台致詞時當面向魏哲家「要產能」，顯示先進製程與先進封裝產能吃緊、AI 訂單供不應求。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">除權息</span><span class="ntime">12/06</span>台積電(2330) 12/10 除息 7 元 市場關注能否第 24 度當日填息 <a class="ref" href="#src-5096">[5096]</a></div>
-    <div class="news-body">經濟日報：台積電 12/10 除息、最後買進日 12/9；過去季配息多次於除息當天完成填息，此次觀察能否第 24 度當日達陣。</div>
-  </div>
-  <details class="more"><summary>▾ 更多焦點（再看 5 則）</summary>
-  <div class="card">
-    <div class="news-title"><span class="cat">籌碼</span><span class="ntime">12/06</span>14 檔三大法人齊買 穩懋(3105)、世芯-KY(3661) 等列入 <a class="ref" href="#src-5097">[5097]</a></div>
-    <div class="news-body">經濟日報：整理逆風中獲外資、投信、自營商同步買超的 14 檔個股，穩懋、世芯-KY 等在列。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/06</span>輝達重查台灣受管制產品出貨 估牽動台廠約 303 億美元營收 <a class="ref" href="#src-5112">[5112]</a></div>
-    <div class="news-body">經濟日報：輝達因內控重大缺失延後申報季報，並檢視部分在台灣的受管制產品出貨是否符合美國法規，預估台廠約 303 億美元（約新台幣 9,696 億元）營收受影響。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">觀點</span><span class="ntime">12/06</span>謝金河：AI 由狂牛轉慢牛 陸 AI 晶片股最高跌 75% <a class="ref" href="#src-5113">[5113]</a></div>
-    <div class="news-body">工商時報：謝金河整理寒武紀、摩爾線程、沐曦、壁仞等中國 AI 晶片代表股，近期跌幅介於 50%～75%，並談 2027 年投資守則。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/06</span>美學者：川普卸任前 台積電(2330) 美國投資不會減少美國對台半導體依賴 <a class="ref" href="#src-5114">[5114]</a></div>
-    <div class="news-body">中央社：美國學者分析台積電擴大美國投資的影響，認為短期內美國對台灣半導體的依賴不會因此降低。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">兩岸</span><span class="ntime">12/06</span>中國人民銀行：進一步擴大內需、大力提振消費 <a class="ref" href="#src-5115">[5115]</a></div>
-    <div class="news-body">中央社：中國人民銀行表示將進一步擴大內需、提振消費。</div>
   </div>
   </details>
 <!-- ===== /DATA:FOCUS_NEWS ===== -->
@@ -542,26 +542,26 @@
   <details class="srcbox">
   <summary>📎 點開查看本日全部引用來源</summary>
   <ol class="srcs">
+    <li id="src-5116"><a href="https://money.udn.com/money/story/123398/9923430" target="_blank" rel="noopener">經濟日報（中央社）｜輝達重查出貨震動供應鏈　法人估影響伺服器組裝、ASIC無礙（12/06 16:30）</a></li>
+    <li id="src-5117"><a href="https://news.cnyes.com/news/id/6681925" target="_blank" rel="noopener">鉅亨網｜華碩重訊駁斥輝達停出AI伺服器傳聞 強調出貨合規正常（12/06 14:39）</a></li>
+    <li id="src-5118"><a href="https://news.cnyes.com/news/id/6680915" target="_blank" rel="noopener">鉅亨網｜台股進入類股分化期 法人：聚焦FOMC、美CPI風向二大變數（12/06 13:22）</a></li>
+    <li id="src-5119"><a href="https://ec.ltn.com.tw/article/breakingnews/5664496" target="_blank" rel="noopener">自由財經｜輝達季報延後公告美股重挫 台股面臨四大變數（12/06 12:46）</a></li>
     <li id="src-5107"><a href="https://www.cna.com.tw/news/aopl/202612060032.aspx" target="_blank" rel="noopener">中央社｜美10月通膨創3年新高　市場預期聯準會下週將重啟升息（12/06 11:10）</a></li>
     <li id="src-5108"><a href="https://news.tvbs.com.tw/money/4061354" target="_blank" rel="noopener">TVBS新聞網｜輝達利空！台積電、聯發科恐站不回季線　專家揭2大主流、17個股（12/06 10:00）</a></li>
+    <li id="src-5120"><a href="https://news.cnyes.com/news/id/6681596" target="_blank" rel="noopener">鉅亨網｜高盛點名2028 AI半導體投資方向！台積電先進封裝、ASIC、背面供電成新戰場（12/06 10:00）</a></li>
     <li id="src-5109"><a href="https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E5%BB%B6%E9%95%B7%E4%BA%A4%E6%98%9312-7%E4%B8%8A%E8%B7%AF-%E5%8F%B0%E7%81%A3%E6%8A%95%E8%B3%87%E4%BA%BA%E5%A6%82%E4%BD%95%E5%8F%83%E8%88%87-%E6%AC%A1%E7%9C%8B-013904371.html" target="_blank" rel="noopener">經濟日報（Yahoo新聞）｜美股延長交易12/7上路 台灣投資人如何參與一次看（12/06 09:39）</a></li>
-    <li id="src-5110"><a href="https://news.tvbs.com.tw/money/4061323" target="_blank" rel="noopener">TVBS新聞網｜晶片繞道走私？輝達急令2台廠暫停出貨　外媒估恐蒸發1280億（12/06 09:21）</a></li>
+    <li id="src-5121"><a href="https://news.cts.com.tw/cna/money/202612/202612063109047.html" target="_blank" rel="noopener">中央社（華視新聞網）｜台壽資安事件涉客戶個資 籲民眾留意冒名聯繫或詐騙（12/06）</a></li>
+    <li id="src-5122"><a href="https://news.cts.com.tw/cna/money/202612/202612063109015.html" target="_blank" rel="noopener">中央社（華視新聞網）｜台塑石化：7日起汽柴油不漲價（12/06）</a></li>
+    <li id="src-5123"><a href="https://money.udn.com/money/story/5599/9923423" target="_blank" rel="noopener">經濟日報｜日銀傳準備本月再度升息 今年來第三次、37年來首見（12/06）</a></li>
+    <li id="src-5124"><a href="https://news.cnyes.com/news/id/6680299" target="_blank" rel="noopener">鉅亨網｜銅退光進大爆發！2027年CPO出貨狂增7倍，台廠搶佔『亞微米』新藍海（12/06）</a></li>
+    <li id="src-5125"><a href="https://news.cnyes.com/news/id/6681738" target="_blank" rel="noopener">鉅亨網｜手機漲價催出「修機潮」！維修店5年營收暴增6成衝破千億（12/06）</a></li>
+    <li id="src-5126"><a href="https://news.cnyes.com/news/id/6680922" target="_blank" rel="noopener">鉅亨網｜慧友明年本業力拚損平 攜手亞元搶攻機器人與智慧工廠商機（12/06）</a></li>
     <li id="src-5087"><a href="https://www.ctee.com.tw/news/20261206700043-439901" target="_blank" rel="noopener">工商時報｜2027台股 八大投顧唱旺（12/06 03:00）</a></li>
-    <li id="src-5088"><a href="https://www.ctee.com.tw/news/20261206700020-439901" target="_blank" rel="noopener">工商時報｜15檔技術籌碼雙優 衝鋒（12/06 03:00）</a></li>
-    <li id="src-5089"><a href="https://www.ctee.com.tw/news/20261206700128-439903" target="_blank" rel="noopener">工商時報｜林鈺凱︱資金輪轉 中小型股接力衝（12/06 03:00）</a></li>
-    <li id="src-5090"><a href="https://www.ctee.com.tw/news/20261206700123-439903" target="_blank" rel="noopener">工商時報｜葉良超︱上檔賣壓重 留意買盤動向（12/06 03:00）</a></li>
-    <li id="src-5091"><a href="https://www.ctee.com.tw/news/20261206700118-439903" target="_blank" rel="noopener">工商時報｜趙彭博︱台股反彈支撐 台積扮先鋒（12/06 03:00）</a></li>
     <li id="src-5092"><a href="https://money.udn.com/money/story/5612/9922573" target="_blank" rel="noopener">經濟日報｜台積電美國新廠動工 川普喊投資加碼到4,000億美元（12/06 02:38）</a></li>
     <li id="src-5093"><a href="https://money.udn.com/money/story/123398/9922574" target="_blank" rel="noopener">經濟日報｜輝達內控出現重大缺失 季報延後 也要查台灣出貨（12/06 02:34）</a></li>
     <li id="src-5111"><a href="https://www.cna.com.tw/news/aopl/202612060004.aspx" target="_blank" rel="noopener">中央社｜川普再揮關稅大棒　警告未赴美設廠企業恐面臨300%關稅（12/06 02:22）</a></li>
     <li id="src-5094"><a href="https://money.udn.com/money/story/123398/9922555" target="_blank" rel="noopener">經濟日報｜費半4日重摔6.4% 衝擊 AI 股信心 本周聚焦 Fed 決策、博通財報和通膨數據（12/06 02:21）</a></li>
     <li id="src-5095"><a href="https://money.udn.com/money/story/5612/9922558" target="_blank" rel="noopener">經濟日報｜科技 CEO 三天王向台積要產能 凸顯 AI 訂單需求強勁（12/06 02:13）</a></li>
-    <li id="src-5096"><a href="https://money.udn.com/money/story/5607/9922614" target="_blank" rel="noopener">經濟日報｜台積電12月10日除息秀 外界關注能否第24度當日達陣（12/06）</a></li>
-    <li id="src-5097"><a href="https://money.udn.com/money/story/5607/9922557" target="_blank" rel="noopener">經濟日報｜14檔三資齊買抗市場逆風 穩懋、世芯等可望成資金避風港（12/06）</a></li>
-    <li id="src-5112"><a href="https://money.udn.com/money/story/5612/9922634" target="_blank" rel="noopener">經濟日報｜輝達查台廠牽動近兆元營收 將檢視受管制產品出貨是否符合美國法規（12/06）</a></li>
-    <li id="src-5113"><a href="https://www.ctee.com.tw/news/20261206700008-431003" target="_blank" rel="noopener">工商時報｜台股該換打法了！專家看AI狂牛變慢牛 謝金河揭2027投資守則（12/06）</a></li>
-    <li id="src-5114"><a href="https://www.cna.com.tw/news/aopl/202612060019.aspx" target="_blank" rel="noopener">中央社｜美學者分析：川普卸任前　台積電投資不會減少美對台灣半導體依賴（12/06）</a></li>
-    <li id="src-5115"><a href="https://www.cna.com.tw/news/acn/202612060030.aspx" target="_blank" rel="noopener">中央社｜中國央行：進一步擴大內需 大力提振消費（12/06）</a></li>
     <li id="src-5062"><a href="https://www.ftnn.com.tw/news/602555" target="_blank" rel="noopener">FTNN新聞網｜高盛點「15檔AI股」目標價一次看！創意喊8420元、世芯上看5774元 獨寵6強卻示警「4檔獲利恐慘摔」（12/05 07:50）</a></li>
     <li id="src-5020"><a href="https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&amp;response=json" target="_blank" rel="noopener">臺灣證券交易所 FMTQIK／MI_MARGN／BFIJ4U_TREND 與大盤融資維持率：加權指數、成交值、融資餘額、大盤融資維持率、信用風險戶數皆為 12/04 官方值（12/04 週五收盤官方值，12/05 週六、12/06 週日休市）</a></li>
     <li id="src-5022"><a href="https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261204&amp;type=IND&amp;response=json" target="_blank" rel="noopener">臺灣證券交易所 每日收盤行情 MI_INDEX（自動擷取，資料日 12/04）</a></li>
