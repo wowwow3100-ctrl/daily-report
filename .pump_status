@@ -1,9 +1,9 @@
 {
   "revenue": {
     "kind": "revenue",
-    "ts": "2026-12-05T23:05:01",
-    "fetch": "mops 2026-11 239 {'L0': 123, 'L1': 13, 'O0': 99, 'O1': 4}\nwrote 2026-11 239\nlatest 2026-11 rows 239 high12 0 changed True\n",
-    "status": "pushed"
+    "ts": "2026-12-06T13:05:02",
+    "fetch": "mops 2026-11 239 {'L0': 123, 'L1': 13, 'O0': 99, 'O1': 4}\nlatest 2026-11 rows 239 high12 0 changed False\n",
+    "status": "nochange"
   },
   "sectors": {
     "kind": "sectors",
@@ -19,9 +19,9 @@
   },
   "material": {
     "kind": "material",
-    "ts": "2026-12-05T23:15:02",
-    "fetch": "no change 1044\n",
-    "status": "nochange"
+    "ts": "2026-12-06T13:15:04",
+    "fetch": "wrote 888 details 1 days 8\n",
+    "status": "pushed"
   },
   "dbupdate": {
     "kind": "dbupdate",
