@@ -1,32 +1,32 @@
 {
   "revenue": {
     "kind": "revenue",
-    "ts": "2026-12-07T14:06:31",
-    "fetch": "fetch error: Command '['C:\\\\Users\\\\asus\\\\AppData\\\\Local\\\\Python\\\\pythoncore-3.14-64\\\\pythonw.exe', 'D:\\\\APP\\\\旺來新聞站\\\\tools\\\\fetch_revenue.py', 'D:\\\\APP\\\\_wl_data_clone\\\\revenue']' timed out after 300 seconds",
+    "ts": "2026-12-07T18:05:58",
+    "fetch": "latest 2026-11 rows 472 high12 0 changed False\n",
     "status": "pushed"
   },
   "sectors": {
     "kind": "sectors",
-    "ts": "2026-12-04T20:45:04",
-    "fetch": "no change 2026-12-04\n",
+    "ts": "2026-12-07T17:45:03",
+    "fetch": "no change 2026-12-07\n",
     "status": "nochange"
   },
   "market": {
     "kind": "market",
-    "ts": "2026-12-07T07:10:02",
+    "ts": "2026-12-07T18:10:04",
     "fetch": "no change 2026-12-04\n",
     "status": "nochange"
   },
   "material": {
     "kind": "material",
-    "ts": "2026-12-07T14:29:52",
-    "fetch": "wrote 912 details 17 days 8\n",
+    "ts": "2026-12-07T18:15:00",
+    "fetch": "detail fail 911868 code 406 查無相符資料\nwrote 1012 details 28 days 8\n",
     "status": "pushed"
   },
   "dbupdate": {
     "kind": "dbupdate",
-    "ts": "2026-12-04T22:20:02",
+    "ts": "2026-12-07T16:20:04",
     "status": "uptodate",
-    "fetch": "breadth_1000.json date=2026-12-04"
+    "fetch": "breadth_1000.json date=2026-12-07"
   }
 }
