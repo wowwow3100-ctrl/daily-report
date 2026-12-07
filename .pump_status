@@ -1,31 +1,31 @@
 {
   "revenue": {
     "kind": "revenue",
-    "ts": "2026-12-07T18:05:58",
-    "fetch": "latest 2026-11 rows 472 high12 0 changed False\n",
+    "ts": "2026-12-07T21:06:58",
+    "fetch": "mops 2026-11 536 {'L0': 270, 'L1': 24, 'O0': 233, 'O1': 9}\nwrote 2026-11 536\nlatest 2026-11 rows 536 high12 0 changed True\n",
     "status": "pushed"
   },
   "sectors": {
     "kind": "sectors",
-    "ts": "2026-12-07T17:45:03",
+    "ts": "2026-12-07T20:45:02",
     "fetch": "no change 2026-12-07\n",
     "status": "nochange"
   },
   "market": {
     "kind": "market",
-    "ts": "2026-12-07T18:20:01",
-    "fetch": "no change 2026-12-04\n",
-    "status": "nochange"
+    "ts": "2026-12-07T20:46:29",
+    "fetch": " 'sox': {'close': 9362.48, 'pct': -6.4, 'prev_pct': 3.9, 'label': '12/04'}, 'breadth': {'pct': 74.6, 'below': 411, 'n': 551, 'chg_pp': 7.4, 'light': 'r', 'date': '2026-12-07', 'label': '12/07', 'hist': [54.5, 49.8, 54.5, 48.4, 60.5, 66.2, 65.5, 77.0, 83.8, 83.6, 73.0, 81.7, 76.6, 77.1, 72.4, 68.3, 70.1, 65.8, 67.2, 74.6], 'rule': '上市櫃普通股中，近 20 日均量 1,000 張以上者，還原收盤價低於生命線的比例', 'src': '旺來資料庫', 'all_pct': 84.2, 'taiex_dist': -7.3}, 'date': '2026-12-07', 'label': '12/07', 'keep': {'rate': 244.22, 'below': 27, 'call': 14, 'exe': 4, 'risk': 45, 'rate_chg': -12.48, 'risk_chg': 35, 'date': '20261207'}}\n",
+    "status": "pushed"
   },
   "material": {
     "kind": "material",
-    "ts": "2026-12-07T18:15:00",
-    "fetch": "detail fail 911868 code 406 查無相符資料\nwrote 1012 details 28 days 8\n",
+    "ts": "2026-12-07T21:26:42",
+    "fetch": "wrote 1025 details 2 days 8\n",
     "status": "pushed"
   },
   "dbupdate": {
     "kind": "dbupdate",
-    "ts": "2026-12-07T16:20:04",
+    "ts": "2026-12-07T19:20:07",
     "status": "uptodate",
     "fetch": "breadth_1000.json date=2026-12-07"
   }
