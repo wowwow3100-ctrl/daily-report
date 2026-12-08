@@ -249,7 +249,7 @@
     <h1 class="logo">旺來<small>台股情報站</small></h1>
     <div class="head-right">
       <div style="display:flex;gap:10px;align-items:center;">
-        <div class="stamp" id="updated">2026/12/08（週二）收盤場次</div>
+        <div class="stamp" id="updated">2026/12/08（週二）盤後場次</div>
         <div class="setwrap">
           <button class="setbtn" id="setbtn" title="顯示設定" aria-label="顯示設定"><svg class="wl-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg>設定</button>
           <div class="setpanel" id="setpanel">
@@ -294,7 +294,7 @@
   <!-- ===== /WL:FEATURE ===== -->
 
   <!-- ===== DATA:MARKET ===== -->
-  <h2 id="mkt">大盤速覽<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/08 收盤場．加權指數與成交值為 12/08 收盤（中央社、三立引證交所數字，待官方檔覆核）；融資餘額為 12/07 值（12/08 官方檔晚間公布）；大盤融資維持率、信用風險戶數暫列 12/04 值，頁面載入後會自動以證交所最新官方值覆蓋；費城半導體為 12/07 美股收盤，點數依跌幅推算）</span></h2>
+  <h2 id="mkt">大盤速覽<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/08 盤後場．加權指數與成交值為 12/08 收盤（中央社引證交所數字，待官方檔覆核）；融資餘額為 12/07 值（12/08 官方值由頁面載入後自動覆蓋）；大盤融資維持率、信用風險戶數暫列 12/04 值，頁面載入後會自動以證交所最新官方值覆蓋；費城半導體為 12/07 美股收盤，點數依跌幅推算）</span></h2>
   <div class="mkt">
     <div class="m"><div class="lbl">加權指數</div><div class="val">38,976.81</div><div class="chg up">+90.53（+0.23%）（12/08）</div></div>
     <div class="m"><div class="lbl">成交值（上市）</div><div class="val">6,077 億</div><div class="chg down">較前日 -8.0%（12/08）</div></div>
@@ -392,7 +392,43 @@
   </div>
 <!-- ===== /DATA:PREOPEN ===== -->
   <!-- ===== DATA:FOCUS_NEWS ===== -->
-  <h2 id="focus">今日焦點<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/08 收盤場．依時間由新到舊．共 20 則）</span></h2>
+  <h2 id="focus">今日焦點<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/08 盤後場．依時間由新到舊．共 20 則）</span></h2>
+  <div class="card">
+    <div class="news-title"><span class="cat">美股</span><span class="ntime">12/08</span>輝達財報補交期限將至 傳部分董事對倉促交件有疑慮 <a class="ref" href="#src-5246">[5246]</a></div>
+    <div class="news-body">經濟日報：輝達財務團隊預計美東 12/9 定稿 10-Q 季報，但部分董事擔心倉促送件；若未在展延期內申報，可能影響庫藏股計畫。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">美股</span><span class="ntime">12/08</span>輝達快馬加鞭趕週三完成 10-Q 季報 部分董事考慮再延後 <a class="ref" href="#src-5247">[5247]</a></div>
+    <div class="news-body">鉅亨網：輝達內部趕在週三前完成季報，董事會內部對申報時程仍有不同意見。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">美股</span><span class="ntime">12/08</span>輝達能在最後期限交出財報嗎？董事會不願「倉促交件」 <a class="ref" href="#src-5248">[5248]</a></div>
+    <div class="news-body">風傳媒：若未在五天寬限期內申報，1,500 億美元庫藏股計畫與募資可能受影響；輝達 12/7 收 130.87 美元、跌 5.72%。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">匯市</span><span class="ntime">12/08</span>新台幣貶 2.4 分 收 32.979 元 <a class="ref" href="#src-5249">[5249]</a></div>
+    <div class="news-body">中央社：新台幣收盤小貶，成交金額 14.11 億美元。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">法人</span><span class="ntime">12/08</span>外資賣超 249 億元、市值型 ETF 遭大賣 正 2 ETF 居賣超第一 <a class="ref" href="#src-5250">[5250]</a></div>
+    <div class="news-body">經濟日報：外資賣超前十名中有 3 檔市值型 ETF，元大台灣50正2(00631L) 居賣超第一。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">法人</span><span class="ntime">12/08 15:15</span>三大法人賣超台股 281.84 億元 外資連 3 賣 <a class="ref" href="#src-5251">[5251]</a></div>
+    <div class="news-body">中央社：外資及陸資賣超 249.46 億元、投信賣超 50.54 億元、自營商買超 18.16 億元；外資連 3 日累計賣超約 768.71 億元。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">期貨</span><span class="ntime">12/08</span>台股千點震盪收紅 外資台指期淨空單 97,085 口 <a class="ref" href="#src-5252">[5252]</a></div>
+    <div class="news-body">新頭殼：資安股、穩懋(3105) 強攻；外資台指期淨空單小增 107 口至 97,085 口，仍在近 10 萬口高檔。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">期貨</span><span class="ntime">12/08</span>12 月台股期指漲 158 點 收 39,069 點 <a class="ref" href="#src-5253">[5253]</a></div>
+    <div class="news-body">中央社：12 月台指期收盤上漲 158 點，收在 39,069 點，高於現貨收盤。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/08 14:12</span>傳產股強勢 台股收漲 90.53 點 量縮至 6,000 億元 <a class="ref" href="#src-5254">[5254]</a></div>
+    <div class="news-body">中央社：盤中最低 38,243.98 點後急拉逾千點翻紅；紡織、電纜等傳產類股領漲，量能萎縮至 6,077 億元。</div>
+  </div>
   <div class="card">
     <div class="news-title"><span class="cat">台股</span><span class="ntime">12/08 13:43</span>收盤／台股逆勢漲 90 點 櫃買中小股甦醒 <a class="ref" href="#src-5224">[5224]</a></div>
     <div class="news-body">三立新聞網：加權收 38,976.81 點、漲 0.23%，櫃買指數漲 1.42%；上市櫃合計 46 檔漲停，穩懋(3105) 攻上漲停，聯發科(2454) 漲 50 元，欣興(3037) 跌 4.65%。</div>
@@ -417,6 +453,7 @@
     <div class="news-title"><span class="cat">國際</span><span class="ntime">12/08</span>中國 1 至 11 月貿易順差 1.16 兆美元創紀錄 <a class="ref" href="#src-5229">[5229]</a></div>
     <div class="news-body">中央社：中國出口強勁，前 11 月貿易順差改寫紀錄。</div>
   </div>
+  <details class="more"><summary>▾ 更多焦點（再看 5 則）</summary>
   <div class="card">
     <div class="news-title"><span class="cat">美股</span><span class="ntime">12/08</span>補交季報有變數？輝達董事傳盼再延期 <a class="ref" href="#src-5230">[5230]</a></div>
     <div class="news-body">三立新聞網：輝達 10-Q 展延期限在 12/9，傳董事會有意再延後提交。</div>
@@ -436,43 +473,6 @@
   <div class="card">
     <div class="news-title"><span class="cat">台股</span><span class="ntime">12/08 11:10</span>功率半導體強勢吸金 德微(3675) 漲逾 3%、尼克森(3317) 大漲 7.25% <a class="ref" href="#src-5234">[5234]</a></div>
     <div class="news-body">Yahoo股市：功率半導體族群盤中翻紅走強，其中一檔 11 月營收年增 103%。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/08 10:56</span>傳產、電子走強 台股翻紅漲逾 200 點震盪逾千點 <a class="ref" href="#src-5235">[5235]</a></div>
-    <div class="news-body">中央社：聯發科、鴻海、廣達由黑翻紅，帶動指數自早盤低點反彈。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/08</span>台股急拉漲逾 200 點 台積電衝回平盤 老 AI 股廣達、鴻海回神 <a class="ref" href="#src-5236">[5236]</a></div>
-    <div class="news-body">中時新聞網：老 AI 股反攻，台積電一度拉回平盤。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/08</span>日本第 3 季 GDP 下修為萎縮 0.2% <a class="ref" href="#src-5237">[5237]</a></div>
-    <div class="news-body">中央社：出口疲軟拖累，日本第 3 季經濟成長率下修為負。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">政策</span><span class="ntime">12/08 09:41</span>國安基金：全力維持台股穩定 沒有縮手情形 <a class="ref" href="#src-5238">[5238]</a></div>
-    <div class="news-body">中央社：國安基金表示持續維持市場穩定。</div>
-  </div>
-  <details class="more"><summary>▾ 更多焦點（再看 5 則）</summary>
-  <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/08 09:20</span>台股早盤跌 642 點滑落至 38,243 點 買盤進場跌勢收斂 <a class="ref" href="#src-5239">[5239]</a></div>
-    <div class="news-body">中央社：早盤低點 38,243.98 點後買盤承接，跌幅收斂。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/08</span>〈台股開盤〉一度跌逾 600 點後由黑翻紅 聯發科、鴻海翻紅 <a class="ref" href="#src-5240">[5240]</a></div>
-    <div class="news-body">鉅亨網：台積電(2330) 早盤跌約 1%，聯發科(2454)、鴻海(2317) 翻紅。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/08 07:50</span>AI 族群承壓 法人：台股關注輝達事件後續發展 <a class="ref" href="#src-5241">[5241]</a></div>
-    <div class="news-body">中央社：法人表示短線關注輝達季報與出貨審查進展。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">美股</span><span class="ntime">12/08</span>黃仁勳改口：搭載輝達晶片「整機遭走私」 <a class="ref" href="#src-5242">[5242]</a></div>
-    <div class="news-body">三立新聞網：黃仁勳對晶片走私的說法改為整機遭走私。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">美股</span><span class="ntime">12/08</span>憂晶片終端流向 輝達曾擋美超微多筆交易 <a class="ref" href="#src-5243">[5243]</a></div>
-    <div class="news-body">中央社：輝達曾因擔心晶片最終流向而阻擋美超微多筆交易。</div>
   </div>
   </details>
 <!-- ===== /DATA:FOCUS_NEWS ===== -->
@@ -539,6 +539,15 @@
   <details class="srcbox">
   <summary>📎 點開查看本日全部引用來源</summary>
   <ol class="srcs">
+    <li id="src-5246"><a href="https://money.udn.com/money/story/123398/9927404" target="_blank" rel="noopener">經濟日報｜輝達財報補交期限將至 傳部分董事對倉促交件有疑慮（12/08）</a></li>
+    <li id="src-5247"><a href="https://news.cnyes.com/news/id/6684022" target="_blank" rel="noopener">鉅亨網｜輝達快馬加鞭趕週三完成10-Q季報！部分董事考慮再延後申報（12/08）</a></li>
+    <li id="src-5248"><a href="https://www.storm.mg/article/11188746" target="_blank" rel="noopener">風傳媒｜輝達能在最後期限交出財報嗎？董事會不願「倉促交件」，庫藏股計畫恐受影響（12/08）</a></li>
+    <li id="src-5249"><a href="https://cna.com.tw/news/afe/202612080187.aspx" target="_blank" rel="noopener">中央社｜新台幣貶2.4分 收32.979元（12/08）</a></li>
+    <li id="src-5250"><a href="https://money.udn.com/money/story/5607/9927786" target="_blank" rel="noopener">經濟日報｜外資賣超249億元、市值型 ETF 遭大賣 這檔正2 ETF 高居賣超第一名（12/08）</a></li>
+    <li id="src-5251"><a href="https://tw.stock.yahoo.com/news/%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B3%A3%E8%B6%85%E5%8F%B0%E8%82%A1281-84%E5%84%84%E5%85%83-071557471.html" target="_blank" rel="noopener">Yahoo股市（中央社）｜三大法人賣超台股281.84億元（12/08 15:15）</a></li>
+    <li id="src-5252"><a href="https://newtalk.tw/news/view/2026-12-08/1075938" target="_blank" rel="noopener">新頭殼｜台股千點震盪收紅！資安股、穩懋強攻 外資連3賣倒貨249億（12/08）</a></li>
+    <li id="src-5253"><a href="https://www.cna.com.tw/news/afe/202612080142.aspx" target="_blank" rel="noopener">中央社｜12月台股期指漲158點（12/08）</a></li>
+    <li id="src-5254"><a href="https://www.cna.com.tw/news/afe/202612080135.aspx" target="_blank" rel="noopener">中央社｜傳產股強勢 台股收漲90.53點量縮至6000億元（12/08 14:12）</a></li>
     <li id="src-5224"><a href="https://www.setn.com/news/1951237" target="_blank" rel="noopener">三立新聞網｜台股收盤／台積電跌10元！台股逆勢漲90點 櫃買中小股甦醒（12/08 13:43）</a></li>
     <li id="src-5225"><a href="https://www.cna.com.tw/news/afe/202612080127.aspx" target="_blank" rel="noopener">中央社｜台積電下跌10元　台股上漲90.53點收38976.81點（12/08 13:40）</a></li>
     <li id="src-5226"><a href="https://www.cna.com.tw/news/afe/202612080123.aspx" target="_blank" rel="noopener">中央社｜工研院：2027台灣製造業產值估增13%　AI轉地端接棒（12/08）</a></li>
@@ -550,15 +559,6 @@
     <li id="src-5232"><a href="https://www.setn.com/news/1951392" target="_blank" rel="noopener">三立新聞網｜CCL雙雄領軍往前衝　二哥卻重挫逾5%（12/08）</a></li>
     <li id="src-5233"><a href="https://www.cna.com.tw/news/aopl/202612080070.aspx" target="_blank" rel="noopener">中央社｜輝達加碼捐白宮宴會廳　美議員質疑付費換晶片銷中（12/08）</a></li>
     <li id="src-5234"><a href="https://tw.stock.yahoo.com/news/%E5%8A%9F%E7%8E%87%E5%8D%8A%E5%B0%8E%E9%AB%94%E5%BC%B7%E5%8B%A2%E5%90%B8%E9%87%91-%E9%80%99%E6%AA%94-11%E6%9C%88%E7%87%9F%E6%94%B6%E5%B9%B4%E5%A2%9E103-%E7%9B%A4%E4%B8%AD%E7%BF%BB%E7%B4%85%E6%BC%B21-31-031000908.html" target="_blank" rel="noopener">Yahoo股市（FTNN）｜功率半導體強勢吸金！「這檔」11月營收年增103%（12/08 11:10）</a></li>
-    <li id="src-5235"><a href="https://www.cna.com.tw/news/afe/202612080052.aspx" target="_blank" rel="noopener">中央社｜傳產、電子走強　台股翻紅漲逾200點震盪逾千點（12/08 10:56）</a></li>
-    <li id="src-5236"><a href="https://www.chinatimes.com/realtimenews/20261208001311-260410" target="_blank" rel="noopener">中時新聞網｜台股急拉漲逾200點！台積電衝回平盤 老AI股廣達、鴻海回神（12/08）</a></li>
-    <li id="src-5237"><a href="https://www.cna.com.tw/news/afe/202612080043.aspx" target="_blank" rel="noopener">中央社｜日本第3季GDP下修為萎縮0.2%　出口疲軟拖累（12/08）</a></li>
-    <li id="src-5238"><a href="https://www.cna.com.tw/news/afe/202612080032.aspx" target="_blank" rel="noopener">中央社｜國安基金：全力維持台股穩定　沒有縮手情形（12/08 09:41）</a></li>
-    <li id="src-5239"><a href="https://www.cna.com.tw/news/afe/202612080025.aspx" target="_blank" rel="noopener">中央社｜台股早盤跌642點滑落至38243點　買盤進場跌勢收歛（12/08 09:20）</a></li>
-    <li id="src-5240"><a href="https://news.cnyes.com/news/id/6683955" target="_blank" rel="noopener">鉅亨網｜〈台股開盤〉開盤一度跌逾600點後收斂由黑翻紅 聯發科、鴻海翻紅 台積電跌約1%（12/08）</a></li>
-    <li id="src-5241"><a href="https://www.cna.com.tw/news/afe/202612080013.aspx" target="_blank" rel="noopener">中央社｜AI族群承壓　法人：台股關注輝達事件後續發展（12/08 07:50）</a></li>
-    <li id="src-5242"><a href="https://www.setn.com/news/1951252" target="_blank" rel="noopener">三立新聞網｜黃仁勳改口：搭載輝達晶片「整機遭走私」（12/08）</a></li>
-    <li id="src-5243"><a href="https://www.cna.com.tw/news/aopl/202612083003.aspx" target="_blank" rel="noopener">中央社｜憂晶片終端流向　輝達曾擋美超微多筆交易（12/08）</a></li>
     <li id="src-5244"><a href="https://wantrich.chinatimes.com/news/20261207900110-420101" target="_blank" rel="noopener">旺得富理財網｜台光電、臻鼎、聯茂、台燿…EPS賺翻倍卻跌停？法人曝最新目標價 它拉回再撿（12/07 10:35）</a></li>
     <li id="src-5245"><a href="https://www.setn.com/news/1948742" target="_blank" rel="noopener">三立新聞網｜輝達Rubin助攻！「這大廠」目標價衝破2750元 明年EPS上看138元（12/07 02:22）</a></li>
     <li id="src-5204"><a href="https://www.setn.com/news/1951229" target="_blank" rel="noopener">三立新聞網｜【盤前】輝達殺近6%費半重挫近4%！台指夜盤跌377點 台股今拼止跌（12/08 06:24）</a></li>
