@@ -1,73 +1,79 @@
 {
- "updated": "2026-12-08 06:42",
- "date": "2026-12-08",
- "label": "12/08 06:42",
+ "updated": "2026-12-10 06:42",
+ "date": "2026-12-10",
+ "label": "12/10 06:42",
  "items": [
   {
    "cat": "美股",
-   "title": "〈美股盤後〉特斯拉崩10% 輝達再挫近6% 費半摔約4%",
-   "url": "https://news.cnyes.com/news/id/6683755",
+   "title": "〈美股盤後〉Fed鷹派升息！美股尾盤收復跌幅 費半漲逾3% 美光飆11%",
+   "url": "https://news.cnyes.com/news/id/6686570",
    "src": "鉅亨網"
+  },
+  {
+   "cat": "美股",
+   "title": "快新聞／聯準會一如預期升息1碼！美股震盪收平、費半逆勢飆漲逾3％",
+   "url": "https://finance.ftvnews.com.tw/news/detail/2026C10W0064",
+   "src": "民視財經網"
+  },
+  {
+   "cat": "期貨",
+   "title": "【盤前】Fed升息美股驚魂夜！費半漲3.2%台指噴1071點 台股今拼強彈",
+   "url": "https://www.setn.com/news/1952441",
+   "src": "三立新聞網"
   },
   {
    "cat": "ADR",
-   "title": "與SpaceX合併案告吹「特斯拉崩12%」 輝達續挫8%、台積電ADR跌5%",
-   "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E5%9B%9B%E5%A4%A7%E6%8C%87%E6%95%B8%E5%85%A8%E6%95%B8%E8%B5%B0%E4%BD%8E-%E8%88%87spacex%E5%90%88%E4%BD%B5%E6%A1%88%E5%91%8A%E5%90%B9-%E7%89%B9%E6%96%AF%E6%8B%89%E5%B4%A912-%E8%BC%9D%E9%81%94%E7%BA%8C%E6%8C%AB8-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E8%B7%8C5-145300117.html",
-   "src": "Yahoo股市（FTNN）"
-  },
-  {
-   "cat": "期貨",
-   "title": "【盤前】輝達殺近6%費半重挫近4%！台指夜盤跌377點 台股今拼止跌",
-   "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E8%BC%9D%E9%81%94%E6%AE%BA%E8%BF%916-%E8%B2%BB%E5%8D%8A%E9%87%8D%E6%8C%AB%E8%BF%914-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E8%B7%8C377%E9%BB%9E-%E5%8F%B0%E8%82%A1%E4%BB%8A%E6%8B%BC%E6%AD%A2%E8%B7%8C-222400019.html",
-   "src": "Yahoo新聞（三立）"
-  },
-  {
-   "cat": "美股",
-   "title": "〈美股早盤〉輝達與特斯拉雙雙承壓！那指跌約1% 市場緊盯Fed",
-   "url": "https://news.cnyes.com/news/id/6683341",
-   "src": "鉅亨網"
-  },
-  {
-   "cat": "美股",
-   "title": "美股早盤/特斯拉、SpaceX合併破局 費半重挫4%",
-   "url": "https://www.worldjournal.com/wj/story/121477/9925930",
-   "src": "世界新聞網"
-  },
-  {
-   "cat": "期貨",
-   "title": "台指期夜盤失守年線 39K保衛戰開打",
-   "url": "https://money.udn.com/money/story/11112/9925713",
-   "src": "經濟日報"
-  },
-  {
-   "cat": "期貨",
-   "title": "台指期夜盤震盪逾1000點 陷39K保衛戰 費半崩跌5％",
-   "url": "https://www.chinatimes.com/realtimenews/20261207004283-260410",
-   "src": "中時新聞網"
-  },
-  {
-   "cat": "期貨",
-   "title": "快訊/保衛戰開打！台指期夜盤「小彈後翻黑」失守39K",
-   "url": "https://news.tvbs.com.tw/money/4062138",
-   "src": "TVBS新聞網"
-  },
-  {
-   "cat": "數據",
-   "title": "12月8日 五件財經大事搶先看",
-   "url": "https://money.udn.com/money/story/5607/9926111",
-   "src": "經濟日報"
-  },
-  {
-   "cat": "個股",
-   "title": "外資賣超107億元呈連二賣 倒貨00406A 38.4萬張",
-   "url": "https://news.cnyes.com/news/id/6683028",
-   "src": "鉅亨網"
+   "title": "新/美股台積電ADR漲1% 台指期夜盤飆828點",
+   "url": "https://www.mirrormedia.mg/external/setn_1952386",
+   "src": "鏡週刊"
   },
   {
    "cat": "國際",
-   "title": "本週操盤筆記：Fed升息在即、澳紐瑞加利率決議、中國出口與CPI",
-   "url": "https://news.cnyes.com/news/id/6681400",
+   "title": "美通膨壓力未歇 聯準會升息1碼",
+   "url": "https://www.cna.com.tw/news/aopl/202612100009.aspx",
+   "src": "中央社"
+  },
+  {
+   "cat": "國際",
+   "title": "Fed 決策／12 月 9 日會議聲明全文",
+   "url": "https://money.udn.com/money/story/5599/9930991",
+   "src": "經濟日報"
+  },
+  {
+   "cat": "國際",
+   "title": "〈台幣〉聯準會決策倒數美元高檔有撐 台幣小貶2.4分收32.979元",
+   "url": "https://news.cnyes.com/news/id/6685025",
    "src": "鉅亨網"
+  },
+  {
+   "cat": "數據",
+   "title": "聯準會升息並預期明年續升 美國房市交易急凍",
+   "url": "https://www.cna.com.tw/news/aopl/202612100011.aspx",
+   "src": "中央社"
+  },
+  {
+   "cat": "數據",
+   "title": "聯準會仍一致通過升息1碼，美國成屋銷售跌至16年新低",
+   "url": "https://www.storm.mg/article/11189467",
+   "src": "風傳媒"
+  },
+  {
+   "cat": "個股",
+   "title": "盤後速報 - 台積電(2330)下週(12月10日)除息7元，預估參考價2308",
+   "url": "https://news.cnyes.com/news/id/6679375",
+   "src": "鉅亨網"
+  },
+  {
+   "cat": "個股",
+   "title": "營收速報 - 台玻(1802)11月營收56.83億元年增率高達57.58％",
+   "url": "https://news.cnyes.com/news/id/6686483",
+   "src": "鉅亨網"
+  },
+  {
+   "cat": "個股",
+   "title": "華碩11月營收960億元 創同期新高",
+   "url": "https://tw.stock.yahoo.com/news/%E8%8F%AF%E7%A2%A911%E6%9C%88%E7%87%9F%E6%94%B6960%E5%84%84%E5%85%83-%E5%89%B5%E5%90%8C%E6%9C%9F%E6%96%B0%E9%AB%98-090953478.html",
+   "src": "Yahoo股市"
   }
  ]
 }
