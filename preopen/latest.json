@@ -1,79 +1,79 @@
 {
- "updated": "2026-12-10 06:42",
- "date": "2026-12-10",
- "label": "12/10 06:42",
+ "updated": "2026-12-11 06:41",
+ "date": "2026-12-11",
+ "label": "12/11 06:41",
  "items": [
   {
    "cat": "美股",
-   "title": "〈美股盤後〉Fed鷹派升息！美股尾盤收復跌幅 費半漲逾3% 美光飆11%",
-   "url": "https://news.cnyes.com/news/id/6686570",
+   "title": "黃仁勳國會致歉、AI融資警報響 道瓊狂瀉逾1580點 台積ADR摔近5%",
+   "url": "https://news.cnyes.com/news/id/6689822",
    "src": "鉅亨網"
-  },
-  {
-   "cat": "美股",
-   "title": "快新聞／聯準會一如預期升息1碼！美股震盪收平、費半逆勢飆漲逾3％",
-   "url": "https://finance.ftvnews.com.tw/news/detail/2026C10W0064",
-   "src": "民視財經網"
-  },
-  {
-   "cat": "期貨",
-   "title": "【盤前】Fed升息美股驚魂夜！費半漲3.2%台指噴1071點 台股今拼強彈",
-   "url": "https://www.setn.com/news/1952441",
-   "src": "三立新聞網"
   },
   {
    "cat": "ADR",
-   "title": "新/美股台積電ADR漲1% 台指期夜盤飆828點",
-   "url": "https://www.mirrormedia.mg/external/setn_1952386",
-   "src": "鏡週刊"
+   "title": "美股收盤》AI疑慮再起！道瓊暴跌1586點 台積電ADR跌近5％",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5669558",
+   "src": "自由財經"
+  },
+  {
+   "cat": "美股",
+   "title": "AI疑慮與升息預期夾擊 美股收盤盡墨道瓊跌逾1500點",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5669556",
+   "src": "自由財經"
+  },
+  {
+   "cat": "期貨",
+   "title": "【盤前】AI融資警報美股崩跌！台指夜盤殺1273點 台股今恐不妙",
+   "url": "https://www.setn.com/news/1953002",
+   "src": "三立新聞網"
   },
   {
    "cat": "國際",
-   "title": "美通膨壓力未歇 聯準會升息1碼",
-   "url": "https://www.cna.com.tw/news/aopl/202612100009.aspx",
-   "src": "中央社"
+   "title": "Fed升息後美元高檔震盪 新台幣尾盤翻揚收33.008元",
+   "url": "https://udn.com/news/story/7239/9932708",
+   "src": "聯合新聞網"
   },
   {
    "cat": "國際",
-   "title": "Fed 決策／12 月 9 日會議聲明全文",
-   "url": "https://money.udn.com/money/story/5599/9930991",
-   "src": "經濟日報"
+   "title": "聯準會升息、美元高檔震盪 新台幣連二日站上33元",
+   "url": "https://www.chinatimes.com/realtimenews/20261210004399-260410",
+   "src": "中時新聞網"
   },
   {
    "cat": "國際",
-   "title": "〈台幣〉聯準會決策倒數美元高檔有撐 台幣小貶2.4分收32.979元",
-   "url": "https://news.cnyes.com/news/id/6685025",
-   "src": "鉅亨網"
-  },
-  {
-   "cat": "數據",
-   "title": "聯準會升息並預期明年續升 美國房市交易急凍",
-   "url": "https://www.cna.com.tw/news/aopl/202612100011.aspx",
-   "src": "中央社"
-  },
-  {
-   "cat": "數據",
-   "title": "聯準會仍一致通過升息1碼，美國成屋銷售跌至16年新低",
-   "url": "https://www.storm.mg/article/11189467",
-   "src": "風傳媒"
-  },
-  {
-   "cat": "個股",
-   "title": "盤後速報 - 台積電(2330)下週(12月10日)除息7元，預估參考價2308",
-   "url": "https://news.cnyes.com/news/id/6679375",
-   "src": "鉅亨網"
-  },
-  {
-   "cat": "個股",
-   "title": "營收速報 - 台玻(1802)11月營收56.83億元年增率高達57.58％",
-   "url": "https://news.cnyes.com/news/id/6686483",
-   "src": "鉅亨網"
-  },
-  {
-   "cat": "個股",
-   "title": "華碩11月營收960億元 創同期新高",
-   "url": "https://tw.stock.yahoo.com/news/%E8%8F%AF%E7%A2%A911%E6%9C%88%E7%87%9F%E6%94%B6960%E5%84%84%E5%85%83-%E5%89%B5%E5%90%8C%E6%9C%9F%E6%96%B0%E9%AB%98-090953478.html",
+   "title": "AI熱潮冷卻+美聯準會升息 外資連續3個月撤離亞股",
+   "url": "https://tw.stock.yahoo.com/news/ai%E7%86%B1%E6%BD%AE%E5%86%B7%E5%8D%BB-%E7%BE%8E%E8%81%AF%E6%BA%96%E6%9C%83%E5%8D%87%E6%81%AF-%E5%A4%96%E8%B3%87%E9%80%A3%E7%BA%8C3%E5%80%8B%E6%9C%88%E6%92%A4%E9%9B%A2%E4%BA%9E%E8%82%A1-121013845.html",
    "src": "Yahoo股市"
+  },
+  {
+   "cat": "數據",
+   "title": "美國初次申領失業就濟人數增至19.3萬人",
+   "url": "https://www.cna.com.tw/news/aopl/202612100357.aspx",
+   "src": "中央社"
+  },
+  {
+   "cat": "數據",
+   "title": "6.77兆元！上市櫃11月營收創高 連四月突破6兆元",
+   "url": "https://udn.com/news/story/7251/9933246",
+   "src": "聯合新聞網"
+  },
+  {
+   "cat": "個股",
+   "title": "台積電11月營收、除息日同一天 雖然秒填息可惜終場收黑",
+   "url": "https://udn.com/news/story/7252/9932227",
+   "src": "聯合新聞網"
+  },
+  {
+   "cat": "個股",
+   "title": "華建(2530)11月營收43.84億元年增率高達21143.85％",
+   "url": "https://news.cnyes.com/news/id/6688461",
+   "src": "鉅亨網"
+  },
+  {
+   "cat": "個股",
+   "title": "網家營收／11月42.23億元 今年以來維持年增態勢",
+   "url": "https://udn.com/news/story/7252/9932518",
+   "src": "聯合新聞網"
   }
  ]
 }
