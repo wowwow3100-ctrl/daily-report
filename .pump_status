@@ -1,32 +1,32 @@
 {
   "revenue": {
     "kind": "revenue",
-    "ts": "2026-12-09T13:05:00",
-    "fetch": "mops 2026-11 894 {'L0': 438, 'L1': 42, 'O0': 401, 'O1': 13}\nwrote 2026-11 894\nlatest 2026-11 rows 894 high12 0 changed True\n",
-    "status": "pushed"
+    "ts": "2026-12-10T22:05:00",
+    "fetch": "mops 2026-11 1975 {'L0': 983, 'L1': 92, 'O0': 870, 'O1': 30}\nlatest 2026-11 rows 1975 high12 0 changed False\n",
+    "status": "nochange"
   },
   "sectors": {
     "kind": "sectors",
-    "ts": "2026-12-08T20:45:03",
-    "fetch": "no change 2026-12-08\n",
+    "ts": "2026-12-10T20:45:20",
+    "fetch": "no change 2026-12-10\n",
     "status": "nochange"
   },
   "market": {
     "kind": "market",
-    "ts": "2026-12-09T07:10:02",
-    "fetch": ", 'breadth': {'pct': 71.0, 'below': 387, 'n': 545, 'chg_pp': -3.5, 'light': 'r', 'date': '2026-12-08', 'label': '12/08', 'hist': [49.8, 54.5, 48.4, 60.5, 66.2, 65.5, 77.0, 83.8, 83.6, 73.0, 81.7, 76.6, 77.1, 72.4, 68.3, 70.1, 65.8, 67.2, 74.5, 71.0], 'rule': '上市櫃普通股中，近 20 日均量 1,000 張以上者，還原收盤價低於生命線的比例', 'src': '旺來資料庫', 'all_pct': 82.4, 'taiex_dist': -7.2}, 'date': '2026-12-08', 'label': '12/08', 'fin_keep': {'rate': 160.64, 'n': 1250, 'chg': 1.2, 'date': '2026-12-08'}, 'keep': {'rate': 245.13, 'below': 17, 'call': 9, 'exe': 5, 'risk': 31, 'rate_chg': 0.91, 'risk_chg': -14, 'date': '20261208'}}\n",
+    "ts": "2026-12-10T20:41:11",
+    "fetch": "'sox': {'close': 9228.14, 'pct': 3.29, 'prev_pct': -0.65, 'label': '12/09'}, 'breadth': {'pct': 68.2, 'below': 365, 'n': 535, 'chg_pp': -4.1, 'light': 'r', 'date': '2026-12-10', 'label': '12/10', 'hist': [48.4, 60.5, 66.2, 65.5, 77.0, 83.8, 83.6, 73.0, 81.7, 76.6, 77.1, 72.4, 68.3, 70.1, 65.8, 67.2, 74.5, 71.0, 72.3, 68.2], 'rule': '上市櫃普通股中，近 20 日均量 1,000 張以上者，還原收盤價低於生命線的比例', 'src': '旺來資料庫', 'all_pct': 80.8, 'taiex_dist': -7.6}, 'date': '2026-12-10', 'label': '12/10', 'keep': {'rate': 245.65, 'below': 13, 'call': 5, 'exe': 2, 'risk': 20, 'rate_chg': 2.38, 'risk_chg': -15, 'date': '20261210'}}\n",
     "status": "pushed"
   },
   "material": {
     "kind": "material",
-    "ts": "2026-12-09T13:15:00",
-    "fetch": "no change 983\n",
-    "status": "nochange"
+    "ts": "2026-12-10T22:16:05",
+    "fetch": "wrote 1160 details 11 days 8\n",
+    "status": "pushed"
   },
   "dbupdate": {
     "kind": "dbupdate",
-    "ts": "2026-12-08T22:20:04",
+    "ts": "2026-12-10T22:44:17",
     "status": "uptodate",
-    "fetch": "breadth_1000.json date=2026-12-08"
+    "fetch": "breadth_1000.json date=2026-12-10"
   }
 }
