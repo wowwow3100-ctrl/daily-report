@@ -1,7 +1,7 @@
 {
   "revenue": {
     "kind": "revenue",
-    "ts": "2026-12-10T22:05:00",
+    "ts": "2026-12-10T23:05:00",
     "fetch": "mops 2026-11 1975 {'L0': 983, 'L1': 92, 'O0': 870, 'O1': 30}\nlatest 2026-11 rows 1975 high12 0 changed False\n",
     "status": "nochange"
   },
@@ -19,8 +19,8 @@
   },
   "material": {
     "kind": "material",
-    "ts": "2026-12-10T22:16:05",
-    "fetch": "wrote 1160 details 11 days 8\n",
+    "ts": "2026-12-10T23:15:03",
+    "fetch": "wrote 1162 details 2 days 8\n",
     "status": "pushed"
   },
   "dbupdate": {
