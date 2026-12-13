@@ -1,79 +1,73 @@
 {
- "updated": "2026-12-11 06:41",
- "date": "2026-12-11",
- "label": "12/11 06:41",
+ "updated": "2026-12-14 06:41",
+ "date": "2026-12-14",
+ "label": "12/14 06:41",
  "items": [
   {
    "cat": "美股",
-   "title": "黃仁勳國會致歉、AI融資警報響 道瓊狂瀉逾1580點 台積ADR摔近5%",
-   "url": "https://news.cnyes.com/news/id/6689822",
-   "src": "鉅亨網"
+   "title": "美股收盤》晶片股反彈！費半勁揚4.24％、道瓊收黑 台積電ADR漲2.07％",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5670520",
+   "src": "自由財經"
   },
   {
    "cat": "ADR",
-   "title": "美股收盤》AI疑慮再起！道瓊暴跌1586點 台積電ADR跌近5％",
-   "url": "https://ec.ltn.com.tw/article/breakingnews/5669558",
-   "src": "自由財經"
-  },
-  {
-   "cat": "美股",
-   "title": "AI疑慮與升息預期夾擊 美股收盤盡墨道瓊跌逾1500點",
-   "url": "https://ec.ltn.com.tw/article/breakingnews/5669556",
-   "src": "自由財經"
-  },
-  {
-   "cat": "期貨",
-   "title": "【盤前】AI融資警報美股崩跌！台指夜盤殺1273點 台股今恐不妙",
-   "url": "https://www.setn.com/news/1953002",
-   "src": "三立新聞網"
-  },
-  {
-   "cat": "國際",
-   "title": "Fed升息後美元高檔震盪 新台幣尾盤翻揚收33.008元",
-   "url": "https://udn.com/news/story/7239/9932708",
-   "src": "聯合新聞網"
-  },
-  {
-   "cat": "國際",
-   "title": "聯準會升息、美元高檔震盪 新台幣連二日站上33元",
-   "url": "https://www.chinatimes.com/realtimenews/20261210004399-260410",
-   "src": "中時新聞網"
-  },
-  {
-   "cat": "國際",
-   "title": "AI熱潮冷卻+美聯準會升息 外資連續3個月撤離亞股",
-   "url": "https://tw.stock.yahoo.com/news/ai%E7%86%B1%E6%BD%AE%E5%86%B7%E5%8D%BB-%E7%BE%8E%E8%81%AF%E6%BA%96%E6%9C%83%E5%8D%87%E6%81%AF-%E5%A4%96%E8%B3%87%E9%80%A3%E7%BA%8C3%E5%80%8B%E6%9C%88%E6%92%A4%E9%9B%A2%E4%BA%9E%E8%82%A1-121013845.html",
+   "title": "台積電ADR11日上漲6.71美元漲幅2.07%折台股2190.76元",
+   "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr11%E6%97%A5%E4%B8%8A%E6%BC%B26-71%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%852-07-%E6%8A%98%E5%8F%B0%E8%82%A12190-76%E5%85%83-233127403.html",
    "src": "Yahoo股市"
   },
   {
-   "cat": "數據",
-   "title": "美國初次申領失業就濟人數增至19.3萬人",
-   "url": "https://www.cna.com.tw/news/aopl/202612100357.aspx",
-   "src": "中央社"
+   "cat": "ADR",
+   "title": "台積電ADR溢價近9% 輝達漲1.6%",
+   "url": "https://n.yam.com/Article/20261212996934",
+   "src": "蕃新聞"
+  },
+  {
+   "cat": "期貨",
+   "title": "美股強彈、台指期夜盤大漲779點 週一有望反攻",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5671348",
+   "src": "自由財經"
+  },
+  {
+   "cat": "國際",
+   "title": "央行週四召開理監事會 外界預估升息半碼機會大、終結連10凍",
+   "url": "https://www.nownews.com/news/6900462",
+   "src": "NOWnews"
+  },
+  {
+   "cat": "國際",
+   "title": "新台幣貶8.8分收33.096元 逾半個月新低、本週累貶0.35%",
+   "url": "https://more-news.tw/791199/",
+   "src": "墨新聞"
   },
   {
    "cat": "數據",
-   "title": "6.77兆元！上市櫃11月營收創高 連四月突破6兆元",
-   "url": "https://udn.com/news/story/7251/9933246",
-   "src": "聯合新聞網"
+   "title": "《總經放大鏡》下週(12/14-12/18)全球重要經濟數據預告",
+   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=24ed66d0-81d5-4b3e-b81a-72970c5f0cef",
+   "src": "MoneyDJ"
+  },
+  {
+   "cat": "數據",
+   "title": "一週前瞻：美國11月PPI與零售銷售接連公布，美光、甲骨文財報",
+   "url": "https://tradingkey.com/zh-hant/analysis/stocks/us-stock/262346797-week-ahead-us-nov-ppi-micron-oracle-earnings-triple-witching-tradingkey",
+   "src": "TradingKey"
   },
   {
    "cat": "個股",
-   "title": "台積電11月營收、除息日同一天 雖然秒填息可惜終場收黑",
-   "url": "https://udn.com/news/story/7252/9932227",
-   "src": "聯合新聞網"
+   "title": "14檔營收創高股 投信卡位",
+   "url": "https://www.ctee.com.tw/news/20261214700180-439901",
+   "src": "工商時報"
   },
   {
    "cat": "個股",
-   "title": "華建(2530)11月營收43.84億元年增率高達21143.85％",
-   "url": "https://news.cnyes.com/news/id/6688461",
-   "src": "鉅亨網"
+   "title": "晶片電阻廠 營收、股價兩樣情",
+   "url": "https://www.ctee.com.tw/news/20261214700195-439901",
+   "src": "工商時報"
   },
   {
    "cat": "個股",
-   "title": "網家營收／11月42.23億元 今年以來維持年增態勢",
-   "url": "https://udn.com/news/story/7252/9932518",
-   "src": "聯合新聞網"
+   "title": "台榮訂12/14召開法說會",
+   "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E6%A6%AE%E8%A8%8212-14%E5%8F%AC%E9%96%8B%E6%B3%95%E8%AA%AA%E6%9C%83-030100416.html",
+   "src": "Yahoo股市"
   }
  ]
 }
