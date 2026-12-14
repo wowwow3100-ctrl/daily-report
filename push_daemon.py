@@ -83,13 +83,27 @@ def write_result(d):
         log("write_result failed: %s" % e)
 
 
-def clear_locks():
-    for lk in (".git/index.lock", ".git/HEAD.lock"):
-        try:
-            os.remove(os.path.join(HERE, lk))
-            log("cleared stale %s" % lk)
-        except OSError:
-            pass
+def clear_locks(min_age=120):
+    """清掉卡住的 git 鎖檔。2026-12-14 改：也清 _wl_main_repo 的（git 實際用的是那份），
+    而且只清放了 min_age 秒以上沒動的，避免踩到正在跑的 git。"""
+    dirs = [os.path.join(HERE, ".git")]
+    if os.path.isdir(os.path.join(ALT_REPO, ".git")):
+        dirs.append(os.path.join(ALT_REPO, ".git"))
+    for d in dirs:
+        for name in ("index.lock", "HEAD.lock"):
+            p = os.path.join(d, name)
+            try:
+                age = time.time() - os.path.getmtime(p)
+            except OSError:
+                continue
+            if age < min_age:
+                log("lock %s only %.0fs old, left alone" % (p, age))
+                continue
+            try:
+                os.remove(p)
+                log("cleared stale %s (%.0fs old)" % (p, age))
+            except OSError as e:
+                log("could not clear %s: %s" % (p, e))
 
 
 def repair_main_git():
@@ -289,8 +303,19 @@ def do_push():
     except Exception as e:
         log("guard_index error: %s" % e)
     rc1, o1, e1 = git(["add", "-A"])
+    if rc1 != 0:
+        log("git add rc=%s err=%r" % (rc1, e1.strip()[-300:]))
     cargs = GIT_AUTHOR + ["commit", "-m", subject] + (["-m", body] if body else [])
     rc2, o2, e2 = git(cargs)
+    if rc2 != 0 and "index.lock" in (e1 + e2) and "exists" in (e1 + e2).lower():
+        # 我們自己的 git 都跑完了還有鎖 = 上一個 git 中途掛掉留下的，清掉再試一次
+        log("commit blocked by a leftover index.lock; clearing and retrying once")
+        time.sleep(6)
+        clear_locks(min_age=5)
+        rc1, o1, e1 = git(["add", "-A"])
+        if rc1 != 0:
+            log("git add (retry) rc=%s err=%r" % (rc1, e1.strip()[-300:]))
+        rc2, o2, e2 = git(cargs)
     if (rc1 != 0 or rc2 != 0) and any(s in (e1 + e2).lower() for s in OBJ_ERR):
         log("commit failed on object store (%s); healing main .git" % (e1 + e2).strip()[-160:].replace("\n", " | "))
         hok, herr = heal_main_git()
