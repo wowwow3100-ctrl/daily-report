@@ -316,6 +316,18 @@ def do_push():
         if rc1 != 0:
             log("git add (retry) rc=%s err=%r" % (rc1, e1.strip()[-300:]))
         rc2, o2, e2 = git(cargs)
+    if rc1 in (3221225478, -1073741818) and time.time() - _HEAL["t"] > 6 * 3600:
+        # 0xC0000006：git 讀 _wl_main_repo 打包檔時磁碟讀不到（12/11~12/14 卡三天就是這個）。
+        # 重抓一份乾淨的 _wl_main_repo（舊的改名留著）再試一次；6 小時最多一次。
+        _HEAL["t"] = time.time()
+        log("git add crashed with 0xC0000006 (disk read error); re-cloning repo and retrying")
+        time.sleep(6)
+        clear_locks(min_age=5)
+        if repair_main_git():
+            rc1, o1, e1 = git(["add", "-A"])
+            if rc1 != 0:
+                log("git add (after re-clone) rc=%s err=%r" % (rc1, e1.strip()[-300:]))
+            rc2, o2, e2 = git(cargs)
     if (rc1 != 0 or rc2 != 0) and any(s in (e1 + e2).lower() for s in OBJ_ERR):
         log("commit failed on object store (%s); healing main .git" % (e1 + e2).strip()[-160:].replace("\n", " | "))
         hok, herr = heal_main_git()

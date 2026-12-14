@@ -1,7 +1,7 @@
 {
   "revenue": {
     "kind": "revenue",
-    "ts": "2026-12-14T22:29:50",
+    "ts": "2026-12-14T23:05:02",
     "fetch": "latest 2026-11 rows 1977 high12 0 changed False\n",
     "status": "nochange"
   },
@@ -19,14 +19,14 @@
   },
   "material": {
     "kind": "material",
-    "ts": "2026-12-14T22:29:51",
-    "fetch": "wrote 1039 details 74 days 8\n",
-    "status": "pushed"
+    "ts": "2026-12-14T23:15:04",
+    "fetch": "no change 1039\n",
+    "status": "nochange"
   },
   "dbupdate": {
     "kind": "dbupdate",
-    "ts": "2026-12-14T22:30:32",
-    "status": "running",
-    "fetch": "breadth_1000.json date=2026-12-10"
+    "ts": "2026-12-14T22:52:32",
+    "status": "uptodate",
+    "fetch": "breadth_1000.json date=2026-12-14"
   }
 }
