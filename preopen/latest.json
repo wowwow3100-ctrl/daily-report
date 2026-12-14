@@ -1,73 +1,67 @@
 {
- "updated": "2026-12-14 06:41",
- "date": "2026-12-14",
- "label": "12/14 06:41",
+ "updated": "2026-12-15 06:41",
+ "date": "2026-12-15",
+ "label": "12/15 06:41",
  "items": [
   {
    "cat": "美股",
-   "title": "美股收盤》晶片股反彈！費半勁揚4.24％、道瓊收黑 台積電ADR漲2.07％",
-   "url": "https://ec.ltn.com.tw/article/breakingnews/5670520",
-   "src": "自由財經"
+   "title": "科技股、銀行股雙殺！道瓊挫近500點 費半摔逾3% 台積ADR跌超2%",
+   "url": "https://news.cnyes.com/news/id/6692871",
+   "src": "鉅亨網"
+  },
+  {
+   "cat": "美股",
+   "title": "科技、金融股成重災區！美股週一全面下挫 台積電ADR跌逾2％",
+   "url": "https://finance.ftvnews.com.tw/news/detail/2026C15W0063",
+   "src": "民視財經網"
   },
   {
    "cat": "ADR",
-   "title": "台積電ADR11日上漲6.71美元漲幅2.07%折台股2190.76元",
-   "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr11%E6%97%A5%E4%B8%8A%E6%BC%B26-71%E7%BE%8E%E5%85%83%E6%BC%B2%E5%B9%852-07-%E6%8A%98%E5%8F%B0%E8%82%A12190-76%E5%85%83-233127403.html",
-   "src": "Yahoo股市"
-  },
-  {
-   "cat": "ADR",
-   "title": "台積電ADR溢價近9% 輝達漲1.6%",
-   "url": "https://n.yam.com/Article/20261212996934",
-   "src": "蕃新聞"
+   "title": "台積電ADR14日下跌7.77美元跌幅2.35%折台股2135.71元",
+   "url": "https://news.pchome.com.tw/finance/cna_business/20261215/index-17972847833713522003.html",
+   "src": "中央社"
   },
   {
    "cat": "期貨",
-   "title": "美股強彈、台指期夜盤大漲779點 週一有望反攻",
-   "url": "https://ec.ltn.com.tw/article/breakingnews/5671348",
-   "src": "自由財經"
+   "title": "【盤前】AI投資疑慮費半重挫3%！台指夜盤殺474點 台股反彈恐中斷",
+   "url": "https://www.setn.com/news/1955793",
+   "src": "三立新聞網"
   },
   {
-   "cat": "國際",
-   "title": "央行週四召開理監事會 外界預估升息半碼機會大、終結連10凍",
-   "url": "https://www.nownews.com/news/6900462",
-   "src": "NOWnews"
+   "cat": "期貨",
+   "title": "12月14日 期交所夜盤行情",
+   "url": "https://money.udn.com/money/story/11112/9940257",
+   "src": "經濟日報"
   },
   {
-   "cat": "國際",
-   "title": "新台幣貶8.8分收33.096元 逾半個月新低、本週累貶0.35%",
-   "url": "https://more-news.tw/791199/",
-   "src": "墨新聞"
+   "cat": "個股",
+   "title": "12月15日 五件財經大事搶先看",
+   "url": "https://money.udn.com/money/story/5607/9940244",
+   "src": "經濟日報"
+  },
+  {
+   "cat": "個股",
+   "title": "12檔力守月線強勢股搶鏡 力旺、漢翔等拚突圍",
+   "url": "https://money.udn.com/money/story/5607/9939815",
+   "src": "經濟日報"
   },
   {
    "cat": "數據",
-   "title": "《總經放大鏡》下週(12/14-12/18)全球重要經濟數據預告",
-   "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=24ed66d0-81d5-4b3e-b81a-72970c5f0cef",
-   "src": "MoneyDJ"
+   "title": "台股外資轉買終止連六賣 緩解破底危機 後市盯五指標",
+   "url": "https://money.udn.com/money/story/5607/9940068",
+   "src": "經濟日報"
   },
   {
-   "cat": "數據",
-   "title": "一週前瞻：美國11月PPI與零售銷售接連公布，美光、甲骨文財報",
-   "url": "https://tradingkey.com/zh-hant/analysis/stocks/us-stock/262346797-week-ahead-us-nov-ppi-micron-oracle-earnings-triple-witching-tradingkey",
-   "src": "TradingKey"
+   "cat": "國際",
+   "title": "歐英日央行會議來襲！歐元、日幣行情一觸即發",
+   "url": "https://mitrade.com/zh/insights/more-analysis/bank/20261214A01",
+   "src": "Mitrade"
   },
   {
-   "cat": "個股",
-   "title": "14檔營收創高股 投信卡位",
-   "url": "https://www.ctee.com.tw/news/20261214700180-439901",
-   "src": "工商時報"
-  },
-  {
-   "cat": "個股",
-   "title": "晶片電阻廠 營收、股價兩樣情",
-   "url": "https://www.ctee.com.tw/news/20261214700195-439901",
-   "src": "工商時報"
-  },
-  {
-   "cat": "個股",
-   "title": "台榮訂12/14召開法說會",
-   "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E6%A6%AE%E8%A8%8212-14%E5%8F%AC%E9%96%8B%E6%B3%95%E8%AA%AA%E6%9C%83-030100416.html",
-   "src": "Yahoo股市"
+   "cat": "國際",
+   "title": "新台幣升5.6分 收33.04元",
+   "url": "https://www.cna.com.tw/news/afe/202612140169.aspx",
+   "src": "中央社"
   }
  ]
 }
