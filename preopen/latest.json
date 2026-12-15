@@ -1,67 +1,61 @@
 {
- "updated": "2026-12-15 06:41",
- "date": "2026-12-15",
- "label": "12/15 06:41",
+ "updated": "2026-12-16 06:46",
+ "date": "2026-12-16",
+ "label": "12/16 06:46",
  "items": [
   {
    "cat": "美股",
-   "title": "科技股、銀行股雙殺！道瓊挫近500點 費半摔逾3% 台積ADR跌超2%",
-   "url": "https://news.cnyes.com/news/id/6692871",
+   "title": "〈美股盤後〉道瓊重挫超780點、那指雙雙吐光今年漲幅！輝達跌破120美元",
+   "url": "https://news.cnyes.com/news/id/6694704",
    "src": "鉅亨網"
   },
   {
-   "cat": "美股",
-   "title": "科技、金融股成重災區！美股週一全面下挫 台積電ADR跌逾2％",
-   "url": "https://finance.ftvnews.com.tw/news/detail/2026C15W0063",
+   "cat": "ADR",
+   "title": "科技股反彈無力、油價創低！美股全面收黑 台積電ADR跌1.79％",
+   "url": "https://finance.ftvnews.com.tw/news/detail/2026C16W0071",
    "src": "民視財經網"
   },
   {
-   "cat": "ADR",
-   "title": "台積電ADR14日下跌7.77美元跌幅2.35%折台股2135.71元",
-   "url": "https://news.pchome.com.tw/finance/cna_business/20261215/index-17972847833713522003.html",
+   "cat": "期貨",
+   "title": "12月15日 期交所夜盤行情",
+   "url": "https://money.udn.com/money/story/11112/9942555",
+   "src": "經濟日報"
+  },
+  {
+   "cat": "期貨",
+   "title": "台積電夜盤站回2,000大關 帶動台指期夜盤反彈",
+   "url": "https://money.udn.com/money/story/11112/9942178",
+   "src": "經濟日報"
+  },
+  {
+   "cat": "國際",
+   "title": "股匯雙挫 新台幣收33.118元寫逾半個月新低",
+   "url": "https://www.cna.com.tw/news/afe/202612150264.aspx",
    "src": "中央社"
   },
   {
-   "cat": "期貨",
-   "title": "【盤前】AI投資疑慮費半重挫3%！台指夜盤殺474點 台股反彈恐中斷",
-   "url": "https://www.setn.com/news/1955793",
-   "src": "三立新聞網"
+   "cat": "國際",
+   "title": "新台幣收盤續創近20個月新低 續測33.2元關卡",
+   "url": "https://www.ctee.com.tw/news/20261215701943-430302",
+   "src": "工商時報"
   },
   {
-   "cat": "期貨",
-   "title": "12月14日 期交所夜盤行情",
-   "url": "https://money.udn.com/money/story/11112/9940257",
+   "cat": "個股",
+   "title": "12月16日 五件財經大事搶先看",
+   "url": "https://money.udn.com/money/story/5607/9942541",
    "src": "經濟日報"
   },
   {
    "cat": "個股",
-   "title": "12月15日 五件財經大事搶先看",
-   "url": "https://money.udn.com/money/story/5607/9940244",
-   "src": "經濟日報"
-  },
-  {
-   "cat": "個股",
-   "title": "12檔力守月線強勢股搶鏡 力旺、漢翔等拚突圍",
-   "url": "https://money.udn.com/money/story/5607/9939815",
+   "title": "台積電股價滑落閃見1字頭 收盤驚險守住2,000元大關",
+   "url": "https://money.udn.com/money/story/5607/9942395",
    "src": "經濟日報"
   },
   {
    "cat": "數據",
-   "title": "台股外資轉買終止連六賣 緩解破底危機 後市盯五指標",
-   "url": "https://money.udn.com/money/story/5607/9940068",
-   "src": "經濟日報"
-  },
-  {
-   "cat": "國際",
-   "title": "歐英日央行會議來襲！歐元、日幣行情一觸即發",
-   "url": "https://mitrade.com/zh/insights/more-analysis/bank/20261214A01",
-   "src": "Mitrade"
-  },
-  {
-   "cat": "國際",
-   "title": "新台幣升5.6分 收33.04元",
-   "url": "https://www.cna.com.tw/news/afe/202612140169.aspx",
-   "src": "中央社"
+   "title": "本週操盤筆記：美光與甲骨文財報、商務部長國會作證、生產力通膨",
+   "url": "https://news.cnyes.com/news/id/6690956",
+   "src": "鉅亨網"
   }
  ]
 }
