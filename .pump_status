@@ -1,31 +1,31 @@
 {
   "revenue": {
     "kind": "revenue",
-    "ts": "2026-12-15T14:25:03",
+    "ts": "2026-12-15T20:25:02",
     "fetch": "latest 2026-11 rows 1977 high12 0 changed False\n",
     "status": "nochange"
   },
   "sectors": {
     "kind": "sectors",
-    "ts": "2026-12-15T17:45:02",
+    "ts": "2026-12-15T20:45:04",
     "fetch": "no change 2026-12-15\n",
     "status": "nochange"
   },
   "market": {
     "kind": "market",
-    "ts": "2026-12-15T17:50:04",
-    "fetch": "no change 2026-12-14\n",
-    "status": "nochange"
+    "ts": "2026-12-15T20:40:02",
+    "fetch": "th': {'pct': 78.6, 'below': 411, 'n': 523, 'chg_pp': 0.5, 'light': 'r', 'date': '2026-12-15', 'label': '12/15', 'hist': [65.5, 77.0, 83.8, 83.6, 73.0, 81.7, 76.6, 77.1, 72.4, 68.3, 70.1, 65.8, 67.2, 74.5, 71.0, 72.3, 68.2, 77.4, 78.1, 78.6], 'rule': '上市櫃普通股中，近 20 日均量 1,000 張以上者，還原收盤價低於生命線的比例', 'src': '旺來資料庫', 'all_pct': 86.5, 'taiex_dist': -14.3}, 'date': '2026-12-15', 'label': '12/15', 'fin_keep': {'rate': 146.62, 'n': 1252, 'chg': -2.89, 'date': '2026-12-15'}, 'keep': {'rate': 229.78, 'below': 187, 'call': 162, 'exe': 32, 'risk': 381, 'rate_chg': -4.35, 'risk_chg': 196, 'date': '20261215'}}\n",
+    "status": "pushed"
   },
   "material": {
     "kind": "material",
-    "ts": "2026-12-15T17:15:01",
-    "fetch": "wrote 1176 details 49 days 8\n",
+    "ts": "2026-12-15T20:15:04",
+    "fetch": "wrote 1251 details 15 days 8\n",
     "status": "pushed"
   },
   "dbupdate": {
     "kind": "dbupdate",
-    "ts": "2026-12-15T16:20:00",
+    "ts": "2026-12-15T19:20:06",
     "status": "uptodate",
     "fetch": "breadth_1000.json date=2026-12-15"
   }

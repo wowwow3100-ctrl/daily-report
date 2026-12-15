@@ -249,7 +249,7 @@
     <h1 class="logo">旺來<small>台股情報站</small></h1>
     <div class="head-right">
       <div style="display:flex;gap:10px;align-items:center;">
-        <div class="stamp" id="updated">2026/12/15（週二）盤後場次</div>
+        <div class="stamp" id="updated">2026/12/15（週二）夜間場次</div>
         <div class="setwrap">
           <button class="setbtn" id="setbtn" title="顯示設定" aria-label="顯示設定"><svg class="wl-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg>設定</button>
           <div class="setpanel" id="setpanel">
@@ -294,14 +294,14 @@
   <!-- ===== /WL:FEATURE ===== -->
 
   <!-- ===== DATA:MARKET ===== -->
-  <h2 id="mkt">大盤速覽<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/15 盤後場．加權指數、成交值為 12/15 證交所官方值；融資餘額、大盤融資維持率、信用風險戶數為 12/14 證交所官方值（12/15 數字晚間公布後由前端自動更新）；費城半導體為 12/14 美股收盤）</span></h2>
+  <h2 id="mkt">大盤速覽<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/15 夜間場．加權指數、成交值、融資餘額、大盤融資維持率、信用風險戶數皆為 12/15 證交所官方值；費城半導體為 12/14 美股收盤）</span></h2>
   <div class="mkt">
     <div class="m"><div class="lbl">加權指數</div><div class="val">36,102.06</div><div class="chg down">-926.11（-2.50%）（12/15）</div></div>
     <div class="m"><div class="lbl">成交值（上市）</div><div class="val">6,280 億</div><div class="chg down">較前日 -1.7%（12/15）</div></div>
-    <div class="m"><div class="lbl">融資餘額（上市）</div><div class="val">4,197 億</div><div class="chg down">單日 -41.7 億（12/14）</div></div>
+    <div class="m"><div class="lbl">融資餘額（上市）</div><div class="val">4,180 億</div><div class="chg down">單日 -16.1 億（12/15）</div></div>
     <div class="m"><div class="lbl">費城半導體 SOX</div><div class="val">8,886.08</div><div class="chg down">-3.07%（12/14 美股，前日 +4.24%）</div></div>
-    <div class="m"><div class="lbl">大盤融資維持率</div><div class="val">149.52%</div><div class="chg down">較前日 -0.88（12/14）</div><div class="sub">130% 為追繳線｜一般落在 130%～180%</div></div>
-    <div class="m"><div class="lbl">信用風險戶數</div><div class="val">185 戶</div><div class="chg down">較前日 -21 戶</div><div class="sub">維持率不足 100｜追繳 71｜處分 14（12/14）</div></div>
+    <div class="m"><div class="lbl">大盤融資維持率</div><div class="val">146.62%</div><div class="chg down">較前日 -2.89（12/15）</div><div class="sub">130% 為追繳線｜一般落在 130%～180%</div></div>
+    <div class="m"><div class="lbl">信用風險戶數</div><div class="val">381 戶</div><div class="chg up">較前日 +196 戶</div><div class="sub">維持率不足 187｜追繳 162｜處分 32（12/15）</div></div>
   </div>
 <!-- ===== /DATA:MARKET ===== -->
 
@@ -391,7 +391,27 @@
   </div>
 <!-- ===== /DATA:PREOPEN ===== -->
   <!-- ===== DATA:FOCUS_NEWS ===== -->
-  <h2 id="focus">今日焦點<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/15 盤後場．依時間由新到舊．共 20 則）</span></h2>
+  <h2 id="focus">今日焦點<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/15 夜間場．依時間由新到舊．共 20 則）</span></h2>
+  <div class="card">
+    <div class="news-title"><span class="cat">期貨</span><span class="ntime">12/15 20:41</span>台指期夜盤 V 轉反攻 急拉 271 點收復 36,000 點 <a class="ref" href="#src-5495">[5495]</a></div>
+    <div class="news-body">TVBS新聞網：美國 11 月 PPI 於台北時間 21:30 公布前，台指期夜盤以 36,034 點開出後一度翻黑、下探 35,783 點，晚間 8 時 34 分左右再衝上 36,255 點，盤中上漲 271 點、漲幅 0.75%。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">美股</span><span class="ntime">12/15 19:28</span>美股三大期指齊揚 甲骨文盤前漲近 2% <a class="ref" href="#src-5496">[5496]</a></div>
+    <div class="news-body">優分析：甲骨文公布優於預期的營收展望、新增 420 億美元雲端基礎設施合約，緩解 AI 基礎建設支出疑慮；截至台北時間 18:43，道瓊、標普 500、那斯達克 100 期貨各漲 0.33%～0.36%，美光、博通盤前走高，市場關注 21:30 公布的美國 11 月 PPI。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/15 18:15</span>台積電(2330) 亞利桑那廠遭前員工提集體訴訟 官方回應：招聘晉升不考慮性別 <a class="ref" href="#src-5497">[5497]</a></div>
+    <div class="news-body">中時新聞網：美媒報導台積電美國廠遭指控性別歧視並被提起集體訴訟；當地發言人回應公司招聘與晉升不考慮性別等因素，台積電律師已提出駁回動議，稱原告僅在華盛頓州廠區工作 3 個月。案件尚未判決。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">期貨</span><span class="ntime">12/15 18:08</span>台指期日盤挫 1,137 點收 35,967 點 夜盤反彈站回 36,000 點 <a class="ref" href="#src-5498">[5498]</a></div>
+    <div class="news-body">工商時報：甲骨文自由現金流負值擴大，市場再度檢視 AI 融資前景，加上靜待台、日央行利率會議，台指期日盤下跌 1,137 點；夜盤初段上漲 90 點暫報 36,074 點。投顧提醒外資期貨空單逾 9 萬口，12/16 台指期結算須留意外資轉倉態度。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">美股</span><span class="ntime">12/15 17:54</span>輝達股價跌破黃仁勳回任前價位 創 2025 年 5 月來低點 <a class="ref" href="#src-5499">[5499]</a></div>
+    <div class="news-body">TVBS新聞網引中央社：輝達前一交易日收 123.62 美元、跌 3.1%，跌破 11/20 收盤價 125.53 美元，黃仁勳回任以來漲幅悉數回吐；StoneX 分析師將目標價由 270 美元降至 200 美元，LSEG 統計分析師目標價中位數為 230 美元。</div>
+  </div>
   <div class="card">
     <div class="news-title"><span class="cat">美股</span><span class="ntime">12/15 17:45</span>首見 Anthropic 替資料中心分擔利息 化解融資危機 <a class="ref" href="#src-5488">[5488]</a></div>
     <div class="news-body">經濟日報：報導指 Anthropic 首度替合作的資料中心業者分擔利息成本，以化解其融資危機；近期 AI 資料中心融資疑慮是美股科技股賣壓來源之一，市場關注後續 AI 基礎建設資金鏈是否回穩。</div>
@@ -432,6 +452,7 @@
     <div class="news-title"><span class="cat">國際</span><span class="ntime">12/15 13:32</span>美商務部長將就黃仁勳案作證 川普：願放棄行政特權讓國會問到底 <a class="ref" href="#src-5470">[5470]</a></div>
     <div class="news-body">經濟日報：美國商務部長將就輝達執行長黃仁勳相關案件赴國會作證，川普表示願意放棄行政特權，讓國會充分詢問；案件進展為近期半導體族群的觀察變數之一。</div>
   </div>
+  <details class="more"><summary>▾ 更多焦點（再看 5 則）</summary>
   <div class="card">
     <div class="news-title"><span class="cat">台股</span><span class="ntime">12/15 12:47</span>台股開低走低跌破 36,000 點 法人：技術面承壓、五日線下弱勢震盪 <a class="ref" href="#src-5471">[5471]</a></div>
     <div class="news-body">經濟日報：美股四大指數前一日全數收黑、費半跌 3.0%，加上亞股多數下跌，台股盤中最低跌 1,047 點至 35,980 點，台積電盤中最低 1,995 元。法人指籌碼面壓力減緩，但技術面弱勢，預期指數於五日線下震盪；盤面上散熱、無人機、資安、金控相對受關注，記憶體、塑化偏弱。</div>
@@ -451,27 +472,6 @@
   <div class="card">
     <div class="news-title"><span class="cat">券商</span><span class="ntime">12/15 10:19</span>美系外資維持臻鼎-KY(4958)「買進」 目標價 1,070 元 光模塊 mSAP 未見報價鬆動 <a class="ref" href="#src-5476">[5476]</a></div>
     <div class="news-body">時報資訊：針對市場流傳光模組 PCB 降價 7%～8% 的訊息，美系外資供應鏈調查指高階光模塊 mSAP 仍供不應求，估 2027／2028 年 mSAP 產能缺口 25%／38%；臻鼎良率約 93%～95%，看好 1.6T 光模塊、摺疊手機與載板三大動能。</div>
-  </div>
-  <details class="more"><summary>▾ 更多焦點（再看 5 則）</summary>
-  <div class="card">
-    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/15 09:49</span>鴻海(2317) 布局車電三大領域 喊話台廠拚價值競爭 <a class="ref" href="#src-5477">[5477]</a></div>
-    <div class="news-body">時報資訊：鴻海 C 事業群總經理李光曜於車電論壇表示，全球 Level 4 自動駕駛技術成熟度已達九成，現階段挑戰在法規開放與肇事責任歸屬；鴻海車電聚焦關鍵零組件、模組及終端。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">美股</span><span class="ntime">12/15 09:45</span>分析師警告美股「血腥聖誕節」 Nasdaq 100 浮現罕見熊市訊號 <a class="ref" href="#src-5478">[5478]</a></div>
-    <div class="news-body">中時新聞網：華爾街技術分析師示警，Nasdaq 100 已出現罕見熊市訊號，歷史統計顯示類似型態出現後，指數未來 40 個交易日跌幅中位數達 18%。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/15 09:34</span>巴菲特遺囑內容曝光 妻子獲 1 億美元 波克夏資深員工也有份 <a class="ref" href="#src-5479">[5479]</a></div>
-    <div class="news-body">中時新聞網：巴菲特辭世、享壽 96 歲，遺囑規定妻子阿斯特麗德獲 1 億美元、三名子女各 2,000 萬美元、9 名孫輩各 50 萬美元，並留下一筆遺產給波克夏資深員工。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/15 09:23</span>川普於 G20 盛讚台積電(2330) 總裁魏哲家「了不起」 稱台積電將創美國紀錄 <a class="ref" href="#src-5480">[5480]</a></div>
-    <div class="news-body">中時新聞網：川普在 G20 峰會期間公開稱讚台積電總裁魏哲家，並表示台積電在美投資將締造紀錄。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">期貨</span><span class="ntime">12/15 09:19</span>12 月台指期開跌 373 點 再度退出 37,000 點 <a class="ref" href="#src-5481">[5481]</a></div>
-    <div class="news-body">時報資訊：美股前夜開高走低，AI 投資回報疑慮與網攻風險拖累科技、金融股，費半跌 3.07%、輝達跌 3.07%，台指期開盤即跌破 37,000 點；12 月台指期將於 12/16 結算。</div>
   </div>
   </details>
 <!-- ===== /DATA:FOCUS_NEWS ===== -->
@@ -543,6 +543,11 @@
   <details class="srcbox">
   <summary>📎 點開查看本日全部引用來源</summary>
   <ol class="srcs">
+    <li id="src-5495"><a href="https://news.tvbs.com.tw/money/4065785" target="_blank" rel="noopener">TVBS新聞網｜快訊／台指期夜盤V轉反攻！急拉271點「收復36K」（12/15 20:41）</a></li>
+    <li id="src-5496"><a href="https://uanalyze.com.tw/articles/5878063671" target="_blank" rel="noopener">優分析｜美股盤前／三大期指齊揚 甲骨文漲近2%（12/15 19:28）</a></li>
+    <li id="src-5497"><a href="https://www.chinatimes.com/realtimenews/20261215004012-260410" target="_blank" rel="noopener">中時新聞網｜台積電亞利桑那廠被台籍員工提告 官方最新回應曝光（12/15 18:15）</a></li>
+    <li id="src-5498"><a href="https://www.chinatimes.com/realtimenews/20261215004066-260410" target="_blank" rel="noopener">工商時報（中時新聞網）｜台指期15日下挫逾千點 夜盤反彈站回36K（12/15 18:08）</a></li>
+    <li id="src-5499"><a href="https://news.tvbs.com.tw/money/4065726" target="_blank" rel="noopener">TVBS新聞網（中央社）｜黃仁勳回任光環失靈？輝達跌破回鍋前價位 分析師大砍目標價（12/15 17:54）</a></li>
     <li id="src-5488"><a href="https://money.udn.com/money/story/123398/9941762" target="_blank" rel="noopener">經濟日報｜首見 Anthropic 替資料中心分擔利息 解融資危機（12/15 17:45）</a></li>
     <li id="src-5489"><a href="https://money.udn.com/money/story/5599/9941365" target="_blank" rel="noopener">經濟日報｜輝達力保 AI 霸主地位 大客戶優惠曝光：亞馬遜付款期限達364天（12/15 17:12）</a></li>
     <li id="src-5490"><a href="https://money.udn.com/money/story/10869/9941700" target="_blank" rel="noopener">經濟日報｜財部出手護國內鋼鐵業 中韓電磁鋼品課最高59.35%反傾銷稅（12/15 16:55）</a></li>
@@ -594,7 +599,7 @@
     <li id="src-5454"><a href="https://www.ctee.com.tw/news/20261214700817-430201" target="_blank" rel="noopener">工商時報（時報資訊）｜《半導體》聯發科直攻千億美元商機！TPU v10傳捷報、外資喊5500元（12/14 09:38）</a></li>
     <li id="src-5440"><a href="https://www.ftnn.com.tw/news/604897" target="_blank" rel="noopener">FTNN新聞網｜台積電目標價出爐！小摩、大摩、花旗、高盛等6大外資送暖（12/14 07:51）</a></li>
     <li id="src-5441"><a href="https://www.ftnn.com.tw/news/604895" target="_blank" rel="noopener">FTNN新聞網｜法人點讚「半導體6檔」EPS、目標價曝光（12/14 07:40）</a></li>
-    <li id="src-5020"><a href="https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&amp;response=json" target="_blank" rel="noopener">臺灣證券交易所 FMTQIK／MI_MARGN／BFIJ4U_TREND：加權指數 36,102.06 點與成交值 6,280 億元為 12/15 官方值；融資餘額、大盤融資維持率、信用風險戶數為 12/14 官方值（data/market 自動擷取，12/15 17:30 版）</a></li>
+    <li id="src-5020"><a href="https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&amp;response=json" target="_blank" rel="noopener">臺灣證券交易所 FMTQIK／MI_MARGN／BFIJ4U_TREND：加權指數 36,102.06 點、成交值 6,280 億元、融資餘額 4,180.5 億元、大盤融資維持率 146.62%、信用風險戶數 381 戶皆為 12/15 官方值（data/market 自動擷取，12/15 20:40 版）</a></li>
     <li id="src-5022"><a href="https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261215&amp;type=IND&amp;response=json" target="_blank" rel="noopener">臺灣證券交易所 每日收盤行情 MI_INDEX（自動擷取，資料日 12/15）</a></li>
     <li id="src-5053"><a href="https://news.cnyes.com/news/id/6692871" target="_blank" rel="noopener">費城半導體 SOX 12/14 美股收盤 8,886.08 點、-3.07%（鉅亨網 12/15 05:44）</a></li>
 </ol>
