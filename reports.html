@@ -160,6 +160,20 @@
 <script>(function(){var h=document.documentElement;try{h.setAttribute("data-theme",(localStorage.getItem("wl_theme")||"gold").replace("navy","gold"));h.setAttribute("data-size",localStorage.getItem("wl_fs")||"std");}catch(e){}})();</script>
 </head>
 <body>
+<!-- 旺來開場畫面：每次開啟只出現一次，點一下可跳過 -->
+<style>
+#wlSplash{position:fixed;inset:0;z-index:9999;display:none;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:var(--bg,#0B0B0D);background-image:radial-gradient(700px 420px at 50% 40%,rgba(232,193,90,.16),transparent 70%);transition:opacity .45s ease,visibility .45s;cursor:pointer;}
+#wlSplash.on{display:flex;}
+#wlSplash.out{opacity:0;visibility:hidden;}
+#wlSplash img{width:112px;height:112px;border-radius:50%;box-shadow:0 0 0 2px rgba(232,193,90,.45),0 0 36px rgba(232,193,90,.28);margin-bottom:16px;animation:wlPop .6s cubic-bezier(.2,.9,.3,1.2) both;}
+#wlSplash .s1{font-size:.95rem;font-weight:700;letter-spacing:.42em;padding-left:.42em;color:var(--gold-dim,#A98B3F);animation:wlUp .5s .15s both;}
+#wlSplash .s2{font-size:2.1rem;font-weight:800;letter-spacing:.12em;padding-left:.12em;color:var(--gold,#E8C15A);animation:wlUp .5s .25s both;}
+@keyframes wlPop{from{transform:scale(.7);opacity:0}to{transform:none;opacity:1}}
+@keyframes wlUp{from{transform:translateY(10px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){#wlSplash,#wlSplash *{animation:none!important;transition:none!important}}
+</style>
+<div id="wlSplash" aria-hidden="true"><img src="login-logo.png" alt=""><div class="s1">旺來生態鏈</div><div class="s2">台股情報站</div></div>
+<script>(function(){var s=document.getElementById("wlSplash");try{if(sessionStorage.getItem("wl_splash"))return;sessionStorage.setItem("wl_splash","1");}catch(e){}s.className="on";function go(){if(s.className.indexOf("out")<0){s.className="on out";setTimeout(function(){if(s.parentNode)s.parentNode.removeChild(s);},500);}}s.addEventListener("click",go);setTimeout(go,1300);})();</script>
 <div class="wrap">
 
   <header>
