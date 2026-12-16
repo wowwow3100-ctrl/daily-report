@@ -1,60 +1,72 @@
 {
- "updated": "2026-12-16 06:46",
- "date": "2026-12-16",
- "label": "12/16 06:46",
+ "updated": "2026-12-17 06:41",
+ "date": "2026-12-17",
+ "label": "12/17 06:41",
  "items": [
   {
    "cat": "美股",
-   "title": "〈美股盤後〉道瓊重挫超780點、那指雙雙吐光今年漲幅！輝達跌破120美元",
-   "url": "https://news.cnyes.com/news/id/6694704",
+   "title": "〈美股盤後〉AI股回神！費半飆近6% 台積ADR漲超5%",
+   "url": "https://news.cnyes.com/news/id/6695090",
    "src": "鉅亨網"
   },
   {
-   "cat": "ADR",
-   "title": "科技股反彈無力、油價創低！美股全面收黑 台積電ADR跌1.79％",
-   "url": "https://finance.ftvnews.com.tw/news/detail/2026C16W0071",
-   "src": "民視財經網"
+   "cat": "美股",
+   "title": "美股收盤》科技股反攻！費半大漲近6％ 台積電ADR漲逾5％",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5675164",
+   "src": "自由財經"
   },
   {
-   "cat": "期貨",
-   "title": "12月15日 期交所夜盤行情",
-   "url": "https://money.udn.com/money/story/11112/9942555",
-   "src": "經濟日報"
-  },
-  {
-   "cat": "期貨",
-   "title": "台積電夜盤站回2,000大關 帶動台指期夜盤反彈",
-   "url": "https://money.udn.com/money/story/11112/9942178",
-   "src": "經濟日報"
-  },
-  {
-   "cat": "國際",
-   "title": "股匯雙挫 新台幣收33.118元寫逾半個月新低",
-   "url": "https://www.cna.com.tw/news/afe/202612150264.aspx",
+   "cat": "美股",
+   "title": "科技股領軍 美股反彈收紅",
+   "url": "https://news.pchome.com.tw/finance/cna/20261217/index-17974570997774018003.html",
    "src": "中央社"
   },
   {
-   "cat": "國際",
-   "title": "新台幣收盤續創近20個月新低 續測33.2元關卡",
-   "url": "https://www.ctee.com.tw/news/20261215701943-430302",
+   "cat": "ADR",
+   "title": "AI利多激勵！美股全面收漲「道瓊終結連五黑」 台積電ADR大漲5％",
+   "url": "https://finance.ftvnews.com.tw/news/detail/2026C17W0063",
+   "src": "民視財經網"
+  },
+  {
+   "cat": "ADR",
+   "title": "高盛調高台積電ADR目標價 台指期夜盤攻克37K",
+   "url": "https://udn.com/news/story/7255/9944623",
+   "src": "聯合新聞網"
+  },
+  {
+   "cat": "期貨",
+   "title": "12月16日 期交所夜盤行情",
+   "url": "https://money.udn.com/money/story/11112/9945024",
+   "src": "經濟日報"
+  },
+  {
+   "cat": "期貨",
+   "title": "期貨最新報價12／16期交所夜盤行情",
+   "url": "https://www.ctee.com.tw/news/20261216701910-430202",
    "src": "工商時報"
   },
   {
-   "cat": "個股",
-   "title": "12月16日 五件財經大事搶先看",
-   "url": "https://money.udn.com/money/story/5607/9942541",
-   "src": "經濟日報"
+   "cat": "期貨",
+   "title": "美股開盤費半強彈逾5％！台指期夜盤飆上37K大關 輝達猛漲3.03%",
+   "url": "https://ctinews.com/news/items/4OaZ6kGNa6",
+   "src": "中天新聞網"
   },
   {
-   "cat": "個股",
-   "title": "台積電股價滑落閃見1字頭 收盤驚險守住2,000元大關",
-   "url": "https://money.udn.com/money/story/5607/9942395",
-   "src": "經濟日報"
+   "cat": "國際",
+   "title": "聯準會鷹派升息預期升溫 美元指數衝上21個月新高",
+   "url": "https://www.4gtv.tv/article/2026121712000013",
+   "src": "四季線上"
   },
   {
    "cat": "數據",
-   "title": "本週操盤筆記：美光與甲骨文財報、商務部長國會作證、生產力通膨",
-   "url": "https://news.cnyes.com/news/id/6690956",
+   "title": "美國11月零售銷售基本持平 符合市場預期",
+   "url": "https://www.cna.com.tw/news/aopl/202612160366.aspx",
+   "src": "中央社"
+  },
+  {
+   "cat": "美股",
+   "title": "放榜在即！美光營收、EPS料增逾300%卻遭大行降評",
+   "url": "https://news.cnyes.com/news/id/6695073",
    "src": "鉅亨網"
   }
  ]
