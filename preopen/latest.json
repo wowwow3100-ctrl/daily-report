@@ -1,73 +1,73 @@
 {
- "updated": "2026-12-17 06:41",
- "date": "2026-12-17",
- "label": "12/17 06:41",
+ "updated": "2026-12-18 06:47",
+ "date": "2026-12-18",
+ "label": "12/18 06:47",
  "items": [
   {
    "cat": "美股",
-   "title": "〈美股盤後〉AI股回神！費半飆近6% 台積ADR漲超5%",
-   "url": "https://news.cnyes.com/news/id/6695090",
+   "title": "〈美股盤後〉輝達飆近12%！費半大漲8%那指強彈4% 科技股領軍反彈",
+   "url": "https://news.cnyes.com/news/id/6697257",
    "src": "鉅亨網"
   },
   {
    "cat": "美股",
-   "title": "美股收盤》科技股反攻！費半大漲近6％ 台積電ADR漲逾5％",
-   "url": "https://ec.ltn.com.tw/article/breakingnews/5675164",
+   "title": "美股大反攻 道瓊狂飆千點 費半暴衝逾8％破萬點",
+   "url": "https://www.chinatimes.com/realtimenews/20261218000984-260410",
+   "src": "中時新聞網"
+  },
+  {
+   "cat": "ADR",
+   "title": "美股收盤》輝達強彈近12％！道瓊飆千點 台積電ADR漲逾7％",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5676387",
    "src": "自由財經"
   },
   {
-   "cat": "美股",
-   "title": "科技股領軍 美股反彈收紅",
-   "url": "https://news.pchome.com.tw/finance/cna/20261217/index-17974570997774018003.html",
-   "src": "中央社"
-  },
-  {
-   "cat": "ADR",
-   "title": "AI利多激勵！美股全面收漲「道瓊終結連五黑」 台積電ADR大漲5％",
-   "url": "https://finance.ftvnews.com.tw/news/detail/2026C17W0063",
-   "src": "民視財經網"
-  },
-  {
-   "cat": "ADR",
-   "title": "高盛調高台積電ADR目標價 台指期夜盤攻克37K",
-   "url": "https://udn.com/news/story/7255/9944623",
-   "src": "聯合新聞網"
+   "cat": "期貨",
+   "title": "【盤前】輝達飆近12%費半暴漲8.6%！台指夜盤噴1538點 台股拚重返4萬點",
+   "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E8%BC%9D%E9%81%94%E9%A3%86%E8%BF%9112-%E8%B2%BB%E5%8D%8A%E6%9A%B4%E6%BC%B28-6-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E5%99%B41538%E9%BB%9E-222900438.html",
+   "src": "Yahoo新聞"
   },
   {
    "cat": "期貨",
-   "title": "12月16日 期交所夜盤行情",
-   "url": "https://money.udn.com/money/story/11112/9945024",
+   "title": "台指期夜盤上半場開高走高 多空交戰39K、挑戰月線",
+   "url": "https://money.udn.com/money/story/11112/9947132",
    "src": "經濟日報"
   },
   {
-   "cat": "期貨",
-   "title": "期貨最新報價12／16期交所夜盤行情",
-   "url": "https://www.ctee.com.tw/news/20261216701910-430202",
-   "src": "工商時報"
-  },
-  {
-   "cat": "期貨",
-   "title": "美股開盤費半強彈逾5％！台指期夜盤飆上37K大關 輝達猛漲3.03%",
-   "url": "https://ctinews.com/news/items/4OaZ6kGNa6",
-   "src": "中天新聞網"
-  },
-  {
-   "cat": "國際",
-   "title": "聯準會鷹派升息預期升溫 美元指數衝上21個月新高",
-   "url": "https://www.4gtv.tv/article/2026121712000013",
-   "src": "四季線上"
-  },
-  {
-   "cat": "數據",
-   "title": "美國11月零售銷售基本持平 符合市場預期",
-   "url": "https://www.cna.com.tw/news/aopl/202612160366.aspx",
-   "src": "中央社"
+   "cat": "美股",
+   "title": "盧特尼克護航見效！輝達飆漲10% 市值單日增3000億美元",
+   "url": "https://news.cnyes.com/news/id/6697559",
+   "src": "鉅亨網"
   },
   {
    "cat": "美股",
-   "title": "放榜在即！美光營收、EPS料增逾300%卻遭大行降評",
-   "url": "https://news.cnyes.com/news/id/6695073",
+   "title": "美光財測高於市場共識 股價盤後跌約2.5%",
+   "url": "https://uanalyze.com.tw/articles/6657564135",
+   "src": "優分析"
+  },
+  {
+   "cat": "數據",
+   "title": "美國初領失業金人數降至18.1萬人 創1969年以來最低",
+   "url": "https://www.cna.com.tw/news/aopl/202612170370.aspx",
+   "src": "中央社"
+  },
+  {
+   "cat": "國際",
+   "title": "37年來最快升息節奏 日本央行擬維持「3個月升息一次」步調",
+   "url": "https://news.cnyes.com/news/id/6696560",
    "src": "鉅亨網"
+  },
+  {
+   "cat": "國際",
+   "title": "全球央行決策前夕 美元指數自21個月高點回落",
+   "url": "https://finance.ftvnews.com.tw/news/detail/2026C17W0656",
+   "src": "民視財經網"
+  },
+  {
+   "cat": "個股",
+   "title": "12月18日 五件財經大事搶先看",
+   "url": "https://money.udn.com/money/story/5607/9947496",
+   "src": "經濟日報"
   }
  ]
 }
