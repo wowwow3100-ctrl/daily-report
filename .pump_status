@@ -1,7 +1,7 @@
 {
   "revenue": {
     "kind": "revenue",
-    "ts": "2026-12-18T20:25:03",
+    "ts": "2026-12-19T08:25:02",
     "fetch": "latest 2026-11 rows 1990 high12 0 changed False\n",
     "status": "nochange"
   },
@@ -13,19 +13,19 @@
   },
   "market": {
     "kind": "market",
-    "ts": "2026-12-18T20:42:02",
+    "ts": "2026-12-19T07:10:00",
     "fetch": "}, 'breadth': {'pct': 72.7, 'below': 365, 'n': 502, 'chg_pp': 0.8, 'light': 'r', 'date': '2026-12-18', 'label': '12/18', 'hist': [83.4, 72.8, 81.5, 76.4, 77.0, 72.2, 68.1, 70.0, 65.7, 67.1, 74.4, 70.9, 72.1, 68.1, 77.2, 77.9, 78.4, 77.0, 71.9, 72.7], 'rule': '上市櫃普通股中，近 20 日均量 1,000 張以上者，還原收盤價低於生命線的比例', 'src': '旺來資料庫', 'all_pct': 83.0, 'taiex_dist': -8.8}, 'date': '2026-12-18', 'label': '12/18', 'fin_keep': {'rate': 158.77, 'n': 1254, 'chg': -1.84, 'date': '2026-12-18'}, 'keep': {'rate': 243.65, 'below': 10, 'call': 1, 'exe': 2, 'risk': 13, 'rate_chg': 0.2, 'risk_chg': -3, 'date': '20261218'}}\n",
     "status": "pushed"
   },
   "material": {
     "kind": "material",
-    "ts": "2026-12-18T21:15:02",
-    "fetch": "fetch error: Command '['C:\\\\Users\\\\asus\\\\AppData\\\\Local\\\\Python\\\\pythoncore-3.14-64\\\\pythonw.exe', 'D:\\\\APP\\\\旺來新聞站\\\\tools\\\\fetch_material.py', 'D:\\\\APP\\\\_wl_data_clone\\\\material']' timed out after 300 seconds",
-    "status": "pushed"
+    "ts": "2026-12-19T12:15:03",
+    "fetch": "no change 1378\n",
+    "status": "nochange"
   },
   "dbupdate": {
     "kind": "dbupdate",
-    "ts": "2026-12-18T19:20:07",
+    "ts": "2026-12-18T22:20:03",
     "status": "uptodate",
     "fetch": "breadth_1000.json date=2026-12-18"
   }
