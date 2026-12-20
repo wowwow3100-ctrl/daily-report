@@ -263,7 +263,7 @@
     <h1 class="logo">旺來<small>台股情報站</small></h1>
     <div class="head-right">
       <div style="display:flex;gap:10px;align-items:center;">
-        <div class="stamp" id="updated">2026/12/20（週日）盤後場次</div>
+        <div class="stamp" id="updated">2026/12/20（週日）夜間場次</div>
         <div class="setwrap">
           <button class="setbtn" id="setbtn" title="顯示設定" aria-label="顯示設定"><svg class="wl-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg>設定</button>
           <div class="setpanel" id="setpanel">
@@ -308,7 +308,7 @@
   <!-- ===== /WL:FEATURE ===== -->
 
   <!-- ===== DATA:MARKET ===== -->
-  <h2 id="mkt">大盤速覽<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/20 早盤場．週末台股休市，加權指數、成交值、融資餘額、大盤融資維持率、信用風險戶數皆為 12/18 證交所官方值；費城半導體為 12/18 美股收盤）</span></h2>
+  <h2 id="mkt">大盤速覽<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/20 夜間場．週末台股休市，加權指數、成交值、融資餘額、大盤融資維持率、信用風險戶數皆為 12/18 證交所官方值；費城半導體為 12/18 美股收盤）</span></h2>
   <div class="mkt">
     <div class="m"><div class="lbl">加權指數</div><div class="val">38,437.38</div><div class="chg up">+170.15（+0.44%）（12/18）</div></div>
     <div class="m"><div class="lbl">成交值（上市）</div><div class="val">10,597 億</div><div class="chg up">較前日 +38.5%（12/18）</div></div>
@@ -406,18 +406,58 @@
   </div>
 <!-- ===== /DATA:PREOPEN ===== -->
     <!-- ===== DATA:FOCUS_NEWS ===== -->
-  <h2 id="focus">今日焦點<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/20 盤後場．依時間由新到舊．共 20 則）</span></h2>
+  <h2 id="focus">今日焦點<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/20 夜間場．依時間由新到舊．共 20 則）</span></h2>
+  <div class="card">
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/20 19:23</span>台揚(2314) 21 日終止上市 股東仍近 5 萬戶 最後交易日成交 2,131 張 <a class="ref" href="#src-5720">[5720]</a></div>
+    <div class="news-body">自由財經：鴻海(2317) 旗下衛星通訊廠台揚前三季每股虧損 4.33 元、淨值負 2.44 億元、負債比率 109%，觸發終止上市條件，12/18 最後交易日收 2.1 元；集保統計截至 12/18 股東近 5 萬戶，公司表示將引進私募策略夥伴，建漢(3062) 持股已降至 3.43%。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/20 18:47</span>華碩(2357) 施崇棠：輝達未要求暫停伺服器出貨 AI 訂單與客戶仍快速成長 <a class="ref" href="#src-5721">[5721]</a></div>
+    <div class="news-body">自由財經：華碩董事長施崇棠於尾牙前受訪表示，營運與出貨均依規範進行，東南亞 D1 國家組別專案為主動暫停出貨並申請核准；對輝達伺服器改採租賃傳聞，他指該模式未含美國、對台灣供應鏈影響不大。華碩已成立 Physical AI 事業群，將適時揭曉人形機器人。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/20 18:19</span>TS Lombard 策略師：市場對 AI 悲觀過頭 調高美股配置 點名 Alphabet、Meta、台積電(2330) <a class="ref" href="#src-5722">[5722]</a></div>
+    <div class="news-body">自由財經：輝達股價自高點回落逾 4 成、科技股隨之修正，倫敦研究機構 TS Lombard 認為股價跌幅與實際需求出現落差，看好科技、通訊服務及醫療保健類股，並列出部分類股為減碼對象，詳見原文。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">美股</span><span class="ntime">12/20 18:13</span>摩根大通公布 2027 年 10 檔首選美股 輝達未入列 <a class="ref" href="#src-5723">[5723]</a></div>
+    <div class="news-body">自由財經引《Benzinga》：小摩名單涵蓋 AI 網路設備、半導體設備、企業軟體與金融支付服務業者，顯示下一階段科技題材可能不再侷限於 AI 晶片，完整名單詳見原文。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/20 17:53</span>美國出口管制加劇 中國 AI 股上半年飆漲、下半年崩跌 外媒指泡沫瀕臨破裂 <a class="ref" href="#src-5724">[5724]</a></div>
+    <div class="news-body">自由財經：中國 AI 企業股價上半年大漲，下半年因成本急遽攀升、獲利前景受質疑轉而崩跌；外媒認為中國投入巨資發展 AI 但回報不足，同時須防範來自美國的管制衝擊。</div>
+  </div>
   <div class="card">
     <div class="news-title"><span class="cat">台股</span><span class="ntime">12/20 17:02</span>台股前瞻：聖誕短週台美股市週五同休 22 日外銷訂單、23 日美國 PCE 牽動盤勢 <a class="ref" href="#src-5713">[5713]</a></div>
     <div class="news-body">優分析：台股上週收 38,437.38 點、週漲 1,622.99 點（+4.41%）。經濟部 22 日 16:00 公布 11 月外銷訂單，11 月只要逾 569.8 億美元前 11 月即破 1 兆美元；23 日 16:00 公布工業生產、21:30 公布美國 11 月 PCE 與第三季 GDP 第三次估值。美國眾議院另將 MATCH Act、AI OVERWATCH Act 列入 21 日當週議程，列入議程不等於通過。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/20 15:45</span>中國股市今年 MSCI 中國跌 23% 小摩、高盛、大摩仍估 2027 年反彈 13%～32% <a class="ref" href="#src-5725">[5725]</a></div>
+    <div class="news-body">自由財經引《Investing.com》：滬深 300 今年跌 14%，阿里巴巴跌 43%、美團跌 35%；三大投行以 12/18 收盤計，估滬深 300 潛在漲幅 13%～20%、MSCI 中國 18%～32%，高盛目標 85 點最高。美銀 12 月經理人調查顯示放空中國股票連 2 月列最擁擠交易之一。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/20 15:30</span>台股上週破底翻週漲 1,623 點 緯穎(6669) 週漲 14.3% 記憶體族群走弱 <a class="ref" href="#src-5726">[5726]</a></div>
+    <div class="news-body">自由財經：台達電(2308) 週漲 9.95%，南亞科(2408) 週跌 4.6%、華邦電(2344) 12/18 跌停 101.5 元。野村投信指市場進入「快、集中、猛烈」的 3F 時代；施羅德投信指 CSP 仍上修資本支出、AI 零組件供不應求；法人指技術面季線已下穿半年線，指數尚未收回年線。</div>
   </div>
   <div class="card">
     <div class="news-title"><span class="cat">台股</span><span class="ntime">12/20 15:11</span>分析師：聖誕節前外資休假量能難放大 節後 4 個交易日逢集團與投信年底作帳 <a class="ref" href="#src-5714">[5714]</a></div>
     <div class="news-body">TVBS：摩爾證券投顧分析師林漢偉指台指期夜盤上週五漲 842 點，預期聖誕節前後外資休假、大型權值股推升力道有限，下週前 4 日指數表現偏溫吞，節後 4 個交易日才是集團與投信作帳時點；另提及機器人與資安兩大題材，報導並註明相關廠商尚未證實與特斯拉 Optimus 有直接關聯。</div>
   </div>
   <div class="card">
+    <div class="news-title"><span class="cat">美股</span><span class="ntime">12/20 14:57</span>標普 500 一個月內連續大漲 99 年來僅 9 次 前例隔月多以下跌收場 <a class="ref" href="#src-5727">[5727]</a></div>
+    <div class="news-body">自由財經引《The Motley Fool》：標普 500 指數 11/23 單日大漲 4.7%，類似一個月內接連大漲的走勢過去 99 年只出現 9 次，多數時候下一個月仍收跌，顯示短線急漲不代表跌勢結束。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/20 14:30</span>網友拆解美國實體清單 28 頁公報 台灣 10 家企業與 2 人串起 AI 伺服器轉運鏈 <a class="ref" href="#src-5728">[5728]</a></div>
+    <div class="news-body">自由財經：美國商務部最新將 47 個實體列入出口管制清單，台灣占 12 個、僅次於新加坡；網友 Charles Xiong 比對聯邦公報指入列對象從輝達 B300 伺服器、雲端算力商、貿易商一路延伸至物流報關，內容為網友整理、詳見原文。</div>
+  </div>
+  <div class="card">
     <div class="news-title"><span class="cat">台股</span><span class="ntime">12/20 13:54</span>台股今年一度逼近 5 萬點後回檔逾 2 成 史上最大漲跌點紀錄接連改寫 <a class="ref" href="#src-5715">[5715]</a></div>
     <div class="news-body">中央社（經濟日報轉載）：加權指數 10 月最高觸及 49,968 點，以 12/18 收盤 38,437 點計較高點回落逾 1 萬 1,000 點，今年仍漲約 32.7%；7/17 單日跌 2,953.71 點為史上最大跌點，11/24 單日漲 3,310.46 點為史上最大漲點。台新投顧指短線轉區間震盪整理，後續可觀察 2027 年 1 月底起 CSP 資本支出與 AI 大廠營收數據。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/20 13:41</span>饗賓(7883) 12/22 起開放上市前公開申購 承銷價 192 元 <a class="ref" href="#src-5729">[5729]</a></div>
+    <div class="news-body">自由財經：擁有饗食天堂、旭集、饗饗等品牌的饗賓集團將於 22 日起開放初次上市前公開申購，以 12/18 興櫃收盤價 246.5 元計，中籤一張帳面價差約 5.45 萬元；預計 2027/1/5 上市掛牌。</div>
   </div>
   <div class="card">
     <div class="news-title"><span class="cat">產業</span><span class="ntime">12/20 13:15</span>外媒分析台積電(2330) 德州第 3 座晶圓廠：建廠支出可負擔、美國廠營運成本墊高恐壓毛利 <a class="ref" href="#src-5702">[5702]</a></div>
@@ -427,6 +467,7 @@
     <div class="news-title"><span class="cat">金融</span><span class="ntime">12/20 12:59</span>國泰世華銀網銀與智能助理遭外部異常嘗試 啟動資安應變、暫關部分驗證功能 <a class="ref" href="#src-5703">[5703]</a></div>
     <div class="news-body">經濟日報：12/20 上午多名客戶未操作網銀卻接連收到身分驗證簡訊，並發現境外 IP 嘗試登入；國泰世華證實網路銀行及智能助理「阿發」出現外部異常嘗試，已暫時關閉部分身分驗證功能、阻擋攻擊來源並加派客服，提醒勿輸入或提供非本人發起的驗證碼。</div>
   </div>
+  <details class="more"><summary>▾ 更多焦點（再看 5 則）</summary>
   <div class="card">
     <div class="news-title"><span class="cat">ETF</span><span class="ntime">12/20 12:22</span>台股連三紅 主動式 ETF 近三日漲幅多逾 8% 00419A 回到發行價之上 <a class="ref" href="#src-5704">[5704]</a></div>
     <div class="news-body">自由財經引 CMoney：今年發行的台股主動式 ETF 在 12/15～12/18 三日漲幅多超過 8%，主動安聯台灣(00993A) +8.76% 居首；主動施羅德AI台股(00419A) 為下半年唯一回到發行價以上的台股主動式 ETF，12 月起主動式 ETF 受益人數逐步回溫。</div>
@@ -440,53 +481,12 @@
     <div class="news-body">經濟日報依 CMoney 統計彙整台股主動式 ETF 上週持股增減，加碼前十名中電子股占五檔，加碼最多的個股獲約 1.3 萬張，完整名單詳見原文。</div>
   </div>
   <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/20</span>台股震盪 法人：長線投資價值已浮現 <a class="ref" href="#src-5717">[5717]</a></div>
-    <div class="news-body">經濟日報彙整法人對近期台股震盪的看法，指長線投資價值已浮現，論點與觀察指標詳見原文。</div>
-  </div>
-  <div class="card">
     <div class="news-title"><span class="cat">產業</span><span class="ntime">12/20</span>外銷訂單可望連 22 紅 全年金額估破 1.1 兆美元 <a class="ref" href="#src-5718">[5718]</a></div>
     <div class="news-body">經濟日報：經濟部 22 日將公布 11 月外銷訂單，可望連續第 22 個月年增，全年外銷訂單金額預估將突破 1.1 兆美元，詳見原文。</div>
   </div>
   <div class="card">
     <div class="news-title"><span class="cat">產業</span><span class="ntime">12/20</span>台塑石化、中油：12/21 起汽柴油價格不調整 <a class="ref" href="#src-5719">[5719]</a></div>
     <div class="news-body">中央社：台塑石化宣布 21 日起汽、柴油價格不調整，中油同步凍漲；經濟日報指中油已連 32 度凍漲、累計吸收金額擴大至 383 億元。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/20</span>投顧：台股技術面易震盪 本週指數區間估 37,000～40,000 點 <a class="ref" href="#src-5706">[5706]</a></div>
-    <div class="news-body">自由財經：投顧報告指短線市場變數仍多、技術面易震盪，預估本週加權指數區間 37,000 至 40,000 點；上週三大法人合計買超 353.64 億元，其中外資買超 271.35 億元、投信賣超 33.09 億元。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/20</span>AI 資本支出明年估破兆美元 法人估台股 2027 年獲利年增約 3 成 <a class="ref" href="#src-5707">[5707]</a></div>
-    <div class="news-body">自由財經：法人估明年全球 AI 資本支出可望突破 1 兆美元，推估台股上市櫃企業 2027 年獲利可望年增約 3 成，詳見原文。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/20</span>資金收緊不改 AI 續航 台股修正加速籌碼沉澱 <a class="ref" href="#src-5708">[5708]</a></div>
-    <div class="news-body">自由財經專欄：這波下跌主因為全球資金成本重新定價，而非台灣產業基本面轉弱；台股本益比一度回落至約 14 倍、融資水位明顯降溫，籌碼沉澱速度加快。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/20</span>法人估 2027 年台股 4 萬點附近有支撐 高點恐落在上半年 <a class="ref" href="#src-5709">[5709]</a></div>
-    <div class="news-body">自由財經：永豐金首席經濟學家估台股合理區間約 40,000～42,000 點，法人預期明年高點可能出現在上半年，詳見原文。</div>
-  </div>
-  <details class="more"><summary>▾ 更多焦點（再看 5 則）</summary>
-  <div class="card">
-    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/20</span>340 億元無人載具標案釋出 無人機概念股全面點火 <a class="ref" href="#src-5710">[5710]</a></div>
-    <div class="news-body">自由財經：國內約 340 億元無人載具標案釋出，帶動無人機相關概念股走強，標案內容與相關個股詳見原文。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/20</span>工商時報專欄：台股跌深反彈 短線留意三大風險 <a class="ref" href="#src-5711">[5711]</a></div>
-    <div class="news-body">工商時報「挑戰者」專欄（李俊緯）：這波上漲未伴隨外資明顯回補，視為跌深後的技術性反彈，並列出短線需留意的三項風險，詳見原文。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/20 03:00</span>工商時報：17 檔投信作帳股 台光電(2383)、健策(3653)、創意(3443)、穩懋(3105)、世芯-KY(3661) 等 12 月以來獲投信持續買超 <a class="ref" href="#src-5682">[5682]</a></div>
-    <div class="news-body">工商時報：距 2026 年底剩最後 8 個交易日，報導以台股基金 11 月底前十大持股、股本 50 億元以下並統計 12 月以來投信累計買超，列出台光電、健策、創意、穩懋、世芯-KY、信驊(5274)、群聯(8299)、啓碁(6285)、聯茂(6213)、嘉澤(3533) 等 17 檔，指作帳範圍已由 AI 電子股擴散至其他族群；台股以 12/18 收盤計今年累計上漲 32.71%。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">財經</span><span class="ntime">12/20 02:13</span>經濟日報 12/20 五件財經大事：美實體清單十家台廠、美股連三漲盯 PCE、金控配息預期 <a class="ref" href="#src-5683">[5683]</a></div>
-    <div class="news-body">經濟日報彙整：美國商務部將 47 個對象列入出口管制實體清單、台灣十家企業與兩名個人入列；標普 500 三天反彈約 6%、23 日 PCE 牽動 Fed 升息預期；台廠明年海外籌資難度增；輝達要求 AI 雲端商審查下游客戶；上市金控前 11 月稅後純益 6,907.1 億元、年增 23.2%。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">美股</span><span class="ntime">12/20 01:51</span>AI 投資疑慮緩解 美股連三漲 本週聚焦 23 日 PCE 與 24 日起耶誕老人行情 <a class="ref" href="#src-5684">[5684]</a></div>
-    <div class="news-body">經濟日報：標普 500 三天反彈約 6%，創去年 4 月關稅風暴以來最大三日漲幅，那斯達克脫離修正區；費半三天漲 15.3%、台積電(2330) ADR 週漲 7.3%。路透調查預估 11 月核心 PCE 年增 3.3%，美股 25 日耶誕節休市，年底量能萎縮可能放大波動。</div>
   </div>
   </details>
 <!-- ===== /DATA:FOCUS_NEWS ===== -->
@@ -558,6 +558,16 @@
   <details class="srcbox">
   <summary>📎 點開查看本日全部引用來源</summary>
   <ol class="srcs">
+    <li id="src-5720"><a href="https://ec.ltn.com.tw/article/breakingnews/5678715" target="_blank" rel="noopener">自由財經｜衛星夢破滅！台揚明日下市 近5萬股東股票成壁紙（12/20 19:23）</a></li>
+    <li id="src-5721"><a href="https://ec.ltn.com.tw/article/breakingnews/5678687" target="_blank" rel="noopener">自由財經｜華碩董事長施崇棠為黃仁勳抱屈 AI訂單和客戶仍快速成長中（12/20 18:47）</a></li>
+    <li id="src-5722"><a href="https://ec.ltn.com.tw/article/breakingnews/5678447" target="_blank" rel="noopener">自由財經｜台積電在內！策略師點名看好3檔股票 「這幾類股」列減碼注意了（12/20 18:19）</a></li>
+    <li id="src-5723"><a href="https://ec.ltn.com.tw/article/breakingnews/5678668" target="_blank" rel="noopener">自由財經｜輝達意外落榜！小摩點名2027年10檔投資新寵（12/20 18:13）</a></li>
+    <li id="src-5724"><a href="https://ec.ltn.com.tw/article/breakingnews/5678650" target="_blank" rel="noopener">自由財經｜美國出口管制加劇！中國AI股先飆漲後暴跌 泡沫瀕臨破裂（12/20 17:53）</a></li>
+    <li id="src-5725"><a href="https://ec.ltn.com.tw/article/breakingnews/5678539" target="_blank" rel="noopener">自由財經｜中國股市慘跌！華爾街3大投行卻逆勢看多 2027年最高漲幅曝光（12/20 15:45）</a></li>
+    <li id="src-5726"><a href="https://ec.ltn.com.tw/article/breakingnews/5678522" target="_blank" rel="noopener">自由財經｜台股破底翻確立短底 AI概念股續扮主流（12/20 15:30）</a></li>
+    <li id="src-5727"><a href="https://ec.ltn.com.tw/article/breakingnews/5678504" target="_blank" rel="noopener">自由財經｜突然大漲反而危險？美股再現99年罕見走勢 前9次隔月表現出人意料（12/20 14:57）</a></li>
+    <li id="src-5728"><a href="https://ec.ltn.com.tw/article/breakingnews/5678487" target="_blank" rel="noopener">自由財經｜從輝達B300到物流報關！他拆解美國黑名單 驚見台灣AI灰色轉運（12/20 14:30）</a></li>
+    <li id="src-5729"><a href="https://ec.ltn.com.tw/article/breakingnews/5678459" target="_blank" rel="noopener">自由財經｜饗食天堂母公司12/22新股抽籤 中籤潛在獲利逾5.4萬元（12/20 13:41）</a></li>
     <li id="src-5713"><a href="https://uanalyze.com.tw/articles/7853664367" target="_blank" rel="noopener">優分析｜台股前瞻／台美股市週五同休　外銷訂單、PCE牽動聖誕短週（12/20 17:02）</a></li>
     <li id="src-5714"><a href="https://news.tvbs.com.tw/money/4067951" target="_blank" rel="noopener">TVBS新聞網｜台股下週攻破4萬點？聖誕節後4天是關鍵！專家點名13檔受惠股（12/20 15:11）</a></li>
     <li id="src-5715"><a href="https://money.udn.com/money/story/5607/9951436" target="_blank" rel="noopener">中央社（經濟日報轉載）｜台股今年狂飆逼近5萬點大關後急殺　史上最大漲跌點紀錄接連改寫（12/20 13:54）</a></li>
