@@ -19,9 +19,9 @@
   },
   "material": {
     "kind": "material",
-    "ts": "2026-12-20T21:15:25",
-    "fetch": "wrote 1260 details 2 days 8\n",
-    "status": "pushed"
+    "ts": "2026-12-20T23:15:01",
+    "fetch": "no change 1261\n",
+    "status": "nochange"
   },
   "dbupdate": {
     "kind": "dbupdate",
