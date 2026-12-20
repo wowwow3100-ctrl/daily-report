@@ -1,73 +1,79 @@
 {
- "updated": "2026-12-18 06:47",
- "date": "2026-12-18",
- "label": "12/18 06:47",
+ "updated": "2026-12-21 06:41",
+ "date": "2026-12-21",
+ "label": "12/21 06:41",
  "items": [
   {
    "cat": "美股",
-   "title": "〈美股盤後〉輝達飆近12%！費半大漲8%那指強彈4% 科技股領軍反彈",
-   "url": "https://news.cnyes.com/news/id/6697257",
-   "src": "鉅亨網"
-  },
-  {
-   "cat": "美股",
-   "title": "美股大反攻 道瓊狂飆千點 費半暴衝逾8％破萬點",
-   "url": "https://www.chinatimes.com/realtimenews/20261218000984-260410",
-   "src": "中時新聞網"
-  },
-  {
-   "cat": "ADR",
-   "title": "美股收盤》輝達強彈近12％！道瓊飆千點 台積電ADR漲逾7％",
-   "url": "https://ec.ltn.com.tw/article/breakingnews/5676387",
+   "title": "美股收盤》道瓊漲逾600點連三紅！台積電ADR反跌",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5677464",
    "src": "自由財經"
   },
   {
-   "cat": "期貨",
-   "title": "【盤前】輝達飆近12%費半暴漲8.6%！台指夜盤噴1538點 台股拚重返4萬點",
-   "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E8%BC%9D%E9%81%94%E9%A3%86%E8%BF%9112-%E8%B2%BB%E5%8D%8A%E6%9A%B4%E6%BC%B28-6-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E5%99%B41538%E9%BB%9E-222900438.html",
-   "src": "Yahoo新聞"
+   "cat": "美股",
+   "title": "美股連3紅！道瓊勁揚600點、輝達3天飆逾18％ 美光示警重挫逾6％拖累費半",
+   "url": "https://wantrich.chinatimes.com/news/20261219900018-420201",
+   "src": "旺得富理財網"
+  },
+  {
+   "cat": "ADR",
+   "title": "台積電ADR18日下跌2.01美元跌幅0.56%折台股2350.85元",
+   "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr18%E6%97%A5%E4%B8%8B%E8%B7%8C2-01%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%850-56-%E6%8A%98%E5%8F%B0%E8%82%A12350-85%E5%85%83-002613629.html",
+   "src": "Yahoo股市"
   },
   {
    "cat": "期貨",
-   "title": "台指期夜盤上半場開高走高 多空交戰39K、挑戰月線",
-   "url": "https://money.udn.com/money/story/11112/9947132",
+   "title": "美股連3紅！那指單週狂漲5.5% 台指期夜盤大漲842點",
+   "url": "https://newtalk.tw/news/view/2026-12-19/1077791",
+   "src": "新頭殼"
+  },
+  {
+   "cat": "期貨",
+   "title": "台指期夜盤精神百倍、輝達振作「AI股有動作了」",
+   "url": "https://www.businesstoday.com.tw/article/category/183008/post/202612190002/",
+   "src": "今周刊"
+  },
+  {
+   "cat": "國際",
+   "title": "聯準會升息預期推升美元指數衝上106 日圓創4週連跌",
+   "url": "https://news.pchome.com.tw/finance/sunmedia/20261219/index-79763338498031329003.html",
+   "src": "商傳媒"
+  },
+  {
+   "cat": "國際",
+   "title": "〈能源盤後〉油輪單日8艘遇襲！原油大漲4% 布油站回89美元",
+   "url": "https://news.cnyes.com/news/id/6697540",
+   "src": "鉅亨網"
+  },
+  {
+   "cat": "國際",
+   "title": "日圓逼近干預警戒線 美元邁向連七周漲勢",
+   "url": "https://money.udn.com/money/story/5599/9933768",
    "src": "經濟日報"
-  },
-  {
-   "cat": "美股",
-   "title": "盧特尼克護航見效！輝達飆漲10% 市值單日增3000億美元",
-   "url": "https://news.cnyes.com/news/id/6697559",
-   "src": "鉅亨網"
-  },
-  {
-   "cat": "美股",
-   "title": "美光財測高於市場共識 股價盤後跌約2.5%",
-   "url": "https://uanalyze.com.tw/articles/6657564135",
-   "src": "優分析"
-  },
-  {
-   "cat": "數據",
-   "title": "美國初領失業金人數降至18.1萬人 創1969年以來最低",
-   "url": "https://www.cna.com.tw/news/aopl/202612170370.aspx",
-   "src": "中央社"
-  },
-  {
-   "cat": "國際",
-   "title": "37年來最快升息節奏 日本央行擬維持「3個月升息一次」步調",
-   "url": "https://news.cnyes.com/news/id/6696560",
-   "src": "鉅亨網"
-  },
-  {
-   "cat": "國際",
-   "title": "全球央行決策前夕 美元指數自21個月高點回落",
-   "url": "https://finance.ftvnews.com.tw/news/detail/2026C17W0656",
-   "src": "民視財經網"
   },
   {
    "cat": "個股",
-   "title": "12月18日 五件財經大事搶先看",
-   "url": "https://money.udn.com/money/story/5607/9947496",
-   "src": "經濟日報"
+   "title": "〈台股風向球〉假期前外資心態趨於休息 來回拉鋸中拚築底",
+   "url": "https://news.cnyes.com/news/id/6699868",
+   "src": "鉅亨網"
+  },
+  {
+   "cat": "個股",
+   "title": "盤後速報 - 桂盟(5306)次交易(21)日除息1.25元，參考價82.85元",
+   "url": "https://news.cnyes.com/news/id/6698252",
+   "src": "鉅亨網"
+  },
+  {
+   "cat": "數據",
+   "title": "本週操盤筆記：聖誕行情還會來嗎？美日通膨數據牽動央行決策",
+   "url": "https://news.cnyes.com/news/id/6698069",
+   "src": "鉅亨網"
+  },
+  {
+   "cat": "數據",
+   "title": "美國核心PCE本週出爐 聖誕假期前夕牽動降息預期",
+   "url": "https://sunmedia.tw/news/finance/1797805775-%E7%BE%8E%E5%9C%8B%E6%A0%B8%E5%BF%83PCE%E6%9C%AC%E9%80%B1%E5%87%BA%E7%88%90%E3%80%80%E8%81%96%E8%AA%95%E5%81%87%E6%9C%9F%E5%89%8D%E5%A4%95%E7%89%BD%E5%8B%95%E9%99%8D%E6%81%AF%E9%A0%90%E6%9C%9F",
+   "src": "商傳媒"
   }
  ]
 }
