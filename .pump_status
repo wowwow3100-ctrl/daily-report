@@ -1,31 +1,31 @@
 {
   "revenue": {
     "kind": "revenue",
-    "ts": "2026-12-21T14:25:03",
+    "ts": "2026-12-21T20:37:05",
     "fetch": "latest 2026-11 rows 1990 high12 0 changed False\n",
     "status": "nochange"
   },
   "sectors": {
     "kind": "sectors",
-    "ts": "2026-12-21T17:45:04",
+    "ts": "2026-12-21T20:45:03",
     "fetch": "no change 2026-12-21\n",
     "status": "nochange"
   },
   "market": {
     "kind": "market",
-    "ts": "2026-12-21T17:50:01",
-    "fetch": "no change 2026-12-18\n",
-    "status": "nochange"
+    "ts": "2026-12-21T20:45:25",
+    "fetch": ", 'sox': {'close': 10194.41, 'pct': 0.14, 'prev_pct': 8.65, 'label': '12/18'}, 'breadth': {'pct': 68.0, 'below': 336, 'n': 494, 'chg_pp': -4.6, 'light': 'r', 'date': '2026-12-21', 'label': '12/21', 'hist': [72.8, 81.5, 76.4, 77.0, 72.2, 68.1, 70.0, 65.7, 67.1, 74.4, 70.9, 72.1, 68.0, 77.1, 77.8, 78.3, 76.9, 71.7, 72.6, 68.0], 'rule': '上市櫃普通股中，近 20 日均量 1,000 張以上者，還原收盤價低於生命線的比例', 'src': '旺來資料庫', 'all_pct': 81.0, 'taiex_dist': -6.3}, 'date': '2026-12-21', 'label': '12/21', 'keep': {'rate': 250.33, 'below': 7, 'call': 1, 'exe': 2, 'risk': 10, 'rate_chg': 6.68, 'risk_chg': -3, 'date': '20261221'}}\n",
+    "status": "pushed"
   },
   "material": {
     "kind": "material",
-    "ts": "2026-12-21T17:15:02",
-    "fetch": "wrote 1386 details 56 days 8\n",
+    "ts": "2026-12-21T20:40:56",
+    "fetch": "detail fail 911622 code 406 查無相符資料\nwrote 1444 details 250 days 8\n",
     "status": "pushed"
   },
   "dbupdate": {
     "kind": "dbupdate",
-    "ts": "2026-12-21T16:20:01",
+    "ts": "2026-12-21T20:02:35",
     "status": "uptodate",
     "fetch": "breadth_1000.json date=2026-12-21"
   }
