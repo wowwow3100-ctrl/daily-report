@@ -1,79 +1,67 @@
 {
- "updated": "2026-12-21 06:41",
- "date": "2026-12-21",
- "label": "12/21 06:41",
+ "updated": "2026-12-22 06:43",
+ "date": "2026-12-22",
+ "label": "12/22 06:43",
  "items": [
   {
    "cat": "美股",
-   "title": "美股收盤》道瓊漲逾600點連三紅！台積電ADR反跌",
-   "url": "https://ec.ltn.com.tw/article/breakingnews/5677464",
-   "src": "自由財經"
-  },
-  {
-   "cat": "美股",
-   "title": "美股連3紅！道瓊勁揚600點、輝達3天飆逾18％ 美光示警重挫逾6％拖累費半",
-   "url": "https://wantrich.chinatimes.com/news/20261219900018-420201",
-   "src": "旺得富理財網"
-  },
-  {
-   "cat": "ADR",
-   "title": "台積電ADR18日下跌2.01美元跌幅0.56%折台股2350.85元",
-   "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E7%A9%8D%E9%9B%BBadr18%E6%97%A5%E4%B8%8B%E8%B7%8C2-01%E7%BE%8E%E5%85%83%E8%B7%8C%E5%B9%850-56-%E6%8A%98%E5%8F%B0%E8%82%A12350-85%E5%85%83-002613629.html",
-   "src": "Yahoo股市"
-  },
-  {
-   "cat": "期貨",
-   "title": "美股連3紅！那指單週狂漲5.5% 台指期夜盤大漲842點",
-   "url": "https://newtalk.tw/news/view/2026-12-19/1077791",
-   "src": "新頭殼"
-  },
-  {
-   "cat": "期貨",
-   "title": "台指期夜盤精神百倍、輝達振作「AI股有動作了」",
-   "url": "https://www.businesstoday.com.tw/article/category/183008/post/202612190002/",
-   "src": "今周刊"
-  },
-  {
-   "cat": "國際",
-   "title": "聯準會升息預期推升美元指數衝上106 日圓創4週連跌",
-   "url": "https://news.pchome.com.tw/finance/sunmedia/20261219/index-79763338498031329003.html",
-   "src": "商傳媒"
-  },
-  {
-   "cat": "國際",
-   "title": "〈能源盤後〉油輪單日8艘遇襲！原油大漲4% 布油站回89美元",
-   "url": "https://news.cnyes.com/news/id/6697540",
+   "title": "〈美股盤後〉美眾院通過晶片管制法案！費半逆勢收黑 那指重返25000點",
+   "url": "https://news.cnyes.com/news/id/6701036",
    "src": "鉅亨網"
   },
   {
+   "cat": "美股",
+   "title": "聖誕行情開跑！AI信心帶動美股多收高 晶片管制通過費半獨黑",
+   "url": "https://ftvnews.com.tw/news/detail/2026C22W0065",
+   "src": "民視新聞網"
+  },
+  {
+   "cat": "ADR",
+   "title": "美股多收紅！ 投資人對AI信心回溫 台積電ADR漲0.84％",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5679858",
+   "src": "自由財經"
+  },
+  {
    "cat": "國際",
-   "title": "日圓逼近干預警戒線 美元邁向連七周漲勢",
-   "url": "https://money.udn.com/money/story/5599/9933768",
+   "title": "美眾院通過晶片出口管制法案 將交由川普簽署",
+   "url": "https://udn.com/news/story/6809/9954455",
+   "src": "中央社"
+  },
+  {
+   "cat": "國際",
+   "title": "美眾院331比0通過AI晶片管制法案 送交川普簽署",
+   "url": "https://news.cnyes.com/news/id/6701073",
+   "src": "鉅亨網"
+  },
+  {
+   "cat": "個股",
+   "title": "封堵先進晶片流向大陸 美祭史上最嚴管制 牽動品牌、代工台廠",
+   "url": "https://money.udn.com/money/story/5612/9954208",
    "src": "經濟日報"
   },
   {
    "cat": "個股",
-   "title": "〈台股風向球〉假期前外資心態趨於休息 來回拉鋸中拚築底",
-   "url": "https://news.cnyes.com/news/id/6699868",
-   "src": "鉅亨網"
+   "title": "限制加嚴 台半導體供應鏈5大考驗",
+   "url": "https://udn.com/news/story/6809/9954279",
+   "src": "聯合報"
   },
   {
    "cat": "個股",
-   "title": "盤後速報 - 桂盟(5306)次交易(21)日除息1.25元，參考價82.85元",
-   "url": "https://news.cnyes.com/news/id/6698252",
-   "src": "鉅亨網"
+   "title": "法人：集團、投信作帳行情躍主流 台股短線買大不買小",
+   "url": "https://money.udn.com/money/story/5607/9954168",
+   "src": "經濟日報"
   },
   {
    "cat": "數據",
-   "title": "本週操盤筆記：聖誕行情還會來嗎？美日通膨數據牽動央行決策",
-   "url": "https://news.cnyes.com/news/id/6698069",
-   "src": "鉅亨網"
+   "title": "12月22日 五件財經大事搶先看",
+   "url": "https://money.udn.com/money/story/5607/9954392",
+   "src": "經濟日報"
   },
   {
    "cat": "數據",
    "title": "美國核心PCE本週出爐 聖誕假期前夕牽動降息預期",
-   "url": "https://sunmedia.tw/news/finance/1797805775-%E7%BE%8E%E5%9C%8B%E6%A0%B8%E5%BF%83PCE%E6%9C%AC%E9%80%B1%E5%87%BA%E7%88%90%E3%80%80%E8%81%96%E8%AA%95%E5%81%87%E6%9C%9F%E5%89%8D%E5%A4%95%E7%89%BD%E5%8B%95%E9%99%8D%E6%81%AF%E9%A0%90%E6%9C%9F",
-   "src": "商傳媒"
+   "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E6%A0%B8%E5%BF%83pce%E6%9C%AC%E9%80%B1%E5%87%BA%E7%88%90-%E8%81%96%E8%AA%95%E5%81%87%E6%9C%9F%E5%89%8D%E5%A4%95%E7%89%BD%E5%8B%95%E9%99%8D%E6%81%AF%E9%A0%90%E6%9C%9F-223152337.html",
+   "src": "Yahoo股市"
   }
  ]
 }
