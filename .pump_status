@@ -13,14 +13,14 @@
   },
   "market": {
     "kind": "market",
-    "ts": "2026-12-21T20:45:25",
-    "fetch": ", 'sox': {'close': 10194.41, 'pct': 0.14, 'prev_pct': 8.65, 'label': '12/18'}, 'breadth': {'pct': 68.0, 'below': 336, 'n': 494, 'chg_pp': -4.6, 'light': 'r', 'date': '2026-12-21', 'label': '12/21', 'hist': [72.8, 81.5, 76.4, 77.0, 72.2, 68.1, 70.0, 65.7, 67.1, 74.4, 70.9, 72.1, 68.0, 77.1, 77.8, 78.3, 76.9, 71.7, 72.6, 68.0], 'rule': '上市櫃普通股中，近 20 日均量 1,000 張以上者，還原收盤價低於生命線的比例', 'src': '旺來資料庫', 'all_pct': 81.0, 'taiex_dist': -6.3}, 'date': '2026-12-21', 'label': '12/21', 'keep': {'rate': 250.33, 'below': 7, 'call': 1, 'exe': 2, 'risk': 10, 'rate_chg': 6.68, 'risk_chg': -3, 'date': '20261221'}}\n",
+    "ts": "2026-12-22T07:10:02",
+    "fetch": "}, 'breadth': {'pct': 68.0, 'below': 336, 'n': 494, 'chg_pp': -4.6, 'light': 'r', 'date': '2026-12-21', 'label': '12/21', 'hist': [72.8, 81.5, 76.4, 77.0, 72.2, 68.1, 70.0, 65.7, 67.1, 74.4, 70.9, 72.1, 68.0, 77.1, 77.8, 78.3, 76.9, 71.7, 72.6, 68.0], 'rule': '上市櫃普通股中，近 20 日均量 1,000 張以上者，還原收盤價低於生命線的比例', 'src': '旺來資料庫', 'all_pct': 81.0, 'taiex_dist': -6.3}, 'date': '2026-12-21', 'label': '12/21', 'fin_keep': {'rate': 162.55, 'n': 1254, 'chg': 3.78, 'date': '2026-12-21'}, 'keep': {'rate': 250.33, 'below': 7, 'call': 1, 'exe': 2, 'risk': 10, 'rate_chg': 6.68, 'risk_chg': -3, 'date': '20261221'}}\n",
     "status": "pushed"
   },
   "material": {
     "kind": "material",
-    "ts": "2026-12-21T23:15:04",
-    "fetch": "detail fail 911868 code 406 查無相符資料\nwrote 1452 details 250 days 8\n",
+    "ts": "2026-12-22T07:24:07",
+    "fetch": "detail fail 911868 code 406 查無相符資料\nwrote 1457 details 250 days 8\n",
     "status": "pushed"
   },
   "dbupdate": {
