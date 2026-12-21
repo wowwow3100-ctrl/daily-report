@@ -1,32 +1,32 @@
 {
   "revenue": {
     "kind": "revenue",
-    "ts": "2026-12-21T08:25:01",
+    "ts": "2026-12-21T14:25:03",
     "fetch": "latest 2026-11 rows 1990 high12 0 changed False\n",
     "status": "nochange"
   },
   "sectors": {
     "kind": "sectors",
-    "ts": "2026-12-18T20:45:04",
-    "fetch": "no change 2026-12-18\n",
+    "ts": "2026-12-21T17:45:04",
+    "fetch": "no change 2026-12-21\n",
     "status": "nochange"
   },
   "market": {
     "kind": "market",
-    "ts": "2026-12-21T07:13:45",
+    "ts": "2026-12-21T17:50:01",
     "fetch": "no change 2026-12-18\n",
     "status": "nochange"
   },
   "material": {
     "kind": "material",
-    "ts": "2026-12-21T13:15:03",
-    "fetch": "wrote 1271 details 2 days 8\n",
+    "ts": "2026-12-21T17:15:02",
+    "fetch": "wrote 1386 details 56 days 8\n",
     "status": "pushed"
   },
   "dbupdate": {
     "kind": "dbupdate",
-    "ts": "2026-12-18T22:20:03",
+    "ts": "2026-12-21T16:20:01",
     "status": "uptodate",
-    "fetch": "breadth_1000.json date=2026-12-18"
+    "fetch": "breadth_1000.json date=2026-12-21"
   }
 }
