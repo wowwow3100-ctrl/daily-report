@@ -19,13 +19,13 @@
   },
   "material": {
     "kind": "material",
-    "ts": "2026-12-22T21:56:46",
-    "fetch": "wrote 1683 details 3 days 8\n",
-    "status": "pushed"
+    "ts": "2026-12-22T23:15:04",
+    "fetch": "no change 1684\n",
+    "status": "nochange"
   },
   "dbupdate": {
     "kind": "dbupdate",
-    "ts": "2026-12-22T19:20:09",
+    "ts": "2026-12-22T22:20:03",
     "status": "uptodate",
     "fetch": "breadth_1000.json date=2026-12-22"
   }
