@@ -1,67 +1,79 @@
 {
- "updated": "2026-12-22 06:43",
- "date": "2026-12-22",
- "label": "12/22 06:43",
+ "updated": "2026-12-23 06:41",
+ "date": "2026-12-23",
+ "label": "12/23 06:41",
  "items": [
   {
    "cat": "美股",
-   "title": "〈美股盤後〉美眾院通過晶片管制法案！費半逆勢收黑 那指重返25000點",
-   "url": "https://news.cnyes.com/news/id/6701036",
-   "src": "鉅亨網"
-  },
-  {
-   "cat": "美股",
-   "title": "聖誕行情開跑！AI信心帶動美股多收高 晶片管制通過費半獨黑",
-   "url": "https://ftvnews.com.tw/news/detail/2026C22W0065",
-   "src": "民視新聞網"
-  },
-  {
-   "cat": "ADR",
-   "title": "美股多收紅！ 投資人對AI信心回溫 台積電ADR漲0.84％",
-   "url": "https://ec.ltn.com.tw/article/breakingnews/5679858",
+   "title": "美股收盤》晶片管制法案衝擊！費半重挫4.57％ 台積電ADR跌逾3％",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5680952",
    "src": "自由財經"
   },
   {
+   "cat": "美股",
+   "title": "美股早盤／晶片管制法打斷年末行情 費半重挫5%",
+   "url": "https://money.udn.com/money/story/123398/9956437",
+   "src": "經濟日報"
+  },
+  {
+   "cat": "期貨",
+   "title": "快訊／晶片出口管制衝擊！費半、美光和輝達全崩 台指期挫650點",
+   "url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E8%A1%9D%E6%93%8A-%E8%B2%BB%E5%8D%8A-%E7%BE%8E%E5%85%89%E5%92%8C%E8%BC%9D%E9%81%94%E5%85%A8%E5%B4%A9-%E5%8F%B0%E6%8C%87%E6%9C%9F%E6%8C%AB650%E9%BB%9E-164800691.html",
+   "src": "Yahoo新聞"
+  },
+  {
+   "cat": "期貨",
+   "title": "台指期跌破月線 夜盤延續跌勢",
+   "url": "https://www.ctee.com.tw/news/20261222701451-430202",
+   "src": "工商時報"
+  },
+  {
+   "cat": "期貨",
+   "title": "期貨最新報價12／22期交所夜盤行情",
+   "url": "https://www.ctee.com.tw/news/20261222701798-430202",
+   "src": "工商時報"
+  },
+  {
    "cat": "國際",
-   "title": "美眾院通過晶片出口管制法案 將交由川普簽署",
-   "url": "https://udn.com/news/story/6809/9954455",
+   "title": "輝達風波後美國會通過晶片出口管制法案 川普擬否決",
+   "url": "https://www.cna.com.tw/news/aopl/202612220028.aspx",
    "src": "中央社"
   },
   {
    "cat": "國際",
-   "title": "美眾院331比0通過AI晶片管制法案 送交川普簽署",
-   "url": "https://news.cnyes.com/news/id/6701073",
-   "src": "鉅亨網"
+   "title": "美祭出口管制重燃晶片戰疑慮 歐股收高不受影響",
+   "url": "https://udn.com/news/story/6811/9956695",
+   "src": "聯合新聞網"
   },
   {
-   "cat": "個股",
-   "title": "封堵先進晶片流向大陸 美祭史上最嚴管制 牽動品牌、代工台廠",
-   "url": "https://money.udn.com/money/story/5612/9954208",
-   "src": "經濟日報"
+   "cat": "國際",
+   "title": "美強化晶片管制 央行調節台幣仍貶",
+   "url": "https://www.ctee.com.tw/news/20261223700084-439901",
+   "src": "工商時報"
   },
   {
-   "cat": "個股",
-   "title": "限制加嚴 台半導體供應鏈5大考驗",
-   "url": "https://udn.com/news/story/6809/9954279",
-   "src": "聯合報"
-  },
-  {
-   "cat": "個股",
-   "title": "法人：集團、投信作帳行情躍主流 台股短線買大不買小",
-   "url": "https://money.udn.com/money/story/5607/9954168",
-   "src": "經濟日報"
+   "cat": "國際",
+   "title": "新台幣貶8.8分 收33.12元",
+   "url": "https://www.cna.com.tw/news/afe/202612220179.aspx",
+   "src": "中央社"
   },
   {
    "cat": "數據",
-   "title": "12月22日 五件財經大事搶先看",
-   "url": "https://money.udn.com/money/story/5607/9954392",
-   "src": "經濟日報"
-  },
-  {
-   "cat": "數據",
-   "title": "美國核心PCE本週出爐 聖誕假期前夕牽動降息預期",
-   "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E6%A0%B8%E5%BF%83pce%E6%9C%AC%E9%80%B1%E5%87%BA%E7%88%90-%E8%81%96%E8%AA%95%E5%81%87%E6%9C%9F%E5%89%8D%E5%A4%95%E7%89%BD%E5%8B%95%E9%99%8D%E6%81%AF%E9%A0%90%E6%9C%9F-223152337.html",
+   "title": "比最悲觀預期還差！美12月消費者信心暴跌10.2點 幾乎吐光選後漲幅",
+   "url": "https://tw.stock.yahoo.com/news/%E6%AF%94%E6%9C%80%E6%82%B2%E8%A7%80%E9%A0%90%E6%9C%9F%E9%82%84%E5%B7%AE-%E7%BE%8E12%E6%9C%88%E6%B6%88%E8%B2%BB%E8%80%85%E4%BF%A1%E5%BF%83%E6%9A%B4%E8%B7%8C10-2%E9%BB%9E-%E5%B9%BE%E4%B9%8E%E5%90%90%E5%85%89%E9%81%B8%E5%BE%8C%E6%BC%B2%E5%B9%85-163743872.html",
    "src": "Yahoo股市"
+  },
+  {
+   "cat": "個股",
+   "title": "台股重挫853點失守3萬9、月線 台積電跌50元 電子權值股賣壓湧現",
+   "url": "https://money.udn.com/money/story/5607/9955424",
+   "src": "經濟日報"
+  },
+  {
+   "cat": "個股",
+   "title": "12月23日 五件財經大事搶先看",
+   "url": "https://money.udn.com/money/story/5607/9956722",
+   "src": "經濟日報"
   }
  ]
 }
