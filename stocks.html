@@ -168,7 +168,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&display=swap">
-<link rel="stylesheet" href="wl-ui.css?v=25">
+<link rel="stylesheet" href="wl-ui.css?v=26">
 <script>(function(){var h=document.documentElement;try{h.setAttribute("data-theme",(localStorage.getItem("wl_theme")||"gold").replace("navy","gold"));h.setAttribute("data-size",localStorage.getItem("wl_fs")||"std");}catch(e){}})();</script>
 </head>
 <body>
@@ -184,12 +184,12 @@
 @keyframes wlUp{from{transform:translateY(10px);opacity:0}to{transform:none;opacity:1}}
 @media (prefers-reduced-motion:reduce){#wlSplash,#wlSplash *{animation:none!important;transition:none!important}}
 </style>
-<div id="wlSplash" aria-hidden="true"><img src="login-logo.png" alt=""><div class="s1">旺來生態鏈</div><div class="s2">台股情報站</div></div>
+<div id="wlSplash" aria-hidden="true"><img src="login-logo.webp" alt=""><div class="s1">旺來生態鏈</div><div class="s2">台股情報站</div></div>
 <script>(function(){var s=document.getElementById("wlSplash");try{if(sessionStorage.getItem("wl_splash"))return;sessionStorage.setItem("wl_splash","1");}catch(e){}s.className="on";function go(){if(s.className.indexOf("out")<0){s.className="on out";setTimeout(function(){if(s.parentNode)s.parentNode.removeChild(s);},500);}}s.addEventListener("click",go);setTimeout(go,1300);})();</script>
 <div class="wrap">
 
   <header>
-    <img class="brand" src="login-logo.png" alt="旺來">
+    <img class="brand" src="login-logo.webp" alt="旺來">
     <h1 class="logo">旺來<small>個股報告</small></h1>
     <div class="head-right">
       <div class="oline"><span class="live" aria-hidden="true"></span>線上 <b id="olnum">4</b> 人<span id="vwrap">｜累計瀏覽 <span id="views">—</span></span></div>
@@ -222,7 +222,7 @@
     </div>
   </header>
 
-  <div class="notice" id="notice">
+  <div class="notice" id="notice"><script>try{if(localStorage.getItem("wl_notice")==="1")document.getElementById("notice").classList.add("mini")}catch(e){}</script>
     <svg class="ntc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17.2v.3"/></svg>本站為新聞整理用途
     <span>為什麼沒有外資報告原檔？完整券商研究報告是付費授權文件、僅發給機構客戶，公開轉載屬侵權行為。本站只提供依「公開新聞報導」整理的摘要（每份都標註來源），非券商原始報告、非投資建議。公司名稱與標誌僅供識別，權利屬各公司所有。</span>
     <button class="nok" id="nok">知道了 ✓（之後縮成一行）</button>
@@ -305,7 +305,7 @@
   // ---- 進站導向：外部直接落在個股頁（舊分享連結/舊主畫面圖示）→ 先帶去情報站 ----
   // 站內導覽（底部按「個股報告」）不受影響：前一頁已寫 wl_nav。加 ?stay=1 可直開本頁。
   try{
-    var fromSite=(document.referrer||"").indexOf(location.origin+"/daily-report/")===0;
+    var fromSite=(document.referrer||"").indexOf(location.origin+"/")===0;
     if(!fromSite && !sessionStorage.getItem("wl_nav") && !/stay=1|code=|view=/.test(location.search)){
       sessionStorage.setItem("wl_nav","1"); location.replace("index.html");
     }
@@ -361,7 +361,7 @@
     try{
       fetch(API_T+"/api/site/track",{method:"POST",keepalive:true,
         headers:{"Content-Type":"application/json"},
-        body:JSON.stringify({name:n,page:(location.pathname.split("/").pop()||"index.html"),visitor_id:vid})});
+        body:JSON.stringify({name:n,page:(location.pathname.split("/").pop()||"index.html"),visitor_id:vid})}).catch(function(){});
     }catch(e){}
   }
   wlTrack("pageview");
@@ -631,7 +631,7 @@
 
   document.getElementById("q").addEventListener("input",function(e){curQ=e.target.value.trim();detail.style.display="none";render();});
 
-  fetch("stocks.json",{cache:"no-store"}).then(function(r){
+  fetch("stocks.json",{cache:"no-cache"}).then(function(r){
     if(!r.ok) throw new Error(r.status);
     return r.json();
   }).then(function(j){
@@ -683,11 +683,11 @@
       if(on){ on.classList.remove("on"); on.scrollIntoView({block:"center"}); }
     });
   }).catch(function(e){
-    grid.innerHTML='<div id="status">資料檔尚未上傳（stocks.json）。請旺來大大執行「4_首次上傳個股資料.bat」。</div>';
+    grid.innerHTML='<div id="status">個股清單暫時讀不到，請稍後重新整理。</div>';
   });
 })();
 </script>
 <script src="wl-new.js?v=4"></script>
-<script src="wl-pro.js?v=12"></script>
+<script src="wl-pro.js?v=13"></script>
 </body>
 </html>

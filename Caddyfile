@@ -3,5 +3,12 @@
 	encode gzip
 	@nocache path / */ *.html *.json *.csv /sw.js
 	header @nocache Cache-Control "no-cache, must-revalidate"
+	@versioned {
+		path *.js *.css
+		query v=*
+	}
+	header @versioned Cache-Control "public, max-age=31536000, immutable"
+	@img path *.png *.webp
+	header @img Cache-Control "public, max-age=86400"
 	file_server
 }

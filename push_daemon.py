@@ -64,7 +64,12 @@ def git_env():
     return None
 
 
-def git(args, timeout=180):
+SLOW_GIT = 600   # 2026-12-22：硬碟忙的時候 git 掃 2500 個檔會超過 180 秒，被砍掉就誤報失敗
+
+
+def git(args, timeout=None):
+    if timeout is None:
+        timeout = SLOW_GIT if args and args[0] in ("status", "add", "reset", "commit") else 180
     try:
         p = subprocess.run(["git"] + args, cwd=HERE, capture_output=True, env=git_env(),
                            text=True, encoding="utf-8", errors="replace", timeout=timeout,
@@ -286,6 +291,15 @@ def do_push():
         write_result({"status": "error", "error": "git status failed: %s" % err})
         return
     if not files:
+        # 2026-12-22：上次 commit 了但沒推上去的，這裡補推（以前會回 noop，要等下次有新檔才跟著上去）
+        rcu, ahead, _ = git(["rev-list", "--count", "origin/main..HEAD"])
+        if rcu == 0 and ahead.strip() not in ("", "0"):
+            rcp, op, ep = git(["push", "origin", "main"])
+            _last_push_ts = time.time()
+            write_result({"status": "ok" if rcp == 0 else "error", "output": "pushed %s pending commit(s)" % ahead.strip(),
+                          "error": "" if rcp == 0 else ep[-1500:]})
+            log("push pending (%s commits) -> %s" % (ahead.strip(), "OK" if rcp == 0 else "FAILED"))
+            return
         write_result({"status": "noop", "output": "nothing to commit"})
         return
     subject_line = (msg.splitlines()[0] if msg else "").strip()
@@ -383,11 +397,23 @@ def gitc(args, cwd, timeout=240):
         return 1, "", "subprocess error: %s" % e
 
 
+def clear_data_lock(min_age=300):
+    """data clone 裡放超過 5 分鐘的 index.lock 是上次中斷留下的，清掉就好，不用整份重抓。"""
+    p = os.path.join(DATA_WT, ".git", "index.lock")
+    try:
+        if time.time() - os.path.getmtime(p) >= min_age:
+            os.remove(p)
+            log("cleared stale data clone index.lock")
+    except OSError:
+        pass
+
+
 def ensure_data_wt():
     """準備 data 分支的獨立 clone：已經有就 fetch＋reset；壞了就把舊資料夾改名保留、重新 clone（不刪任何東西）。"""
     if os.path.exists(os.path.join(DATA_WT, ".git")):
+        clear_data_lock()
         gitc(["fetch", "origin", "data"], DATA_WT)
-        rc, _, err = gitc(["reset", "--hard", "origin/data"], DATA_WT)
+        rc, _, err = gitc(["reset", "--hard", "origin/data"], DATA_WT, timeout=SLOW_GIT)
         if rc == 0:
             return True, ""
         try:

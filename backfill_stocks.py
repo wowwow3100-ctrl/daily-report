@@ -206,6 +206,11 @@ def main():
                 r[4] = ""
                 r[7] = ""
                 w.writerow(r)
+        # 速查頁先載這份（最近 150 筆、含備註），完整 reports.csv 在背景補
+        with open(os.path.join(HERE, "reports_recent.csv"), "w", encoding="utf-8", newline="") as f:
+            w = csv.writer(f, lineterminator="\n")
+            w.writerow(rows[0])
+            w.writerows(rows[1:][-150:])
     except Exception as e:
         print("reports_lite.csv 略過：", e)
 

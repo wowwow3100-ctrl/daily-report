@@ -4,11 +4,20 @@
    在「今日焦點」下面獨立放一區：平常只顯示最新 5 則，其餘摺疊；
    點開可搜尋股名／代號／關鍵字、只看上市或上櫃、只看我的自選。
    資料：證交所／櫃買中心 OpenAPI 每日重大訊息（推送守護每小時抓，
-   存在 data 分支 material/latest.json，累積最近 7 天）。
+   存在 data 分支 material/，累積最近 8 天）。
+   v3（2026-12-22）：先只載標題清單 list.json，內文 body-日期.json 點開才抓；
+   「看全部」展開才畫。list.json 還沒產生時退回舊的 latest.json。
    ===================================================================== */
 (function () {
   "use strict";
-  var URL = "https://raw.githubusercontent.com/wowwow3100-ctrl/daily-report/data/material/latest.json";
+  var BASE = "https://raw.githubusercontent.com/wowwow3100-ctrl/daily-report/data/material/";
+  var DAY = {};   // 日期 → 內文檔的 Promise
+  function stamp() { return "?t=" + Math.floor(Date.now() / 600000); }
+  function getJSON(f) { return fetch(BASE + f + stamp()).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+  function bodyOf(d, k) {
+    if (!DAY[d]) { DAY[d] = getJSON("body-" + d + ".json"); DAY[d].catch(function () { delete DAY[d]; }); }
+    return DAY[d].then(function (m) { return m[k]; });
+  }
   var SHOW = 5;
   var HOT = /(法說|財報|營收|盈餘|增資|減資|合併|併購|收購|處分|取得|股利|配息|庫藏股|澄清|停工|火災|訴訟|董事會決議|解散|下市|私募|轉換公司債)/;
   function esc(s) { return String(s || "").replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
@@ -17,12 +26,12 @@
 
   function itemHTML(x, w) {
     var hot = HOT.exec(x.title), star = w.indexOf(x.c) >= 0;
-    return '<details class="mt-it' + (star ? " mt-star" : "") + '"><summary>' +
+    return '<details class="mt-it' + (star ? " mt-star" : "") + '" data-d="' + esc(x.d) + '" data-k="' + esc(x.k) + '"><summary>' +
       '<span class="mt-tm">' + md(x.d) + (x.t ? " " + x.t : "") + "</span>" +
       '<a class="mt-co" href="stocks.html?code=' + esc(x.c) + '">' + (star ? "★ " : "") + esc(x.n) + '<i>' + esc(x.c) + "</i></a>" +
       (hot ? '<span class="mt-tag">' + esc(hot[1]) + "</span>" : "") +
       '<span class="mt-tt">' + esc(x.title) + "</span></summary>" +
-      '<div class="mt-bd">' + (x.body ? esc(x.body) : "（公告沒有附說明）") +
+      '<div class="mt-bd">' + '<span class="mt-tx"' + (x.body == null ? "" : ' data-ok="1"') + ">" + (x.body == null ? "內文載入中…" : esc(x.body) || "（公告沒有附說明）") + "</span>" +
       '<div class="mt-src">' + (x.m === "L" ? "上市" : "上櫃") + (x.rule ? "．" + esc(x.rule) : "") + "．資料來源：公開資訊觀測站重大訊息</div></div></details>";
   }
 
@@ -41,6 +50,11 @@
       '<div class="mt-chips"><button type="button" class="on" data-m="">全部</button><button type="button" data-m="L">上市</button><button type="button" data-m="O">上櫃</button><button type="button" data-m="W">★ 我的自選</button></div></div>' +
       '<div class="mt-list"></div></div>';
     anchor.parentNode.insertBefore(sec, anchor);
+    // 跟其他區塊一樣有編號，後面的順延
+    if (sec.tagName === "SECTION") {
+      sec.querySelector("h2").insertAdjacentHTML("afterbegin", '<span class="sec-no" aria-hidden="true"></span>');
+      document.querySelectorAll(".sec .sec-no").forEach(function (e, i) { e.textContent = (i < 9 ? "0" : "") + (i + 1); });
+    }
     var q = sec.querySelector(".mt-q"), list = sec.querySelector(".mt-list"), mode = "";
     function render() {
       var w = watch(), kw = q.value.trim().toLowerCase();
@@ -56,8 +70,24 @@
       var head = arr.slice(0, SHOW), rest = arr.slice(SHOW);
       list.innerHTML = head.map(function (x) { return itemHTML(x, w); }).join("") +
         (rest.length ? '<details class="more mt-more"' + (kw || mode ? " open" : "") + '><summary>▾ 看全部 ' + arr.length + " 則（再看 " + rest.length + " 則）</summary>" +
-          rest.slice(0, 400).map(function (x) { return itemHTML(x, w); }).join("") + "</details>" : "");
+          '<div class="mt-rest"></div></details>' : "");
+      var more = list.querySelector(".mt-more");
+      if (more) {
+        var fill = function () {
+          var box = more.querySelector(".mt-rest");
+          if (more.open && !box.firstChild) box.innerHTML = rest.slice(0, 400).map(function (x) { return itemHTML(x, w); }).join("");
+        };
+        more.addEventListener("toggle", fill); fill();
+      }
     }
+    // 點開哪一則才抓那一天的內文（toggle 不會冒泡，用 capture 收）
+    list.addEventListener("toggle", function (e) {
+      var it = e.target; if (!it.open || !it.classList.contains("mt-it")) return;
+      var tx = it.querySelector(".mt-tx"); if (!tx || tx.getAttribute("data-ok")) return;
+      bodyOf(it.getAttribute("data-d"), it.getAttribute("data-k")).then(function (b) {
+        tx.textContent = b || "（公告沒有附說明）"; tx.setAttribute("data-ok", "1");
+      }).catch(function () { tx.textContent = "內文暫時讀不到，請收起來再點一次，或到公開資訊觀測站查看。"; });
+    }, true);
     q.addEventListener("input", render);
     sec.querySelectorAll(".mt-chips button").forEach(function (b) {
       b.addEventListener("click", function () {
@@ -70,7 +100,7 @@
   }
 
   function run() {
-    fetch(URL + "?t=" + Math.floor(Date.now() / 600000)).then(function (r) { return r.json(); }).then(function (d) {
+    getJSON("list.json").catch(function () { return getJSON("latest.json"); }).then(function (d) {
       if (d && d.items && d.items.length) setTimeout(function () { build(d); }, 300);
     }).catch(function () {});
   }

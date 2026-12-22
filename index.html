@@ -237,7 +237,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&display=swap">
-<link rel="stylesheet" href="wl-ui.css?v=25">
+<link rel="stylesheet" href="wl-ui.css?v=26">
 <script>(function(){var h=document.documentElement;try{h.setAttribute("data-theme",(localStorage.getItem("wl_theme")||"gold").replace("navy","gold"));h.setAttribute("data-size",localStorage.getItem("wl_fs")||"std");}catch(e){}})();</script>
 </head>
 <body class="home">
@@ -253,13 +253,13 @@
 @keyframes wlUp{from{transform:translateY(10px);opacity:0}to{transform:none;opacity:1}}
 @media (prefers-reduced-motion:reduce){#wlSplash,#wlSplash *{animation:none!important;transition:none!important}}
 </style>
-<div id="wlSplash" aria-hidden="true"><img src="login-logo.png" alt=""><div class="s1">旺來生態鏈</div><div class="s2">台股情報站</div></div>
+<div id="wlSplash" aria-hidden="true"><img src="login-logo.webp" alt=""><div class="s1">旺來生態鏈</div><div class="s2">台股情報站</div></div>
 <script>(function(){var s=document.getElementById("wlSplash");try{if(sessionStorage.getItem("wl_splash"))return;sessionStorage.setItem("wl_splash","1");}catch(e){}s.className="on";function go(){if(s.className.indexOf("out")<0){s.className="on out";setTimeout(function(){if(s.parentNode)s.parentNode.removeChild(s);},500);}}s.addEventListener("click",go);setTimeout(go,1300);})();</script>
 <a class="skip" href="#focus">跳到今日焦點</a>
 <div class="wrap">
 
   <header>
-    <img class="brand" src="login-logo.png" alt="旺來">
+    <img class="brand" src="login-logo.webp" alt="旺來">
     <h1 class="logo">旺來<small>台股情報站</small></h1>
     <div class="head-right">
       <div style="display:flex;gap:10px;align-items:center;">
@@ -297,7 +297,7 @@
 
   <div class="annc" id="annc">🍍 <b>旺來碎念</b>：<span id="anncTxt"></span></div>
 
-  <div class="notice" id="notice">
+  <div class="notice" id="notice"><script>try{if(localStorage.getItem("wl_notice")==="1")document.getElementById("notice").classList.add("mini")}catch(e){}</script>
     <svg class="ntc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17.2v.3"/></svg>本站為新聞整理用途
     <span>內容彙整自公開新聞與公開資訊，僅供資訊參考，非投資建議，不提供任何買賣訊號。完整內容以原始報導與原始報告為準。</span>
     <button class="nok" id="nok">知道了 ✓（之後縮成一行）</button>
@@ -992,7 +992,7 @@
     try{
       fetch(API_T+"/api/site/track",{method:"POST",keepalive:true,
         headers:{"Content-Type":"application/json"},
-        body:JSON.stringify({name:n,page:(location.pathname.split("/").pop()||"index.html"),visitor_id:vid})});
+        body:JSON.stringify({name:n,page:(location.pathname.split("/").pop()||"index.html"),visitor_id:vid})}).catch(function(){});
     }catch(e){}
   }
   wlTrack("pageview");
@@ -1018,7 +1018,7 @@
   }
 })();
 </script>
-<script src="wl-consensus.js?v=3"></script>
+<script src="wl-consensus.js?v=4"></script>
 <script src="wl-watch.js?v=1"></script>
 <script>
 /* ===== 行事曆／我的自選／資料交集（前端自動產生，排程不需維護這段） ===== */
@@ -1026,7 +1026,7 @@
   function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
   function ymd(d){var m=d.getMonth()+1,dd=d.getDate();return d.getFullYear()+"-"+(m<10?"0":"")+m+"-"+(dd<10?"0":"")+dd;}
   var WK="日一二三四五六";
-  var calP=fetch("calendar.json?v="+Date.now()).then(function(r){return r.json();}).catch(function(){return {events:[]};});
+  var calP=fetch("calendar.json",{cache:"no-cache"}).then(function(r){return r.json();}).catch(function(){return {events:[]};});
 
   // ---- 本週行事曆 ----
   var calBox=document.getElementById("calBox");
@@ -1156,9 +1156,9 @@
 <script src="wl-sectors.js?v=2"></script>
 <script src="wl-sum.js?v=3"></script>
 <script src="wl-market.js?v=7"></script>
-<script src="wl-material.js?v=2"></script>
+<script src="wl-material.js?v=3"></script>
 <script src="wl-preopen.js?v=1"></script>
 <script src="wl-new.js?v=4"></script>
-<script src="wl-pro.js?v=12"></script>
+<script src="wl-pro.js?v=13"></script>
 </body>
 </html>

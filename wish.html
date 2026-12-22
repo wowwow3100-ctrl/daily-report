@@ -218,7 +218,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&display=swap">
-<link rel="stylesheet" href="wl-ui.css?v=25">
+<link rel="stylesheet" href="wl-ui.css?v=26">
 <script>(function(){var h=document.documentElement;try{h.setAttribute("data-theme",(localStorage.getItem("wl_theme")||"gold").replace("navy","gold"));h.setAttribute("data-size",localStorage.getItem("wl_fs")||"std");}catch(e){}})();</script>
 </head>
 <body>
@@ -234,12 +234,12 @@
 @keyframes wlUp{from{transform:translateY(10px);opacity:0}to{transform:none;opacity:1}}
 @media (prefers-reduced-motion:reduce){#wlSplash,#wlSplash *{animation:none!important;transition:none!important}}
 </style>
-<div id="wlSplash" aria-hidden="true"><img src="login-logo.png" alt=""><div class="s1">旺來生態鏈</div><div class="s2">台股情報站</div></div>
+<div id="wlSplash" aria-hidden="true"><img src="login-logo.webp" alt=""><div class="s1">旺來生態鏈</div><div class="s2">台股情報站</div></div>
 <script>(function(){var s=document.getElementById("wlSplash");try{if(sessionStorage.getItem("wl_splash"))return;sessionStorage.setItem("wl_splash","1");}catch(e){}s.className="on";function go(){if(s.className.indexOf("out")<0){s.className="on out";setTimeout(function(){if(s.parentNode)s.parentNode.removeChild(s);},500);}}s.addEventListener("click",go);setTimeout(go,1300);})();</script>
 <div class="wrap">
 
   <header>
-    <img class="brand" src="login-logo.png" alt="旺來">
+    <img class="brand" src="login-logo.webp" alt="旺來">
     <h1 class="logo">旺來<small>許願池</small></h1>
     <div class="head-right">
       <div class="oline"><span class="live" aria-hidden="true"></span>線上 <b id="olnum">4</b> 人<span id="vwrap">｜累計瀏覽 <span id="views">—</span></span></div>
@@ -272,7 +272,7 @@
     </div>
   </header>
 
-  <div class="notice" id="notice">
+  <div class="notice" id="notice"><script>try{if(localStorage.getItem("wl_notice")==="1")document.getElementById("notice").classList.add("mini")}catch(e){}</script>
     <svg class="ntc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17.2v.3"/></svg>本站為新聞整理用途
     <span>本站內容彙整自公開新聞，非投資建議；許願池僅收集功能與內容建議，不回覆任何買賣相關問題。</span>
     <button class="nok" id="nok">知道了 ✓（之後縮成一行）</button>
@@ -480,7 +480,7 @@
     try{
       fetch(API_T+"/api/site/track",{method:"POST",keepalive:true,
         headers:{"Content-Type":"application/json"},
-        body:JSON.stringify({name:n,page:(location.pathname.split("/").pop()||"index.html"),visitor_id:vid})});
+        body:JSON.stringify({name:n,page:(location.pathname.split("/").pop()||"index.html"),visitor_id:vid})}).catch(function(){});
     }catch(e){}
   }
   wlTrack("pageview");
@@ -565,6 +565,6 @@
 })();
 </script>
 <script src="wl-new.js?v=4"></script>
-<script src="wl-pro.js?v=12"></script>
+<script src="wl-pro.js?v=13"></script>
 </body>
 </html>

@@ -6,3 +6,8 @@ logs
 tools
 .github
 Dockerfile
+*.py
+__pycache__
+.pump_status
+.wtest
+*.bak

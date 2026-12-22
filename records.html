@@ -150,7 +150,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&display=swap">
-<link rel="stylesheet" href="wl-ui.css?v=25">
+<link rel="stylesheet" href="wl-ui.css?v=26">
 <script>(function(){var h=document.documentElement;try{h.setAttribute("data-theme",(localStorage.getItem("wl_theme")||"gold").replace("navy","gold"));h.setAttribute("data-size",localStorage.getItem("wl_fs")||"std");}catch(e){}})();</script>
 </head>
 <body>
@@ -166,12 +166,12 @@
 @keyframes wlUp{from{transform:translateY(10px);opacity:0}to{transform:none;opacity:1}}
 @media (prefers-reduced-motion:reduce){#wlSplash,#wlSplash *{animation:none!important;transition:none!important}}
 </style>
-<div id="wlSplash" aria-hidden="true"><img src="login-logo.png" alt=""><div class="s1">旺來生態鏈</div><div class="s2">台股情報站</div></div>
+<div id="wlSplash" aria-hidden="true"><img src="login-logo.webp" alt=""><div class="s1">旺來生態鏈</div><div class="s2">台股情報站</div></div>
 <script>(function(){var s=document.getElementById("wlSplash");try{if(sessionStorage.getItem("wl_splash"))return;sessionStorage.setItem("wl_splash","1");}catch(e){}s.className="on";function go(){if(s.className.indexOf("out")<0){s.className="on out";setTimeout(function(){if(s.parentNode)s.parentNode.removeChild(s);},500);}}s.addEventListener("click",go);setTimeout(go,1300);})();</script>
 <div class="wrap">
 
   <header>
-    <img class="brand" src="login-logo.png" alt="旺來">
+    <img class="brand" src="login-logo.webp" alt="旺來">
     <h1 class="logo">旺來<small>速查</small></h1>
     <div class="head-right">
       <div class="oline"><span class="live" aria-hidden="true"></span>線上 <b id="olnum">4</b> 人<span id="vwrap">｜累計瀏覽 <span id="views">—</span></span></div>
@@ -204,7 +204,7 @@
     </div>
   </header>
 
-  <div class="notice" id="notice">
+  <div class="notice" id="notice"><script>try{if(localStorage.getItem("wl_notice")==="1")document.getElementById("notice").classList.add("mini")}catch(e){}</script>
     <svg class="ntc-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 16H3z"/><path d="M12 10v4M12 17.2v.3"/></svg>本站為新聞整理用途
     <span>以下為工作流自公開新聞逐日收錄的券商觀點紀錄（含來源標註），僅供資訊參考，非投資建議；目標價與評等以各券商原始報告為準，著作權屬原媒體與原券商所有。</span>
     <button class="nok" id="nok">知道了 ✓（之後縮成一行）</button>
@@ -341,7 +341,7 @@
     try{
       fetch(API_T+"/api/site/track",{method:"POST",keepalive:true,
         headers:{"Content-Type":"application/json"},
-        body:JSON.stringify({name:n,page:(location.pathname.split("/").pop()||"index.html"),visitor_id:vid})});
+        body:JSON.stringify({name:n,page:(location.pathname.split("/").pop()||"index.html"),visitor_id:vid})}).catch(function(){});
     }catch(e){}
   }
   wlTrack("pageview");
@@ -438,7 +438,7 @@
   function render(reset){
     if(reset){list.innerHTML="";shown=0;}
     var rows=filtered();
-    count.textContent="共 "+rows.length+" 筆";
+    count.textContent=FULL?("共 "+rows.length+" 筆"):"載入全部紀錄中…";
     var end=Math.min(shown+PAGE,rows.length), html="";
     for(var i=shown;i<end;i++){
       var r=rows[i];
@@ -470,26 +470,35 @@
   });})(flts[j]);}
   more.addEventListener("click",function(){render(false);});
 
-  fetch("reports.csv",{cache:"no-store"}).then(function(r){
-    if(!r.ok) throw new Error(r.status);
-    return r.text();
-  }).then(function(t){
-    var rows=parseCSV(t);
+  // 2026-12-22：先載最近 150 筆（reports_recent.csv）馬上能看，完整紀錄在背景補齊
+  var FULL=false;
+  function ingest(t){
+    var rows=parseCSV(t), out=[];
     for(var i=1;i<rows.length;i++){ // skip header
       var c=rows[i]; if(c.length<4) continue;
       // 內部工作筆記列不對外顯示（方法論/收件匣/補正紀錄類）
       if(((c[3]||"")+(c[1]||"")).indexOf("方法論")>=0) continue;
       if((c[3]||"").indexOf("收件匣")>=0) continue;
-      ALL.push({date:c[0]||"",broker:c[1]||"",type:c[2]||"",stock:c[3]||"",industry:c[4]||"",rating:c[5]||"",tp:c[6]||"",note:c[7]||""});
+      out.push({date:c[0]||"",broker:c[1]||"",type:c[2]||"",stock:c[3]||"",industry:c[4]||"",rating:c[5]||"",tp:c[6]||"",note:c[7]||""});
     }
-    ALL.reverse(); // newest last in file -> show newest first
-    render(true);
+    return out.reverse(); // newest last in file -> show newest first
+  }
+  function get(u){return fetch(u,{cache:"no-cache"}).then(function(r){ if(!r.ok) throw new Error(r.status); return r.text(); });}
+  if(!curQ) get("reports_recent.csv").then(function(t){ if(!FULL){ ALL=ingest(t); render(true); } }).catch(function(){});
+  get("reports.csv").then(function(t){
+    var old=ALL, n=shown; FULL=true; ALL=ingest(t);
+    // 畫面上已經是一樣的內容就不重畫，避免正在看的人被捲回去
+    var same=n>0&&!curQ&&!curF;
+    for(var i=0;same&&i<n;i++) if(!old[i]||!ALL[i]||old[i].date!==ALL[i].date||old[i].stock!==ALL[i].stock||old[i].note!==ALL[i].note) same=false;
+    if(same){ count.textContent="共 "+ALL.length+" 筆"; more.style.display=shown<ALL.length?"block":"none"; }
+    else render(true);
   }).catch(function(e){
-    list.innerHTML='<div id="status">資料檔尚未上傳（reports.csv）。請旺來大大執行「3_同步報告資料.bat」。</div>';
+    if(ALL.length) return;
+    list.innerHTML='<div id="status">紀錄暫時讀不到，請稍後重新整理。</div>';
   });
 })();
 </script>
 <script src="wl-new.js?v=4"></script>
-<script src="wl-pro.js?v=12"></script>
+<script src="wl-pro.js?v=13"></script>
 </body>
 </html>

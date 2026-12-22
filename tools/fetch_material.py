@@ -49,6 +49,27 @@ def roc2iso(s):
         return ""
 
 
+def write_split(outdir, res, force=True):
+    """2026-12-22：latest.json 超過 2MB，GitHub 不壓縮，首頁每次都要整包下載。
+    另外存 list.json（只有標題）＋ body-日期.json（內文，點開才抓）；latest.json 留著當抓取用的底稿。"""
+    lp = os.path.join(outdir, "list.json")
+    if not force and os.path.exists(lp):
+        return
+    days, items = {}, []
+    for x in res["items"]:
+        items.append({k: x[k] for k in ("k", "d", "t", "c", "n", "m", "title", "rule") if x.get(k)})
+        days.setdefault(x["d"], {})[x["k"]] = x.get("body", "")
+    names = {"body-%s.json" % d for d in days}
+    for d, m in days.items():
+        with open(os.path.join(outdir, "body-%s.json" % d), "w", encoding="utf-8") as f:
+            json.dump(m, f, ensure_ascii=False, separators=(",", ":"))
+    with open(lp, "w", encoding="utf-8") as f:
+        json.dump({"updated": res.get("updated", ""), "n": len(items), "items": items}, f, ensure_ascii=False, separators=(",", ":"))
+    for fn in os.listdir(outdir):      # 過期日期的內文檔（本程式自己產的）清掉
+        if fn.startswith("body-") and fn.endswith(".json") and fn not in names:
+            os.remove(os.path.join(outdir, fn))
+
+
 def main():
     outdir = sys.argv[1] if len(sys.argv) > 1 else "material"
     os.makedirs(outdir, exist_ok=True)
@@ -110,10 +131,12 @@ def main():
     out = [{k: v for k, v in x.items() if k != "p"} | {"p": x["p"]} for x in arr]
     res = {"updated": now.strftime("%Y-%m-%d %H:%M"), "n": len(out), "src": "mops_t05st02", "items": out}
     if old.get("items") == res["items"]:
+        write_split(outdir, old, force=False)
         print("no change", len(out))
         return 0
     with open(p, "w", encoding="utf-8") as f:
         json.dump(res, f, ensure_ascii=False, separators=(",", ":"))
+    write_split(outdir, res)
     print("wrote", len(out), "details", n, "days", ok_days)
     return 0
 

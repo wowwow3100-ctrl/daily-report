@@ -134,7 +134,7 @@
     var nb = hero.querySelector(".p-note");
     if (nb) nb.addEventListener("click", function () { var o = nb.classList.toggle("open"); nb.setAttribute("aria-expanded", o); });
     // 迷你走勢：加權、成交值（market.csv）
-    fetch("market.csv", { cache: "no-store" }).then(function (r) { return r.ok ? r.text() : ""; }).then(function (t) {
+    fetch("market.csv", { cache: "no-cache" }).then(function (r) { return r.ok ? r.text() : ""; }).then(function (t) {
       var rows = t.split(/\r?\n/).slice(1).filter(function (l) { return /^\d{4}-\d\d-\d\d,/.test(l); });
       var col = function (k) {
         return rows.map(function (l) {

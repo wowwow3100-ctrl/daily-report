@@ -676,3 +676,23 @@ html,body{overflow-x:hidden;max-width:100%;}
 .mtbox,.mt-list,.mt-it,.mt-it>summary,.mt-bd{min-width:0;max-width:100%;overflow:hidden;}
 .mt-tt,.mt-bd{overflow-wrap:anywhere;}
 .oline{flex-wrap:wrap;white-space:normal;max-width:100%;}
+
+/* ---------- 33. 2026-12-22：走勢線不壓到漲跌幅；載入中先留高度，頁尾不再跳 ---------- */
+@media (max-width:759px){ .ps{width:30%;} }
+html.mob .ps{width:30%;}
+html[data-size="lg"] .ps,html[data-size="xl"] .ps,html[data-size="elder"] .ps{display:none;}
+body:not(.home) #list:has(>#status:only-child),body:not(.home) #grid:has(>#status:only-child){min-height:100vh;}
+#sectwrap:not(:has(.sectlist)){min-height:222px;}
+#hero:has(>#status){min-height:284px;}
+@media (max-width:759px){ #sectwrap:not(:has(.sectlist)){min-height:299px;} #hero:has(>#status){min-height:396px;} }
+.notice.mini::after{content:"・非投資建議（看說明）";}
+@media (max-width:720px){ html:not([data-size=elder]) body.home .head-right>div:first-child{order:2;} .searchbar #q{flex:1 1 100%;} }
+html.mob body.home .head-right>div:first-child{order:2;}
+@media (min-width:1360px){ html:not(.mob) body:not(.home) .oline{max-width:none;white-space:nowrap;} }
+.calev>div+div{margin-top:9px;}
+#sectwrap .sect-head{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;color:var(--gold);font-size:1.02rem;letter-spacing:2px;margin:26px 0 12px;}
+@media (max-width:759px){ .indrow .inm .muted{display:none;} }
+.day .vol{white-space:nowrap;}
+@media (max-width:759px){ .day .mk .vol{display:block;margin-left:0;} }
+@media (min-width:760px){ .indrow{grid-template-columns:11em 1fr 4.6em;} }
+@media (max-width:759px){ #sectwrap summary{flex-wrap:nowrap;} #sectwrap summary .snm{flex:1 1 0;min-width:0;white-space:normal;overflow-wrap:anywhere;line-height:1.45;} #sectwrap summary>b{flex:none;margin-left:8px;} }

@@ -110,7 +110,7 @@
     load: function () {
       // 先讀輕量版（沒有長備註、小很多），讀不到才退回完整的 reports.csv
       var get = function (u) {
-        return fetch(u, { cache: "no-store" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); });
+        return fetch(u, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); });
       };
       if (!P) P = get("reports_lite.csv").catch(function () { return get("reports.csv"); }).then(build);
       return P;
