@@ -263,7 +263,7 @@
     <h1 class="logo">旺來<small>台股情報站</small></h1>
     <div class="head-right">
       <div style="display:flex;gap:10px;align-items:center;">
-        <div class="stamp" id="updated">2026/12/23（週三）盤後場次</div>
+        <div class="stamp" id="updated">2026/12/23（週三）夜間場次</div>
         <div class="setwrap">
           <button class="setbtn" id="setbtn" title="顯示設定" aria-label="顯示設定"><svg class="wl-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg>設定</button>
           <div class="setpanel" id="setpanel">
@@ -308,14 +308,14 @@
   <!-- ===== /WL:FEATURE ===== -->
 
   <!-- ===== DATA:MARKET ===== -->
-  <h2 id="mkt">大盤速覽<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/23 盤後場．加權指數、成交值為 12/23 收盤；融資餘額、大盤融資維持率、信用風險戶數為 12/22，以上皆證交所官方；費城半導體為 12/22 美股收盤）</span></h2>
+  <h2 id="mkt">大盤速覽<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/23 夜間場．加權指數、成交值、融資餘額、信用風險戶數為 12/23；大盤融資維持率為 12/22，以上皆證交所官方；費城半導體為 12/22 美股收盤）</span></h2>
   <div class="mkt">
     <div class="m"><div class="lbl">加權指數</div><div class="val">37,271.13</div><div class="chg down">-1,396.36（-3.61%）（12/23）</div></div>
     <div class="m"><div class="lbl">成交值（上市）</div><div class="val">7,330 億</div><div class="chg up">較前日 +0.2%（12/23）</div></div>
-    <div class="m"><div class="lbl">融資餘額（上市）</div><div class="val">4,243 億</div><div class="chg up">單日 +3.3 億（12/22）</div></div>
+    <div class="m"><div class="lbl">融資餘額（上市）</div><div class="val">4,202 億</div><div class="chg down">單日 -41.0 億（12/23）</div></div>
     <div class="m"><div class="lbl">費城半導體 SOX</div><div class="val">9,662.63</div><div class="chg down">-4.57%（12/22 美股，前日 -0.67%）</div></div>
     <div class="m"><div class="lbl">大盤融資維持率</div><div class="val">158.98%</div><div class="chg down">較前日 -3.56（12/22）</div><div class="sub">130% 為追繳線｜一般落在 130%～180%</div></div>
-    <div class="m"><div class="lbl">信用風險戶數</div><div class="val">14 戶</div><div class="chg up">較前日 +4 戶</div><div class="sub">維持率不足 10｜追繳 3｜處分 1（12/22）</div></div>
+    <div class="m"><div class="lbl">信用風險戶數</div><div class="val">100 戶</div><div class="chg up">較前日 +86 戶</div><div class="sub">維持率不足 50｜追繳 40｜處分 10（12/23）</div></div>
   </div>
 <!-- ===== /DATA:MARKET ===== -->
 
@@ -406,7 +406,72 @@
   </div>
 <!-- ===== /DATA:PREOPEN ===== -->
     <!-- ===== DATA:FOCUS_NEWS ===== -->
-  <h2 id="focus">今日焦點<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/23 盤後場．依時間由新到舊．共 20 則）</span></h2>
+  <h2 id="focus">今日焦點<span class="muted" style="font-size:.75rem;letter-spacing:0;">（12/23 夜間場．依時間由新到舊．共 20 則）</span></h2>
+  <div class="card">
+    <div class="news-title"><span class="cat">期貨</span><span class="ntime">12/23 21:04</span>台指期夜盤反彈 約 21 時報 37,603 點、漲 239 點 <a class="ref" href="#src-5957">[5957]</a></div>
+    <div class="news-body">經濟日報：開盤 37,450 點、最高 37,790 點，那斯達克電子盤由黑翻紅；台積電(2330) 期貨約 2,090 元、漲 18 元。美國 PCE 於 21:30 公布，市場預估核心年增 3.3%。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">政策</span><span class="ntime">12/23 20:59</span>財政部澄清：國安基金前 3 次任務處分淨利益 186.22 億元、並無虧損 <a class="ref" href="#src-5958">[5958]</a></div>
+    <div class="news-body">經濟日報：累計 9 次任務處分利益 760 億元、繳庫 664.03 億元；第 10 次安定市場任務自 11/9 起執行中。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/23 20:54</span>路透：中國考慮擴大稀土出口管制 回應美國晶片法案 <a class="ref" href="#src-5959">[5959]</a></div>
+    <div class="news-body">中央社（經濟日報轉載）：路透引述 2 名知情人士，甚至可能全面禁止出口；經濟日報另載，含中國稀土的外國製晶片設備也可能納入管制。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">個股</span><span class="ntime">12/23 20:52</span>中華電(2412) 董事會通過一次性激勵獎金 每人 3 萬元、歷年最高 <a class="ref" href="#src-5960">[5960]</a></div>
+    <div class="news-body">經濟日報：中華電 2026 年營收、獲利超越年度高標，市值突破兆元；董事會 12/23 通過發放。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/23 20:46</span>歐洲央行管委 Simkus：可能不得不進一步升息 <a class="ref" href="#src-5961">[5961]</a></div>
+    <div class="news-body">彭博（經濟日報轉載）：Simkus 表示，歐洲央行上週升息後，貨幣緊縮過程不太可能就此結束，並對通膨走勢感到擔憂。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">個股</span><span class="ntime">12/23 20:38</span>鴻海(2317) 與波蘭 EMP 合資電動車 資本額 18 億歐元 <a class="ref" href="#src-5962">[5962]</a></div>
+    <div class="news-body">經濟日報：約新台幣 640.98 億元，預定明年第 2 季完成交易，首輛車力拚 2029 年出廠，為鴻海首次跨足歐洲電動車市場。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">數據</span><span class="ntime">12/23 20:30</span>11 月零售、餐飲業扣除物價後皆為實質負成長 <a class="ref" href="#src-5963">[5963]</a></div>
+    <div class="news-body">經濟日報：經濟部統計處 12/23 公布，零售業 11 月轉為實質負成長，餐飲業已連續 2 個月實質負成長；11 月台股回檔影響部分消費信心。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">個股</span><span class="ntime">12/23 19:38</span>燁輝(2023) 擬售印尼投資股權 估稅前處分利益 28.52 億元 <a class="ref" href="#src-5964">[5964]</a></div>
+    <div class="news-body">中央社：與燁聯、燁茂共同出售，交易總額 1.6 億美元（約 52.8 億元），可能於明年上半年完成交割並認列，確切時程未定。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/23 19:37</span>川普：晶片管制法案「很可能引發大規模貿易戰」 正仔細研究 <a class="ref" href="#src-5965">[5965]</a></div>
+    <div class="news-body">中央社引述華爾街日報：川普主張只保護 Blackwell 與未來頂尖晶片，其餘可售往中國，未說明是否否決；國會若要推翻否決，須取得 2/3 多數。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">數據</span><span class="ntime">12/23 19:32</span>11 月工業生產創單月新高 美方管制影響部分企業庫存 <a class="ref" href="#src-5966">[5966]</a></div>
+    <div class="news-body">經濟日報：工業與製造業生產指數均創歷年單月新高、連 33 個月正成長；BIS 晶片管制影響部分企業申請程序，庫存量月增、年增。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">個股</span><span class="ntime">12/23 19:17</span>中石化(1314) 認列資產減損約 41.95 億元 不涉及現金流出 <a class="ref" href="#src-5967">[5967]</a></div>
+    <div class="news-body">鉅亨網：因頭份廠及小港廠 CPL 產線停止生產；金額為公司自結、尚未經會計師覆核。高雄前鎮特貿五 A 土地 12/29 起開標。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">個股</span><span class="ntime">12/23 19:15</span>北極星藥業-KY(6550) 停止北加州廠生產 12.5 億元出售竹南新廠 <a class="ref" href="#src-5968">[5968]</a></div>
+    <div class="news-body">經濟日報：同步精簡美國兩家子公司人力，預估每年節省約 1,500 萬美元，現金可支應至 2027 年底。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">個股</span><span class="ntime">12/23 19:00</span>富采(3714) 第 4 季認列商譽減損 7.54 億元 全年累計 9.52 億元 <a class="ref" href="#src-5969">[5969]</a></div>
+    <div class="news-body">經濟日報：董事會 12/23 通過，屬非現金性損失，對營運資金及現金流量無影響；子公司富采光電董事長、總經理同步更換。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/23 18:53</span>紐時：SpaceX 為輝達最大客戶 明年擬採購約 2,500 億美元晶片 <a class="ref" href="#src-5970">[5970]</a></div>
+    <div class="news-body">經濟日報引述紐約時報消息人士：約占輝達年度預估營收 7,000 億美元的三分之一，並享有折扣與部分優先供貨。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">數據</span><span class="ntime">12/23 18:09</span>11 月證券劃撥存款餘額降至 3 兆 7,573 億元 今年新低 <a class="ref" href="#src-5971">[5971]</a></div>
+    <div class="news-body">中央社：央行公布，月底餘額單月減 4,391 億元、失守 4 兆元；旬平均單月減 6,099 億元，為史上最大減量。</div>
+  </div>
+  <details class="more"><summary>▾ 更多焦點（再看 5 則）</summary>
+  <div class="card">
+    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/23 17:57</span>集邦下修 2027 年 AI 伺服器出貨年增率至 28%～29% <a class="ref" href="#src-5972">[5972]</a></div>
+    <div class="news-body">中央社：2028 年估約 8%；理由為美國收緊高階晶片與遠端算力管制、資料中心政策風險，以及 HBM、CPU、載板、MLCC 缺料。</div>
+  </div>
   <div class="card">
     <div class="news-title"><span class="cat">產業</span><span class="ntime">12/23 17:51</span>景順投信：AI 需求未減弱 但資金成本與政策限制改變競爭格局 <a class="ref" href="#src-5932">[5932]</a></div>
     <div class="news-body">經濟日報：景順投信股票投資部門主管蕭若梅表示，高度仰賴外部融資的新型雲端業者面臨借貸成本上升與再融資壓力；並提醒利率上升、出口管制與資料中心建置延後等風險。</div>
@@ -423,71 +488,6 @@
     <div class="news-title"><span class="cat">政策</span><span class="ntime">12/23 17:30</span>國發會：前 11 月出口 8,510.2 億美元、年增 47.4% 工具機關稅待美方程序確認 <a class="ref" href="#src-5935">[5935]</a></div>
     <div class="news-body">中央社：主委葉俊顯指出，301 調查報告對工具機的建議關稅為 15%、不疊加最惠國稅率，最終稅率須待美方明年 1 月起舉行公聽會及法定程序完成後確認。</div>
   </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/23 17:27</span>美股期指開盤前持平 今晚 21:30 公布 PCE 與第 3 季 GDP 終值 <a class="ref" href="#src-5936">[5936]</a></div>
-    <div class="news-body">Investing.com：那斯達克 100 期貨跌 0.04%、標普 500 期貨升 0.05%、道瓊期貨升 0.23%；布蘭特原油回落至每桶 89.15 美元。GDP 市場預期為 4.3%。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">金融</span><span class="ntime">12/23 17:19</span>債券 ETF 證交稅停徵延長 10 年 主動式納入、槓桿反向型不適用 <a class="ref" href="#src-5937">[5937]</a></div>
-    <div class="news-body">中央社：立法院會 12/22 三讀，延長至 2036 年底；投信公會指被動式債券 ETF 規模由 2017 年底 378 億元成長至今年 11 月底 2 兆 8,105 億元。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/23 17:15</span>鼎元(2426) 法說會：預期 2027 年營收與獲利持續成長 <a class="ref" href="#src-5938">[5938]</a></div>
-    <div class="news-body">鉅亨網：感測元件營收占比由今年第 1 季 46% 升至第 4 季約 48%，有機會接近 60%；功率元件占比由 18% 升至 22%。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">金融</span><span class="ntime">12/23 17:07</span>台積電(2330) 發行 69 億元綠色債券 用於綠建築支出 <a class="ref" href="#src-5939">[5939]</a></div>
-    <div class="news-body">中央社：5 年期 51 億元、固定年利率 2.35%；10 年期 18 億元、固定年利率 2.42%，為 116 年度第 1 期公司債。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/23 17:05</span>亞翔(6139) 前 11 月新簽約 3,604.44 億元 創歷史新高 <a class="ref" href="#src-5940">[5940]</a></div>
-    <div class="news-body">中央社：去年全年為 1,176.13 億元；新簽約金額 90% 來自東協、半導體產業占 98%，11 月底尚未施工合約金額 4,492.68 億元。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/23 16:57</span>京元電(2449) 董事會通過 2027 年資本支出 392 億元 <a class="ref" href="#src-5941">[5941]</a> <a class="ref" href="#src-5954">[5954]</a></div>
-    <div class="news-body">經濟日報：較今年 500 億元的歷史高峰減少 21.6%，主因廠房與無塵室陸續到位，設備投資與今年相當。自由財經：12 月重啟現金增資案，擬發行 1.5 億股。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">個股</span><span class="ntime">12/23 16:55</span>中石化(1314) 18 時召開重訊記者會 說明董事會重大決議 <a class="ref" href="#src-5942">[5942]</a></div>
-    <div class="news-body">經濟日報：證交所公告由總經理陳穎俊說明；截至本場整理時尚未見到決議內容的報導。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">個股</span><span class="ntime">12/23 16:49</span>光寶科(2301) 董事會通過買回 1 萬張庫藏股 將轉讓員工 <a class="ref" href="#src-5943">[5943]</a></div>
-    <div class="news-body">中央社：買回期間 12/24 至 2027/2/23，價格區間每股 148～255 元；12/23 股價跌 4.74% 收 201 元。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/23 16:35</span>三福化(4755) 法說會：明年半導體相關營收拚突破 18 億元 <a class="ref" href="#src-5944">[5944]</a></div>
-    <div class="news-body">經濟日報：CoWoS 相關產品營收由今年 8.74 億元估增至明年 14.98 億元；橋科新廠規劃投入約 15 億元，2029 年啟動量產。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">數據</span><span class="ntime">12/23 16:21</span>11 月工業生產指數 156.91 創高 年增 29.38%、連 33 個月正成長 <a class="ref" href="#src-5945">[5945]</a></div>
-    <div class="news-body">鉅亨網：製造業生產指數 161.41、年增 31.42%；積體電路業年增 42.04%，面板及其組件業年減 34.29%。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">匯率</span><span class="ntime">12/23 16:04</span>新台幣升 2.4 分 收 33.096 元 <a class="ref" href="#src-5946">[5946]</a></div>
-    <div class="news-body">中央社：台北外匯市場成交 11.68 億美元，盤中最高 33.095 元、最低 33.175 元。</div>
-  </div>
-  <details class="more"><summary>▾ 更多焦點（再看 5 則）</summary>
-  <div class="card">
-    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/23 15:56</span>威剛(3260) 將參加 CES 2027 企業級 PCIe Gen6 SSD 首度亮相 <a class="ref" href="#src-5947">[5947]</a></div>
-    <div class="news-body">中央社：展期為 2027/1/6～1/9；旗下 TRUSTA 新一代企業級 SSD 整體效能達前代 2 倍以上，並推出每秒 8,000 MT 的 DDR5 RDIMM。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">個股</span><span class="ntime">12/23 15:49</span>中鋼(2002) 11 月鋼鐵事業獲利突破 10 億元、月增 68% <a class="ref" href="#src-5948">[5948]</a></div>
-    <div class="news-body">經濟日報：單月營業利益率由 10 月 1.88% 升至 3.14%；前 11 月稅前盈餘 57.9 億元，較去年同期轉虧為盈。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">產業</span><span class="ntime">12/23 15:15</span>聚鼎(6224) 法說會：今年獲利可望創近 5 年最佳 <a class="ref" href="#src-5949">[5949]</a></div>
-    <div class="news-body">鉅亨網：預期明年電子元件與散熱材料業務都較今年成長；150A、200A 三端保險絲預計明年第 1 季上市量產。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">國際</span><span class="ntime">12/23 14:57</span>日經 225 跌 1.34% 收 60,196.63 點 連 2 跌 <a class="ref" href="#src-5950">[5950]</a></div>
-    <div class="news-body">中央社：東證股價指數跌 0.56%；愛德萬測試重挫近 6%、東京威力科創跌逾 2%。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">12/23 14:14</span>台股收 37,271.13 點、跌 3.61% 電子指數跌 4.28% 多檔高價股跌停 <a class="ref" href="#src-5951">[5951]</a></div>
-    <div class="news-body">中央社：金融指數跌 1%、櫃買指數跌 4.63%；聯發科(2454) 收 3,510 元、台達電(2308) 收 990 元，信驊(5274)、創意(3443) 等跌停。</div>
-  </div>
   </details>
 <!-- ===== /DATA:FOCUS_NEWS ===== -->
 
@@ -495,14 +495,19 @@
   <h2 id="broker">12/23 券商報告摘要</h2>
   <div class="card">
     <ul class="sum-list">
+      <li>台燿（6274）：美銀維持「買進」，目標價 1,400 元（前值 1,700 元），2027～2028 年 EPS 預估下修 17%～20%，點出 AWS 客製化晶片世代轉換進展不如預期（經濟日報 12/23 18:27）<a class="ref" href="#src-5973">[5973]</a></li>
       <li>帆宣（6196）：本土投顧（報導未具名）維持「買進」，目標價 400 元（前值未載），在手訂單 1,709 億元，預估 2026／2027 年 EPS 25.4 元／28.6 元，以本益比 14 倍評價（三立新聞網 12/23 02:00）<a class="ref" href="#src-5955">[5955]</a></li>
-      <li>上銀（2049）：投顧法人（報導未具名）維持「買進」，報導未載目標價，看好微型線軌、螺桿與齒輪在人形機器人的供應機會；提醒 AI 模型仍處早期、商業化時機未成熟，鈞興-KY（4571）同列（經濟日報 12/23 13:19）<a class="ref" href="#src-5956">[5956]</a></li>
       <li>景碩（3189）：美銀維持「買進」，目標價 800 元（前值 1,000 元），2027～2028 年 EPS 預估下修 23%～28%，並提醒 2027 年下半年 BT 載板定價環境可能更嚴峻（工商時報 12/23 10:22）<a class="ref" href="#src-5928">[5928]</a></li>
       <li>南電（8046）：美銀維持「買進」，目標價 1,050 元（前值 1,300 元），2027～2028 年 EPS 預估下修 9%～10%，風險為同業 ABF 擴產與 PCB 業務競爭（工商時報 12/23 10:22）<a class="ref" href="#src-5928">[5928]</a></li>
     </ul>
   </div>
   <table>
     <tr><th>日期</th><th>券商</th><th>個股</th><th>評等</th><th>目標價</th><th>一句話重點</th></tr>
+    <tr>
+      <td class="num">12/23</td><td><span class="tag">外資</span>美銀</td><td>台燿 (6274)</td><td>買進<br><span class="muted">維持</span></td>
+      <td class="num down">1,400<br><span class="muted">前 1,700</span></td>
+      <td class="muted">2027～2028 年 EPS 下修 17%～20%；稍早依工商時報列為台光電，現依經濟日報更正為台燿（經濟日報 12/23 18:27）<a class="ref" href="#src-5973">[5973]</a></td>
+    </tr>
     <tr>
       <td class="num">12/23</td><td><span class="tag">內資</span>★未具名</td><td>上銀 (2049)</td><td class="up">買進<br><span class="muted">維持</span></td>
       <td class="num">未載</td>
@@ -522,11 +527,6 @@
       <td class="num">12/23</td><td><span class="tag">外資</span>美銀</td><td>南電 (8046)</td><td>買進<br><span class="muted">維持</span></td>
       <td class="num down">1,050<br><span class="muted">前 1,300</span></td>
       <td class="muted">2027～2028 年 EPS 下修 9%～10%，留意同業 ABF 擴產（工商時報 12/23 10:22）<a class="ref" href="#src-5928">[5928]</a></td>
-    </tr>
-    <tr>
-      <td class="num">12/23</td><td><span class="tag">外資</span>美銀</td><td>台光電 (2383)</td><td>買進<br><span class="muted">維持</span></td>
-      <td class="num">待確認<br><span class="muted">報導數字存疑</span></td>
-      <td class="muted">2027～2028 年 EPS 下修 17%～20%；報導所載目標價遠低於 12/23 收盤價 3,090 元，待查證（工商時報 12/23 10:22）<a class="ref" href="#src-5928">[5928]</a></td>
     </tr>
     <tr>
       <td class="num">12/23</td><td><span class="tag">內資</span>★未具名</td><td>藥華藥 (6446)</td><td class="up">增加持股<br><span class="muted">維持</span></td>
@@ -558,6 +558,23 @@
   <details class="srcbox">
   <summary>📎 點開查看本日全部引用來源</summary>
   <ol class="srcs">
+    <li id="src-5957"><a href="https://money.udn.com/money/story/11112/9958780" target="_blank" rel="noopener">經濟日報｜輝達發功 台指期夜盤上半場一掃陰霾（12/23 21:04）</a></li>
+    <li id="src-5958"><a href="https://money.udn.com/money/story/7307/9958774" target="_blank" rel="noopener">經濟日報｜國安基金首次護盤大虧9成？財政部澄清：前三次進場獲利186億元（12/23 20:59）</a></li>
+    <li id="src-5959"><a href="https://money.udn.com/money/story/5599/9958770" target="_blank" rel="noopener">中央社（經濟日報）｜路透：中國考慮擴大稀土出口管制　報復美國晶片法案（12/23 20:54）</a></li>
+    <li id="src-5960"><a href="https://money.udn.com/money/story/5612/9958766" target="_blank" rel="noopener">經濟日報｜中華電信將發一次性激勵獎金！每人3萬元 歷年最高（12/23 20:52）</a></li>
+    <li id="src-5961"><a href="https://money.udn.com/money/story/5599/9958456" target="_blank" rel="noopener">經濟日報（彭博）｜歐洲央行的 Simkus 稱可能不得不進一步升息 對通膨走勢感到擔憂（12/23 20:46）</a></li>
+    <li id="src-5962"><a href="https://money.udn.com/money/story/5612/9958738" target="_blank" rel="noopener">經濟日報｜鴻海電動車找到新戰場！從紐澳、日本到波蘭 關潤如何拚出全球 CDMS 版圖？（12/23 20:38）</a></li>
+    <li id="src-5963"><a href="https://money.udn.com/money/story/10869/9958740" target="_blank" rel="noopener">經濟日報｜業績虛胖！物價漲幅超車營收 11月零售、餐飲雙雙落入實質負成長（12/23 20:30）</a></li>
+    <li id="src-5964"><a href="https://www.cna.com.tw/news/afe/202612230322.aspx" target="_blank" rel="noopener">中央社｜東協財經／燁輝擬售印尼投資股權　估處分利益28.52億元（12/23 19:38）</a></li>
+    <li id="src-5965"><a href="https://www.cna.com.tw/news/aopl/202612230321.aspx" target="_blank" rel="noopener">中央社｜華爾街日報：川普稱美中目前往來順利　晶片管制恐致大規模貿易戰（12/23 19:37）</a></li>
+    <li id="src-5966"><a href="https://money.udn.com/money/story/10869/9958600" target="_blank" rel="noopener">經濟日報｜11月工業、製造業生產指數創單月新高 BIS管制影響庫存、AI續撐成長（12/23 19:32）</a></li>
+    <li id="src-5967"><a href="https://news.cnyes.com/news/id/6702997" target="_blank" rel="noopener">鉅亨網｜中石化：認列資產減損約42億元 強調不涉及現金支出影響（12/23 19:17）</a></li>
+    <li id="src-5968"><a href="https://money.udn.com/money/story/5612/9958584" target="_blank" rel="noopener">經濟日報｜北極星停產裁員美國子公司、12.5億元售竹南廠 資金可支應至明年底（12/23 19:15）</a></li>
+    <li id="src-5969"><a href="https://money.udn.com/money/story/5612/9958568" target="_blank" rel="noopener">經濟日報｜富采第4季認列商譽減損7.54億、全年達9.52億元 富采光電董總同步換人（12/23 19:00）</a></li>
+    <li id="src-5970"><a href="https://money.udn.com/money/story/123398/9958555" target="_blank" rel="noopener">經濟日報｜紐時：SpaceX 成輝達最大客戶 包辦明年1/3營收（12/23 18:53）</a></li>
+    <li id="src-5971"><a href="https://www.cna.com.tw/news/afe/202612230286.aspx" target="_blank" rel="noopener">中央社｜11月股災震撼市場　證券劃撥存款餘額失守4兆改寫今年新低（12/23 18:09）</a></li>
+    <li id="src-5972"><a href="https://www.cna.com.tw/news/afe/202612230279.aspx" target="_blank" rel="noopener">中央社｜研調：下調2027年全球AI伺服器出貨年增率為28至29%（12/23 17:57）</a></li>
+    <li id="src-5973"><a href="https://money.udn.com/money/story/5607/9958513" target="_blank" rel="noopener">經濟日報｜美銀下修台燿、景碩、南電目標價 仍喊買進（12/23 18:27）</a></li>
     <li id="src-5932"><a href="https://udn.com/news/story/7251/9958430" target="_blank" rel="noopener">經濟日報（聯合新聞網）｜景順投信：科技股修正不改 AI 長線趨勢 資金轉向優質企業（12/23 17:51）</a></li>
     <li id="src-5933"><a href="https://www.cna.com.tw/news/aopl/202612233006.aspx" target="_blank" rel="noopener">中央社｜黃仁勳與輝達面臨多少法律風險？彭博解析6大關卡（12/23 17:34）</a></li>
     <li id="src-5934"><a href="https://money.udn.com/money/story/5607/9958367" target="_blank" rel="noopener">經濟日報｜台股跌1,396點、外資卻買超103億元 籌碼背離原因找到了！（12/23 17:31）</a></li>
@@ -861,7 +878,7 @@
     <li id="src-5521"><a href="https://money.udn.com/money/story/123398/9943029" target="_blank" rel="noopener">經濟日報｜高盛喊買台積電：目標價調高至3,500元 樂觀情境上看5,000元（12/16 10:51）</a></li>
     <li id="src-5476"><a href="https://www.chinatimes.com/realtimenews/20261215001856-260410" target="_blank" rel="noopener">時報資訊｜《電零組》1.6T光模塊、摺疊手機及載板助攻 美系外資喊臻鼎值1070元（12/15 10:19）</a></li>
     <li id="src-5485"><a href="https://tw.news.yahoo.com/%E7%87%9F%E6%94%B6%E5%A4%A7%E5%A2%9E%E7%85%A7%E6%A8%A3%E8%A2%AB%E7%A0%8D-%E9%AB%98%E7%9B%9B%E4%B8%8B%E4%BF%AE%E7%8D%B2%E5%88%A9-%E8%81%AF%E9%9B%BB-%E4%B8%96%E7%95%8C%E6%9C%80%E6%96%B0%E7%9B%AE%E6%A8%99%E5%83%B91%E6%AC%A1%E7%9C%8B-190500802.html" target="_blank" rel="noopener">三立新聞網（Yahoo新聞）｜營收大增照樣被砍？高盛下修獲利：聯電、世界最新目標價1次看（12/14 11:05）</a></li>
-    <li id="src-5020"><a href="https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&amp;response=json" target="_blank" rel="noopener">臺灣證券交易所 FMTQIK／MI_MARGN／BFIJ4U_TREND（data/market 自動擷取 12/23 17:30 版）：加權指數 37,271.13 點、成交值 7,330 億元（資料日 12/23）；融資餘額 4,243.3 億元（+3.3 億）、大盤融資維持率 158.98%（-3.56）、信用風險戶數 14 戶（維持率不足 10／追繳 3／處分 1，較前日 +4 戶）（資料日 12/22）</a></li>
+    <li id="src-5020"><a href="https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&amp;response=json" target="_blank" rel="noopener">臺灣證券交易所 FMTQIK／MI_MARGN／BFIJ4U_TREND（data/market 自動擷取 12/23 20:37 版）：加權指數 37,271.13 點、成交值 7,330 億元、融資餘額 4,202.3 億元（-41.0 億）、信用風險戶數 100 戶（維持率不足 50／追繳 40／處分 10，較前日 +86 戶）（資料日 12/23）；大盤融資維持率 158.98%（-3.56）（資料日 12/22）</a></li>
     <li id="src-5022"><a href="https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261223&amp;type=IND&amp;response=json" target="_blank" rel="noopener">臺灣證券交易所 每日收盤行情 MI_INDEX（自動擷取，資料日 12/23）</a></li>
     <li id="src-5023"><a href="https://ec.ltn.com.tw/article/breakingnews/5680952" target="_blank" rel="noopener">費城半導體指數 12/22 收盤 9,662.63 點（-4.57%，前日 -0.67%），data/market 自動擷取；另見自由財經（12/23 05:58）</a></li>
 </ol>
