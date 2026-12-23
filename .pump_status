@@ -7,26 +7,26 @@
   },
   "sectors": {
     "kind": "sectors",
-    "ts": "2026-12-23T14:45:00",
-    "fetch": "wrote 2026-12-23 ['生技醫療', '資訊服務', '數位雲端', '油電燃氣', '運動休閒']\n",
-    "status": "pushed"
+    "ts": "2026-12-23T17:45:00",
+    "fetch": "no change 2026-12-23\n",
+    "status": "nochange"
   },
   "market": {
     "kind": "market",
-    "ts": "2026-12-23T14:40:01",
-    "fetch": ", 'breadth': {'pct': 68.0, 'below': 336, 'n': 494, 'chg_pp': 0.0, 'light': 'r', 'date': '2026-12-22', 'label': '12/22', 'hist': [81.5, 76.4, 77.0, 72.2, 68.1, 70.0, 65.7, 67.1, 74.4, 70.9, 72.1, 68.0, 77.1, 77.8, 78.3, 76.9, 71.7, 72.6, 68.0, 68.0], 'rule': '上市櫃普通股中，近 20 日均量 1,000 張以上者，還原收盤價低於生命線的比例', 'src': '旺來資料庫', 'all_pct': 80.7, 'taiex_dist': -8.4}, 'date': '2026-12-22', 'label': '12/22', 'fin_keep': {'rate': 158.98, 'n': 1253, 'chg': -3.56, 'date': '2026-12-22'}, 'keep': {'rate': 246.12, 'below': 10, 'call': 3, 'exe': 1, 'risk': 14, 'rate_chg': -4.21, 'risk_chg': 4, 'date': '20261222'}}\n",
-    "status": "pushed"
+    "ts": "2026-12-23T18:00:02",
+    "fetch": "no change 2026-12-22\n",
+    "status": "nochange"
   },
   "material": {
     "kind": "material",
-    "ts": "2026-12-23T14:15:01",
-    "fetch": "wrote 1509 details 8 days 8\n",
+    "ts": "2026-12-23T17:15:04",
+    "fetch": "wrote 1640 details 45 days 8\n",
     "status": "pushed"
   },
   "dbupdate": {
     "kind": "dbupdate",
-    "ts": "2026-12-22T22:20:03",
+    "ts": "2026-12-23T16:20:04",
     "status": "uptodate",
-    "fetch": "breadth_1000.json date=2026-12-22"
+    "fetch": "breadth_1000.json date=2026-12-23"
   }
 }
