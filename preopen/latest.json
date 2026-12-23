@@ -1,79 +1,73 @@
 {
- "updated": "2026-12-23 06:41",
- "date": "2026-12-23",
- "label": "12/23 06:41",
+ "updated": "2026-12-24 06:42",
+ "date": "2026-12-24",
+ "label": "12/24 06:42",
  "items": [
   {
    "cat": "美股",
-   "title": "美股收盤》晶片管制法案衝擊！費半重挫4.57％ 台積電ADR跌逾3％",
-   "url": "https://ec.ltn.com.tw/article/breakingnews/5680952",
-   "src": "自由財經"
+   "title": "〈美股盤後〉美中貿易休兵延長半年！道瓊重返5萬點 輝達強彈逾4%",
+   "url": "https://news.cnyes.com/news/id/6703128",
+   "src": "鉅亨網"
   },
   {
    "cat": "美股",
-   "title": "美股早盤／晶片管制法打斷年末行情 費半重挫5%",
-   "url": "https://money.udn.com/money/story/123398/9956437",
+   "title": "美股收盤》美中貿易休戰延長！道瓊重返5萬點 台積電ADR走揚",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5682147",
+   "src": "自由財經"
+  },
+  {
+   "cat": "期貨",
+   "title": "【盤前】美中貿易休兵美股反攻！台指夜盤飆798點 台股拚止跌",
+   "url": "https://www.setn.com/news/1960773",
+   "src": "三立新聞網"
+  },
+  {
+   "cat": "期貨",
+   "title": "12月23日 期交所夜盤行情",
+   "url": "https://money.udn.com/money/story/11112/9959196",
    "src": "經濟日報"
   },
   {
    "cat": "期貨",
-   "title": "快訊／晶片出口管制衝擊！費半、美光和輝達全崩 台指期挫650點",
-   "url": "https://tw.news.yahoo.com/%E5%BF%AB%E8%A8%8A-%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E8%A1%9D%E6%93%8A-%E8%B2%BB%E5%8D%8A-%E7%BE%8E%E5%85%89%E5%92%8C%E8%BC%9D%E9%81%94%E5%85%A8%E5%B4%A9-%E5%8F%B0%E6%8C%87%E6%9C%9F%E6%8C%AB650%E9%BB%9E-164800691.html",
-   "src": "Yahoo新聞"
-  },
-  {
-   "cat": "期貨",
-   "title": "台指期跌破月線 夜盤延續跌勢",
-   "url": "https://www.ctee.com.tw/news/20261222701451-430202",
-   "src": "工商時報"
-  },
-  {
-   "cat": "期貨",
-   "title": "期貨最新報價12／22期交所夜盤行情",
-   "url": "https://www.ctee.com.tw/news/20261222701798-430202",
-   "src": "工商時報"
+   "title": "輝達發功 台指期夜盤上半場一掃陰霾",
+   "url": "https://udn.com/news/story/7255/9958780",
+   "src": "經濟日報"
   },
   {
    "cat": "國際",
-   "title": "輝達風波後美國會通過晶片出口管制法案 川普擬否決",
-   "url": "https://www.cna.com.tw/news/aopl/202612220028.aspx",
+   "title": "美財長：美中同意貿易休戰延長至明年7月10日",
+   "url": "https://www.cna.com.tw/news/aopl/202612240016.aspx",
    "src": "中央社"
   },
   {
    "cat": "國際",
-   "title": "美祭出口管制重燃晶片戰疑慮 歐股收高不受影響",
-   "url": "https://udn.com/news/story/6811/9956695",
-   "src": "聯合新聞網"
-  },
-  {
-   "cat": "國際",
-   "title": "美強化晶片管制 央行調節台幣仍貶",
-   "url": "https://www.ctee.com.tw/news/20261223700084-439901",
+   "title": "中美貿易休兵再延半年 明年7月到期",
+   "url": "https://www.ctee.com.tw/news/20261224700443-430701",
    "src": "工商時報"
   },
   {
    "cat": "國際",
-   "title": "新台幣貶8.8分 收33.12元",
-   "url": "https://www.cna.com.tw/news/afe/202612220179.aspx",
+   "title": "新台幣升2.4分 收33.096元",
+   "url": "https://www.cna.com.tw/news/afe/202612230212.aspx",
    "src": "中央社"
+  },
+  {
+   "cat": "個股",
+   "title": "信驊報喜 明年Q1營收衝高",
+   "url": "https://www.ctee.com.tw/news/20261224700199-439901",
+   "src": "工商時報"
+  },
+  {
+   "cat": "個股",
+   "title": "台股慘跌逾1400點 外資反手轉買103億元、大舉加碼金融股",
+   "url": "https://news.cnyes.com/news/id/6703083",
+   "src": "鉅亨網"
   },
   {
    "cat": "數據",
-   "title": "比最悲觀預期還差！美12月消費者信心暴跌10.2點 幾乎吐光選後漲幅",
-   "url": "https://tw.stock.yahoo.com/news/%E6%AF%94%E6%9C%80%E6%82%B2%E8%A7%80%E9%A0%90%E6%9C%9F%E9%82%84%E5%B7%AE-%E7%BE%8E12%E6%9C%88%E6%B6%88%E8%B2%BB%E8%80%85%E4%BF%A1%E5%BF%83%E6%9A%B4%E8%B7%8C10-2%E9%BB%9E-%E5%B9%BE%E4%B9%8E%E5%90%90%E5%85%89%E9%81%B8%E5%BE%8C%E6%BC%B2%E5%B9%85-163743872.html",
+   "title": "美上周初領失業金18.1萬人 連兩周低於預期",
+   "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E4%B8%8A%E5%91%A8%E5%88%9D%E9%A0%98%E5%A4%B1%E6%A5%AD%E9%87%9118-1%E8%90%AC%E4%BA%BA-%E9%80%A3%E5%85%A9%E5%91%A8%E4%BD%8E%E6%96%BC%E9%A0%90%E6%9C%9F-140231426.html",
    "src": "Yahoo股市"
-  },
-  {
-   "cat": "個股",
-   "title": "台股重挫853點失守3萬9、月線 台積電跌50元 電子權值股賣壓湧現",
-   "url": "https://money.udn.com/money/story/5607/9955424",
-   "src": "經濟日報"
-  },
-  {
-   "cat": "個股",
-   "title": "12月23日 五件財經大事搶先看",
-   "url": "https://money.udn.com/money/story/5607/9956722",
-   "src": "經濟日報"
   }
  ]
 }
