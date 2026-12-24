@@ -1,7 +1,7 @@
 {
   "revenue": {
     "kind": "revenue",
-    "ts": "2026-12-23T20:25:00",
+    "ts": "2026-12-24T14:39:08",
     "fetch": "latest 2026-11 rows 1990 high12 0 changed False\n",
     "status": "nochange"
   },
@@ -19,9 +19,9 @@
   },
   "material": {
     "kind": "material",
-    "ts": "2026-12-24T07:15:24",
-    "fetch": "wrote 1485 details 5 days 8\n",
-    "status": "pushed"
+    "ts": "2026-12-24T14:15:35",
+    "fetch": "fetch error: Command '['C:\\\\Users\\\\asus\\\\AppData\\\\Local\\\\Python\\\\pythoncore-3.14-64\\\\pythonw.exe', 'D:\\\\APP\\\\旺來新聞站\\\\tools\\\\fetch_material.py', 'D:\\\\APP\\\\_wl_data_clone\\\\material']' timed out after 300 seconds",
+    "status": "nochange"
   },
   "dbupdate": {
     "kind": "dbupdate",
