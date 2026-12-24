@@ -16,8 +16,8 @@ import html as html_mod
 import xml.etree.ElementTree as ET
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SRC = r"D:\APP\研究報告\_log\processed.csv"
-LEGACY_DAILY = r"D:\APP\研究報告\日報"
+SRC = r"F:\Claude\台股情報站\研究報告\_log\processed.csv"
+LEGACY_DAILY = r"F:\Claude\台股情報站\研究報告\日報"
 DST = os.path.join(HERE, "reports.csv")
 STOCK_DIR = os.path.join(HERE, "個股")
 DAILY_DIR = os.path.join(HERE, "日報")

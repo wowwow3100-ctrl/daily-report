@@ -27,7 +27,16 @@ def log(msg):
 
 
 def main():
-    if os.path.exists(os.path.join(HERE, ".watchdog_off")):
+    if os.path.exists(os.path.join(HERE, ".watchdog_off")) or os.path.exists(os.path.join(HERE, ".migrated")):
+        return
+    go = os.path.join(HERE, ".migrate_go")
+    if os.path.exists(go):  # 2026-12-24 搬家到 F:\Claude\台股情報站
+        try:
+            os.remove(go)
+        except OSError:
+            pass
+        subprocess.run([sys.executable, os.path.join(HERE, "tools", "migrate_to_f.py")], cwd=HERE,
+                       creationflags=0x08000000 if os.name == "nt" else 0, timeout=3000)
         return
     try:  # 留個足跡：證明工作排程器有在叫看門狗
         with open(os.path.join(HERE, ".watchdog_last"), "w", encoding="utf-8") as f:

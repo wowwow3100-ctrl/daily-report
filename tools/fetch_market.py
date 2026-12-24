@@ -190,6 +190,8 @@ def sox_info():
 
 BREADTH_FILE = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))),
                             "wanglai-db", "out", "breadth_1000.json")
+if not os.path.exists(BREADTH_FILE):  # 情報站搬到 F 槽後，旺來資料庫還在 D:\APP
+    BREADTH_FILE = r"D:\APP\wanglai-db\out\breadth_1000.json"
 
 
 def breadth_info():

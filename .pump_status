@@ -1,7 +1,7 @@
 {
   "revenue": {
     "kind": "revenue",
-    "ts": "2026-12-24T14:39:08",
+    "ts": "2026-12-24T20:25:03",
     "fetch": "latest 2026-11 rows 1990 high12 0 changed False\n",
     "status": "nochange"
   },
@@ -13,19 +13,19 @@
   },
   "market": {
     "kind": "market",
-    "ts": "2026-12-24T18:30:07",
+    "ts": "2026-12-24T20:23:47",
     "fetch": "no change 2026-12-23\n",
     "status": "nochange"
   },
   "material": {
     "kind": "material",
-    "ts": "2026-12-24T18:22:30",
-    "fetch": "detail fail 910861 code 406 查無相符資料\nwrote 1714 details 49 days 8\n",
-    "status": "pushed"
+    "ts": "2026-12-24T20:23:35",
+    "fetch": "no change 1723\n",
+    "status": "nochange"
   },
   "dbupdate": {
     "kind": "dbupdate",
-    "ts": "2026-12-24T16:20:03",
+    "ts": "2026-12-24T20:00:03",
     "status": "uptodate",
     "fetch": "breadth_1000.json date=2026-12-24"
   }

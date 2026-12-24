@@ -53,7 +53,7 @@ def log(msg):
         pass
 
 
-ALT_REPO = os.path.join(os.path.dirname(HERE), "_wl_main_repo")
+ALT_REPO = os.path.join(os.path.dirname(HERE), "_wl_main_repo_f")
 
 
 def git_env():
@@ -383,7 +383,7 @@ NOWIN = 0x08000000 if os.name == "nt" else 0  # CREATE_NO_WINDOW：pythonw 底�
 # 2026-11-24 改：data 分支改用「獨立 clone」(D:\APP\_wl_data_clone)。舊的 _wl_data_branch 是主 repo 的 worktree，
 # 跟主 repo 共用物件庫；11/22 深夜有一個物件檔和 market/latest.json 在磁碟上壞掉（讀取會回 Function not implemented），
 # 之後融資、重大訊息、資金流向、營收全部抓不了。獨立 clone 不碰那個壞掉的物件庫，再壞也能自己重抓。
-DATA_WT = os.path.join(os.path.dirname(HERE), "_wl_data_clone")
+DATA_WT = os.path.join(os.path.dirname(HERE), "_wl_data_clone_f")
 PUMP_STATUS = os.path.join(HERE, ".pump_status")
 _pump_done = {}
 
@@ -478,6 +478,8 @@ def pump(kind):
 #   週一到週五 14:50 跑；當天的還沒算到就 16:20、19:20、22:20 再試
 # ---------------------------------------------------------------------------
 DB_DIR = os.path.join(os.path.dirname(HERE), "wanglai-db")
+if not os.path.isdir(DB_DIR):  # 情報站搬到 F 槽後，旺來資料庫還在 D:\APP
+    DB_DIR = r"D:\APP\wanglai-db"
 
 
 def spawn_dbupdate(force=False):
@@ -725,13 +727,28 @@ def beat_forever():
 
 
 def main():
+    if os.path.exists(os.path.join(HERE, ".push_stop")):
+        return
     if not take_lock(45 if "--reloaded" in sys.argv else 5):
         return
     import threading
     threading.Thread(target=beat_forever, daemon=True).start()
     log("news push daemon started PID=%d (lock ok)" % os.getpid())
+    try:  # 看門狗排程一律指向這個資料夾的 watchdog.py（搬家後自動修正）
+        exe = sys.executable
+        if exe.lower().endswith("python.exe") and os.path.exists(exe[:-10] + "pythonw.exe"):
+            exe = exe[:-10] + "pythonw.exe"
+        r = subprocess.run(["schtasks", "/change", "/tn", "WanglaiPushWatchdog", "/tr",
+                            '"%s" "%s"' % (exe, os.path.join(HERE, "watchdog.py"))],
+                           capture_output=True, text=True, creationflags=NOWIN if os.name == "nt" else 0, timeout=60)
+        log("watchdog task -> %s rc=%s %s" % (HERE, r.returncode, (r.stderr or r.stdout or "").strip()[:120]))
+    except Exception as e:
+        log("watchdog task update failed: %s" % e)
     while True:
         try:
+            if os.path.exists(os.path.join(HERE, ".push_stop")):  # 搬家用：這份停掉、不再重開
+                log("stop requested (.push_stop), exiting")
+                os._exit(0)
             if os.path.exists(os.path.join(HERE, ".push_restart")):
                 os.remove(os.path.join(HERE, ".push_restart"))
                 log("restart requested")

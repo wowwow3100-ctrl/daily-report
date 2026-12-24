@@ -16,3 +16,7 @@ __pycache__/
 .push_restart
 .watchdog_last
 .watchdog_off
+
+.push_stop
+.migrated
+.migrate_ready
