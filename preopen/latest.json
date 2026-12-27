@@ -1,73 +1,79 @@
 {
- "updated": "2026-12-25 06:41",
- "date": "2026-12-25",
- "label": "12/25 06:41",
+ "updated": "2026-12-28 06:41",
+ "date": "2026-12-28",
+ "label": "12/28 06:41",
  "items": [
   {
    "cat": "美股",
-   "title": "〈美股盤後〉美中貿易休戰推升道瓊漲432點！傳川普擬簽AI晶片管制法",
-   "url": "https://news.cnyes.com/news/id/6704454",
+   "title": "〈美股盤後〉美中貿易休戰推升道瓊漲432點！川普證實將簽AI晶片管制法",
+   "url": "https://m.cnyes.com/news/id/6704454",
    "src": "鉅亨網"
   },
   {
    "cat": "美股",
-   "title": "美中貿易休兵延後 美股平安夜提前收盤走高",
-   "url": "https://www.worldjournal.com/wj/story/121477/9961503",
-   "src": "世界日報"
-  },
-  {
-   "cat": "美股",
-   "title": "美股今晚提早收盤！耶誕行情勝率逾76%卻連三年落空 今年能破咒？",
-   "url": "https://money.udn.com/money/story/123398/9959489",
+   "title": "美股收盤／耶誕行情來了？標普六天漲6.6%創紀錄 川普將簽晶片管制法",
+   "url": "https://money.udn.com/money/story/123398/9961588",
    "src": "經濟日報"
   },
   {
-   "cat": "ADR",
-   "title": "美股收盤》迎耶誕行情！道瓊上漲432點 台積電ADR反跌",
-   "url": "https://ec.ltn.com.tw/article/breakingnews/5683280",
-   "src": "自由財經"
-  },
-  {
-   "cat": "期貨",
-   "title": "川普將簽晶片管制！美股費半逆勢收黑 台指期高點急殺758點",
-   "url": "https://www.ettoday.net/news/20261225/3294515.htm",
-   "src": "ETtoday"
-  },
-  {
-   "cat": "國際",
-   "title": "〈陸股盤後〉 中國宣布美中貿易休兵再延半年 三大指數走高",
-   "url": "https://news.cnyes.com/news/id/6703428",
-   "src": "鉅亨網"
-  },
-  {
-   "cat": "國際",
-   "title": "新台幣升5.3分 收33.043元",
-   "url": "https://www.cna.com.tw/news/afe/202612240209.aspx",
-   "src": "中央社"
-  },
-  {
-   "cat": "數據",
-   "title": "美國最新一週初領失業救濟金人數持平於18.1萬人，略低於預估",
-   "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B%E6%9C%80%E6%96%B0-%E9%80%B1%E5%88%9D%E9%A0%98%E5%A4%B1%E6%A5%AD%E6%95%91%E6%BF%9F%E9%87%91%E4%BA%BA%E6%95%B8%E6%8C%81%E5%B9%B3%E6%96%BC18-1%E8%90%AC%E4%BA%BA-%E7%95%A5%E4%BD%8E%E6%96%BC%E9%A0%90%E4%BC%B0-005518764.html",
+   "cat": "美股",
+   "title": "《商傳媒｜美財經一週大事》通膨高掛下的美股年末反彈脆弱難續",
+   "url": "https://tw.stock.yahoo.com/news/2026-12-28-%E5%95%86%E5%82%B3%E5%AA%92-%E7%BE%8E%E8%B2%A1%E7%B6%93-165328099.html",
    "src": "Yahoo股市"
   },
   {
-   "cat": "個股",
-   "title": "台積電上漲55元 台股收漲768點站穩38000點大關",
-   "url": "https://money.udn.com/money/story/5607/9960239",
-   "src": "經濟日報"
+   "cat": "ADR",
+   "title": "川普突簽晶片禁令ADR收黑！便宜台積電來了？",
+   "url": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E7%AA%81%E7%B0%BD%E6%99%B6%E7%89%87%E7%A6%81%E4%BB%A4adr%E6%94%B6%E9%BB%91-%E4%BE%BF%E5%AE%9C%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BE%86%E4%BA%86-%E5%85%A7%E8%A1%8C%E5%8F%8D%E6%8F%AD%E6%9C%80%E5%A4%A7%E8%8B%A6%E4%B8%BB%E5%8F%A6%E6%9C%89%E5%85%B6%E4%BA%BA-%E6%95%A3%E6%88%B6%E5%8D%BB%E5%96%8A-%E5%91%A8-015802735.html",
+   "src": "Yahoo股市"
   },
   {
-   "cat": "個股",
-   "title": "台積電、聯發科帶頭 台股早盤止跌反攻 和大、宸曜等機器人概念股向前衝",
-   "url": "https://www.ctee.com.tw/news/20261224700684-430201",
+   "cat": "期貨",
+   "title": "【盤前】川普傳將簽AI晶片管制法！台指期跌299點 台股反彈恐遇亂流",
+   "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E5%B7%9D%E6%99%AE%E5%82%B3%E5%B0%87%E7%B0%BDai%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95-%E5%8F%B0%E6%8C%87%E6%9C%9F%E8%B7%8C299%E9%BB%9E-%E5%8F%B0%E8%82%A1%E5%8F%8D%E5%BD%88%E6%81%90%E9%81%87%E4%BA%82%E6%B5%81-222600687.html",
+   "src": "Yahoo新聞"
+  },
+  {
+   "cat": "期貨",
+   "title": "川普要簽晶片禁令 台指期夜盤翻黑 台股下周警戒？",
+   "url": "https://www.ctee.com.tw/news/20261225700407-430201",
    "src": "工商時報"
   },
   {
+   "cat": "國際",
+   "title": "川普態度逆轉！表態將簽晶片出口管制法案 留下執行鬆綁伏筆",
+   "url": "https://www.ctee.com.tw/news/20261226700019-439901",
+   "src": "工商時報"
+  },
+  {
+   "cat": "國際",
+   "title": "俄烏48小時耶誕節停火落幕 和平談判仍陷僵局",
+   "url": "https://www.cna.com.tw/news/aopl/202612260007.aspx",
+   "src": "中央社"
+  },
+  {
    "cat": "個股",
-   "title": "聯發科蔡力行入選最佳CEO…帶領公司由手機晶片跨足AI",
-   "url": "https://udn.com/news/story/7240/9961329",
-   "src": "聯合新聞網"
+   "title": "台股封關週來了！緊盯15件大事、12檔個股",
+   "url": "https://inews.setn.com/news/1962410",
+   "src": "三立新聞"
+  },
+  {
+   "cat": "個股",
+   "title": "下周封關倒數4天！別管外資放假 「這6檔題材股」誰能扛跨年？",
+   "url": "https://www.chinatimes.com/realtimenews/20261227000053-260410",
+   "src": "中時新聞網"
+  },
+  {
+   "cat": "數據",
+   "title": "12月28日 五件財經大事搶先看",
+   "url": "https://money.udn.com/money/story/5607/9965361",
+   "src": "經濟日報"
+  },
+  {
+   "cat": "數據",
+   "title": "美上周初領失業金18.1萬人 連兩周低於預期",
+   "url": "https://news.cnyes.com/news/id/6703162",
+   "src": "鉅亨網"
   }
  ]
 }
