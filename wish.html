@@ -208,6 +208,70 @@
   @keyframes sbGlow{0%,100%{opacity:.9;transform:scale(1)}50%{opacity:1;transform:scale(1.07)}}
   @media (max-width:560px){.seabn{min-height:340px}.sb-txt{padding:20px 18px 0}.sb-txt b{font-size:1.8rem}.sb-isle{width:150px;right:-10px;bottom:100px}.sb-boat{left:46%;width:50px;height:50px}.sb-sun{width:64px;height:64px;right:8%;top:18px}.sb-cta{left:18px}}
   @media (prefers-reduced-motion:reduce){.sb-wave,.sb-boat,.sb-sun{animation:none}}
+  /* 旺來開運所橫幅（墨曆：羅盤＋逐月運勢線） */
+  .fatebn{position:relative;display:block;overflow:hidden;text-decoration:none;margin:0 0 22px;min-height:316px;border-radius:24px;color:#eee5d3;isolation:isolate;
+    background:radial-gradient(95% 62% at 78% -8%,rgba(200,54,31,.42),transparent 70%),radial-gradient(70% 60% at -8% 108%,rgba(201,164,92,.13),transparent 62%),linear-gradient(180deg,#1a0b09 0%,#0d0807 58%,#080605 100%);
+    box-shadow:0 22px 48px -22px rgba(20,4,2,.95),0 0 0 1px rgba(201,164,92,.5) inset;transition:transform .25s,box-shadow .25s;}
+  .fatebn::before{content:"";position:absolute;inset:7px;border:1px solid rgba(201,164,92,.22);border-radius:18px;pointer-events:none;z-index:-1;}
+  .fatebn:hover{transform:translateY(-3px);box-shadow:0 28px 56px -22px rgba(20,4,2,1),0 0 0 1px rgba(239,211,148,.85) inset;}
+  .fb-dust{position:absolute;inset:0;z-index:-1;pointer-events:none;animation:fbTwk 3.6s ease-in-out infinite alternate;
+    background-image:radial-gradient(1.6px 1.6px at 9% 16%,#f2cd7b,transparent),radial-gradient(1.2px 1.2px at 34% 9%,#f2cd7b,transparent),radial-gradient(1.4px 1.4px at 55% 20%,#fff3cf,transparent),radial-gradient(1.2px 1.2px at 20% 58%,#f2cd7b,transparent),radial-gradient(1.5px 1.5px at 64% 50%,#f2cd7b,transparent);}
+  .fb-dust.d2{animation-duration:5.2s;animation-delay:-2s;
+    background-image:radial-gradient(1.3px 1.3px at 15% 34%,#fff3cf,transparent),radial-gradient(1.6px 1.6px at 44% 30%,#f2cd7b,transparent),radial-gradient(1.2px 1.2px at 70% 66%,#f2cd7b,transparent),radial-gradient(1.4px 1.4px at 28% 82%,#f2cd7b,transparent),radial-gradient(1.2px 1.2px at 90% 58%,#fff3cf,transparent);}
+  .fb-dial{position:absolute;right:44px;top:6px;width:186px;height:186px;z-index:-1;}
+  .fb-dial svg{position:absolute;inset:0;width:100%;height:100%;}
+  .fb-r1{animation:fbSpin 90s linear infinite;}
+  .fb-r2{animation:fbSpin 60s linear infinite reverse;}
+  .fb-seal{position:absolute;left:50%;top:50%;width:27%;height:27%;margin:-13.5% 0 0 -13.5%;display:flex;align-items:center;justify-content:center;border-radius:13%;
+    font-family:"Noto Serif TC","Noto Serif CJK TC","Songti TC",PMingLiU,serif;font-weight:900;font-size:30px;line-height:1;color:#fbe9cf;
+    background:linear-gradient(155deg,#d8492f 0%,#b3281b 55%,#96200f 100%);
+    box-shadow:0 0 0 2px #b3281b inset,0 0 0 3.5px rgba(251,233,207,.82) inset,0 8px 22px -6px rgba(200,54,31,.8);
+    transform:rotate(-6deg);animation:fbSeal 11s ease-in-out infinite;}
+  .fb-chart{position:absolute;left:0;right:0;bottom:0;height:134px;z-index:-1;}
+  .fb-chart svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;}
+  .fb-line,.fb-glow{stroke-dasharray:1;stroke-dashoffset:0;animation:fbDraw 11s linear infinite;}
+  .fb-drop{animation:fbFade 11s linear infinite;}
+  .fb-chart>i{position:absolute;width:9px;height:9px;border-radius:50%;background:#14100d;border:2px solid #f2cd7b;box-shadow:0 0 8px rgba(242,205,123,.7);
+    transform:translate(-50%,-50%);animation:fbM1 11s linear infinite;}
+  .fb-chart>i.pk{width:12px;height:12px;background:#d8492f;border-color:#ffd9c2;box-shadow:0 0 0 5px rgba(216,73,47,.22),0 0 16px rgba(216,73,47,.95);}
+  .fb-pk{position:absolute;margin:-31px 0 0 -44px;font-family:"Noto Serif TC","Noto Serif CJK TC","Songti TC",PMingLiU,serif;font-size:.8rem;font-weight:900;letter-spacing:2px;color:#ff8a6c;
+    text-shadow:0 1px 6px rgba(0,0,0,.8);white-space:nowrap;animation:fbPk 11s linear infinite;}
+  .fb-mon{position:absolute;left:0;right:0;top:69%;height:14px;animation:fbFade 11s linear infinite;}
+  .fb-mon u{position:absolute;transform:translateX(-50%);text-decoration:none;font-size:.6rem;line-height:1;color:#a8946a;white-space:nowrap;}
+  .fb-txt{position:relative;display:flex;flex-direction:column;gap:6px;padding:26px 26px 146px;max-width:520px;}
+  .fb-txt small{font-size:.74rem;letter-spacing:4px;color:#e0b96a;font-weight:800;}
+  .fb-txt b{align-self:flex-start;font-family:"Noto Serif TC","Noto Serif CJK TC","Songti TC",PMingLiU,serif;font-size:2.3rem;font-weight:900;letter-spacing:4px;line-height:1.15;
+    background:linear-gradient(180deg,#fbeec6 8%,#e3bf73 52%,#b98f43 96%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#efd394;
+    filter:drop-shadow(0 3px 10px rgba(0,0,0,.55));}
+  .fb-txt>span{font-size:.92rem;line-height:1.7;color:rgba(240,231,212,.94);text-shadow:0 1px 6px rgba(0,0,0,.7);}
+  .fb-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px;}
+  .fb-tags i{font-style:normal;font-size:.74rem;font-weight:700;color:#f3dfae;padding:3px 10px;border-radius:999px;background:rgba(201,164,92,.12);border:1px solid rgba(201,164,92,.42);}
+  .fb-cta{position:absolute;left:26px;bottom:30px;font-style:normal;font-weight:900;font-size:.95rem;color:#2a0d07;background:linear-gradient(180deg,#fff0c0,#e9bd5c);padding:9px 20px;border-radius:999px;box-shadow:0 8px 20px -8px rgba(0,0,0,.7),0 0 0 1px rgba(255,255,255,.35) inset;}
+  .fb-cta i{font-style:normal;display:inline-block;transition:transform .25s;}
+  .fatebn:hover .fb-cta i{transform:translateX(5px);}
+  .fb-note{position:absolute;right:18px;bottom:10px;font-size:.66rem;color:rgba(232,220,196,.78);}
+  @keyframes fbSpin{to{transform:rotate(360deg);}}
+  @keyframes fbTwk{from{opacity:.25}to{opacity:.95}}
+  @keyframes fbDraw{0%,5%{stroke-dashoffset:1;opacity:1}47%,88%{stroke-dashoffset:0;opacity:1}95%,100%{stroke-dashoffset:0;opacity:0}}
+  @keyframes fbFade{0%,2%{opacity:0}9%,88%{opacity:1}95%,100%{opacity:0}}
+  @keyframes fbM1{0%,23.5%{opacity:0;transform:translate(-50%,-50%) scale(.2)}25.7%{opacity:1;transform:translate(-50%,-50%) scale(1.7)}28.5%,88%{opacity:1;transform:translate(-50%,-50%) scale(1)}95%,100%{opacity:0;transform:translate(-50%,-50%) scale(1)}}
+  @keyframes fbM2{0%,27.5%{opacity:0;transform:translate(-50%,-50%) scale(.2)}29.7%{opacity:1;transform:translate(-50%,-50%) scale(1.7)}32.5%,88%{opacity:1;transform:translate(-50%,-50%) scale(1)}95%,100%{opacity:0;transform:translate(-50%,-50%) scale(1)}}
+  @keyframes fbM3{0%,31.6%{opacity:0;transform:translate(-50%,-50%) scale(.2)}33.8%{opacity:1;transform:translate(-50%,-50%) scale(1.7)}36.6%,88%{opacity:1;transform:translate(-50%,-50%) scale(1)}95%,100%{opacity:0;transform:translate(-50%,-50%) scale(1)}}
+  @keyframes fbM4{0%,35.9%{opacity:0;transform:translate(-50%,-50%) scale(.2)}38.1%{opacity:1;transform:translate(-50%,-50%) scale(1.7)}40.9%,88%{opacity:1;transform:translate(-50%,-50%) scale(1)}95%,100%{opacity:0;transform:translate(-50%,-50%) scale(1)}}
+  @keyframes fbM5{0%,40.1%{opacity:0;transform:translate(-50%,-50%) scale(.2)}42.3%{opacity:1;transform:translate(-50%,-50%) scale(1.7)}45.1%,88%{opacity:1;transform:translate(-50%,-50%) scale(1)}95%,100%{opacity:0;transform:translate(-50%,-50%) scale(1)}}
+  @keyframes fbM6{0%,44.6%{opacity:0;transform:translate(-50%,-50%) scale(.2)}46.8%{opacity:1;transform:translate(-50%,-50%) scale(1.7)}49.6%,88%{opacity:1;transform:translate(-50%,-50%) scale(1)}95%,100%{opacity:0;transform:translate(-50%,-50%) scale(1)}}
+  @keyframes fbPk{0%,45.6%{opacity:0;transform:translateY(6px)}49.6%,88%{opacity:1;transform:none}95%,100%{opacity:0;transform:none}}
+  @keyframes fbSeal{0%,45.6%{transform:rotate(-6deg) scale(1)}47.1%{transform:rotate(-6deg) scale(1.2)}49.6%{transform:rotate(-6deg) scale(.94)}52.1%,100%{transform:rotate(-6deg) scale(1)}}
+  @media (max-width:560px){.fatebn{min-height:0}.fb-txt{padding:20px 18px 142px}.fb-txt b{font-size:1.8rem;letter-spacing:3px}.fb-txt small{letter-spacing:3px}
+    .fb-dial{width:156px;height:156px;right:-30px;top:-30px;-webkit-mask-image:linear-gradient(180deg,#000 60%,transparent 92%);mask-image:linear-gradient(180deg,#000 60%,transparent 92%);}
+    .fb-seal{font-size:25px}.fb-cta{left:18px;padding:9px 17px}.fb-note{right:14px}}
+  /* 字級調大（大／特大／長輩）：按鈕變寬，曲線改疊在按鈕上面，小字移到左下 */
+  html:not([data-size=std]) .fb-chart{bottom:calc(2.82rem + 38px);}
+  html:not([data-size=std]) .fb-txt{padding-bottom:calc(2.82rem + 180px);}
+  html:not([data-size=std]) .fb-txt small{letter-spacing:1px;max-width:calc(100% - 104px);}
+  html:not([data-size=std]) .fb-cta{bottom:calc(1.2rem + 14px);}
+  html:not([data-size=std]) .fb-note{left:18px;right:auto;bottom:8px;}
+  @media (prefers-reduced-motion:reduce){.fb-dust,.fb-r1,.fb-r2,.fb-seal,.fb-line,.fb-glow,.fb-drop,.fb-chart>i,.fb-pk,.fb-mon{animation:none!important}}
   .sister .sbox+.sbox{margin-top:10px;}
   .sbox.life{border-color:rgba(76,175,110,.55);}
   .sbox.life b,.sbox.life em{color:#4caf6e;}
@@ -312,6 +376,28 @@
     <span class="sb-note">工具介紹，並非投資建議</span>
   </a>
 
+  <a class="fatebn" href="https://aboutlife-production.up.railway.app/" target="_blank" rel="noopener" aria-label="打開旺來開運所：2027 上半年運勢">
+    <span class="fb-dust d1" aria-hidden="true"></span><span class="fb-dust d2" aria-hidden="true"></span>
+    <span class="fb-dial" aria-hidden="true">
+      <svg class="fb-r1" viewBox="0 0 240 240" aria-hidden="true"><g font-family="'Noto Serif TC','Noto Serif CJK TC','Songti TC',PMingLiU,serif" font-size="14" font-weight="700" text-anchor="middle" fill="#efd394"><circle cx="120" cy="120" r="116" fill="none" stroke="#c9a45c" stroke-width=".7" opacity=".55"/><circle cx="120" cy="120" r="89" fill="none" stroke="#c9a45c" stroke-width=".7" opacity=".7"/><text x="120" y="23" transform="rotate(0 120 120)">星</text><path d="M120 4.5V30.5" transform="rotate(15 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(30 120 120)">肖</text><path d="M120 4.5V30.5" transform="rotate(45 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(60 120 120)">名</text><path d="M120 4.5V30.5" transform="rotate(75 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(90 120 120)">數</text><path d="M120 4.5V30.5" transform="rotate(105 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(120 120 120)">八</text><path d="M120 4.5V30.5" transform="rotate(135 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(150 120 120)">紫</text><path d="M120 4.5V30.5" transform="rotate(165 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(180 120 120)">圖</text><path d="M120 4.5V30.5" transform="rotate(195 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(210 120 120)">誕</text><path d="M120 4.5V30.5" transform="rotate(225 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(240 120 120)">血</text><path d="M120 4.5V30.5" transform="rotate(255 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(270 120 120)">牌</text><path d="M120 4.5V30.5" transform="rotate(285 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(300 120 120)">運</text><path d="M120 4.5V30.5" transform="rotate(315 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(330 120 120)">智</text><path d="M120 4.5V30.5" transform="rotate(345 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/></g></svg>
+      <svg class="fb-r2" viewBox="0 0 240 240" aria-hidden="true"><circle cx="120" cy="120" r="79" fill="none" stroke="#c9a45c" stroke-width="5" stroke-dasharray=".9 7.373" opacity=".7"/><circle cx="120" cy="120" r="79" fill="none" stroke="#efd394" stroke-width="9" stroke-dasharray="1.2 40.164" opacity=".8"/><circle cx="120" cy="120" r="68" fill="none" stroke="#c9a45c" stroke-width=".7" opacity=".6"/><circle cx="120" cy="120" r="54" fill="none" stroke="#c9a45c" stroke-width=".6" stroke-dasharray="2 4" opacity=".45"/><path d="M120 47.5l3.4 4.5-3.4 4.5-3.4-4.5z" transform="rotate(0 120 120)" fill="#efd394"/><path d="M120 47.5l3.4 4.5-3.4 4.5-3.4-4.5z" transform="rotate(90 120 120)" fill="#efd394"/><path d="M120 47.5l3.4 4.5-3.4 4.5-3.4-4.5z" transform="rotate(180 120 120)" fill="#efd394"/><path d="M120 47.5l3.4 4.5-3.4 4.5-3.4-4.5z" transform="rotate(270 120 120)" fill="#efd394"/></svg>
+      <span class="fb-seal">旺</span>
+    </span>
+    <span class="fb-chart" aria-hidden="true">
+      <svg viewBox="0 0 600 134" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#c9a45c" stroke-width="1" opacity=".5"><path d="M252 88 H590"/><path d="M276 88v-5"/><path d="M334 88v-5"/><path d="M392 88v-5"/><path d="M450 88v-5"/><path d="M508 88v-5"/><path d="M566 88v-5"/></g><g class="fb-drop" fill="none" stroke="#c9a45c" stroke-width="1" stroke-dasharray="2 3" opacity=".3"><path d="M276 66V82"/><path d="M334 54V82"/><path d="M392 70V82"/><path d="M450 46V82"/><path d="M508 58V82"/><path d="M566 24V82"/></g><path class="fb-glow" d="M0 46C33.3 44.0 33.3 37.3 100 40C166.7 42.7 141.3 47.3 200 54C258.7 60.7 231.3 62.0 276 60C320.7 58.0 295.3 46.7 334 48C372.7 49.3 353.3 66.7 392 64C430.7 61.3 411.3 44.0 450 40C488.7 36.0 469.3 59.3 508 52C546.7 44.7 535.3 30.0 566 18C596.7 6.0 588.7 16.7 600 16" fill="none" stroke="#f2cd7b" stroke-width="7" stroke-linecap="round" pathLength="1" stroke-opacity=".16"/><path class="fb-line" d="M0 46C33.3 44.0 33.3 37.3 100 40C166.7 42.7 141.3 47.3 200 54C258.7 60.7 231.3 62.0 276 60C320.7 58.0 295.3 46.7 334 48C372.7 49.3 353.3 66.7 392 64C430.7 61.3 411.3 44.0 450 40C488.7 36.0 469.3 59.3 508 52C546.7 44.7 535.3 30.0 566 18C596.7 6.0 588.7 16.7 600 16" fill="none" stroke="#f2cd7b" stroke-width="2.2" stroke-linecap="round" pathLength="1"/></svg>
+      <i style="left:46.00%;top:44.78%;animation-name:fbM1"></i><i style="left:55.67%;top:35.82%;animation-name:fbM2"></i><i style="left:65.33%;top:47.76%;animation-name:fbM3"></i><i style="left:75.00%;top:29.85%;animation-name:fbM4"></i><i style="left:84.67%;top:38.81%;animation-name:fbM5"></i><i class="pk" style="left:94.33%;top:13.43%;animation-name:fbM6"></i><b class="fb-pk" style="left:94.33%;top:13.43%">旺月</b>
+      <span class="fb-mon"><u style="left:46.00%">1月</u><u style="left:55.67%">2月</u><u style="left:65.33%">3月</u><u style="left:75.00%">4月</u><u style="left:84.67%">5月</u><u style="left:94.33%">6月</u></span>
+    </span>
+    <span class="fb-txt">
+      <small>2027 丁未羊年．上半年運勢</small>
+      <b>旺來開運所</b>
+      <span>輸入生辰，八字、紫微、星座等十二門一次合參。上半年哪個月最旺，一條線看懂。</span>
+      <span class="fb-tags"><i>十二門合參</i><i>逐月運勢曲線</i><i>每日塔羅</i><i>資料不上傳</i></span>
+    </span>
+    <em class="fb-cta">開始問命 <i>→</i></em>
+    <span class="fb-note">僅供娛樂參考，非投資建議</span>
+  </a>
+
   <div class="intro">
     <div class="big">🌠 這裡是許願池</div>
     <p>想多看哪檔個股的整理？想要什麼新功能？哪裡看不順眼、字太小、顏色太醜？通通寫下來丟進池子。</p>
@@ -335,15 +421,6 @@
   <div id="thanks">
     <div class="t1">✨ 旺來收到你的願望了！</div>
     <div class="t2">每一則都會親自看。想再許一個？等 60 秒再丟一枚金幣進來。</div>
-  </div>
-
-  <div class="sister">
-    <div class="st">旺來的其他小站</div>
-    <a class="sbox" href="https://aboutlife-production.up.railway.app/" target="_blank" rel="noopener">
-      <b>旺來開運所 About Life</b>
-      <span>星座・生肖・姓名學・生命靈數・八字五行・每日塔羅，免費線上命理分析（僅供娛樂參考）</span>
-      <em>去逛逛 →</em>
-    </a>
   </div>
 
   <footer>
