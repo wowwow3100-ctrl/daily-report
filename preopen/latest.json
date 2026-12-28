@@ -1,79 +1,73 @@
 {
- "updated": "2026-12-28 06:41",
- "date": "2026-12-28",
- "label": "12/28 06:41",
+ "updated": "2026-12-29 06:41",
+ "date": "2026-12-29",
+ "label": "12/29 06:41",
  "items": [
   {
    "cat": "美股",
-   "title": "〈美股盤後〉美中貿易休戰推升道瓊漲432點！川普證實將簽AI晶片管制法",
-   "url": "https://m.cnyes.com/news/id/6704454",
+   "title": "〈美股盤後〉川普放行晶片管制法案 美軍空襲古巴 那指跌近0.4% 費半逆勢收漲",
+   "url": "https://news.cnyes.com/news/id/6707032",
    "src": "鉅亨網"
   },
   {
    "cat": "美股",
-   "title": "美股收盤／耶誕行情來了？標普六天漲6.6%創紀錄 川普將簽晶片管制法",
-   "url": "https://money.udn.com/money/story/123398/9961588",
-   "src": "經濟日報"
+   "title": "美空襲古巴、晶片出口管制 美股3大指數收黑",
+   "url": "https://www.ettoday.net/news/20261229/3296197.htm",
+   "src": "ETtoday"
   },
   {
    "cat": "美股",
-   "title": "《商傳媒｜美財經一週大事》通膨高掛下的美股年末反彈脆弱難續",
-   "url": "https://tw.stock.yahoo.com/news/2026-12-28-%E5%95%86%E5%82%B3%E5%AA%92-%E7%BE%8E%E8%B2%A1%E7%B6%93-165328099.html",
-   "src": "Yahoo股市"
+   "title": "美空襲古巴、晶片法案風波不斷 美股收黑、稀土股大漲",
+   "url": "https://worldjournal.com/wj/story/121477/9967505",
+   "src": "世界日報"
+  },
+  {
+   "cat": "期貨",
+   "title": "快新聞／費半逆勢漲助攻！台指期夜盤V轉狂飆收漲644點 台股今反彈有望",
+   "url": "https://www.ftvnews.com.tw/news/detail/2026C29W0068",
+   "src": "民視新聞"
   },
   {
    "cat": "ADR",
-   "title": "川普突簽晶片禁令ADR收黑！便宜台積電來了？",
-   "url": "https://tw.stock.yahoo.com/news/%E5%B7%9D%E6%99%AE%E7%AA%81%E7%B0%BD%E6%99%B6%E7%89%87%E7%A6%81%E4%BB%A4adr%E6%94%B6%E9%BB%91-%E4%BE%BF%E5%AE%9C%E5%8F%B0%E7%A9%8D%E9%9B%BB%E4%BE%86%E4%BA%86-%E5%85%A7%E8%A1%8C%E5%8F%8D%E6%8F%AD%E6%9C%80%E5%A4%A7%E8%8B%A6%E4%B8%BB%E5%8F%A6%E6%9C%89%E5%85%B6%E4%BA%BA-%E6%95%A3%E6%88%B6%E5%8D%BB%E5%96%8A-%E5%91%A8-015802735.html",
-   "src": "Yahoo股市"
-  },
-  {
-   "cat": "期貨",
-   "title": "【盤前】川普傳將簽AI晶片管制法！台指期跌299點 台股反彈恐遇亂流",
-   "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E5%B7%9D%E6%99%AE%E5%82%B3%E5%B0%87%E7%B0%BDai%E6%99%B6%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95-%E5%8F%B0%E6%8C%87%E6%9C%9F%E8%B7%8C299%E9%BB%9E-%E5%8F%B0%E8%82%A1%E5%8F%8D%E5%BD%88%E6%81%90%E9%81%87%E4%BA%82%E6%B5%81-222600687.html",
-   "src": "Yahoo新聞"
-  },
-  {
-   "cat": "期貨",
-   "title": "川普要簽晶片禁令 台指期夜盤翻黑 台股下周警戒？",
-   "url": "https://www.ctee.com.tw/news/20261225700407-430201",
-   "src": "工商時報"
-  },
-  {
-   "cat": "國際",
-   "title": "川普態度逆轉！表態將簽晶片出口管制法案 留下執行鬆綁伏筆",
-   "url": "https://www.ctee.com.tw/news/20261226700019-439901",
-   "src": "工商時報"
-  },
-  {
-   "cat": "國際",
-   "title": "俄烏48小時耶誕節停火落幕 和平談判仍陷僵局",
-   "url": "https://www.cna.com.tw/news/aopl/202612260007.aspx",
-   "src": "中央社"
-  },
-  {
-   "cat": "個股",
-   "title": "台股封關週來了！緊盯15件大事、12檔個股",
-   "url": "https://inews.setn.com/news/1962410",
-   "src": "三立新聞"
-  },
-  {
-   "cat": "個股",
-   "title": "下周封關倒數4天！別管外資放假 「這6檔題材股」誰能扛跨年？",
-   "url": "https://www.chinatimes.com/realtimenews/20261227000053-260410",
+   "title": "川普突襲古巴！台指期夜盤急跌近500點 台積電ADR盤前重摔",
+   "url": "https://chinatimes.com/realtimenews/20261228003266-260410",
    "src": "中時新聞網"
   },
   {
-   "cat": "數據",
-   "title": "12月28日 五件財經大事搶先看",
-   "url": "https://money.udn.com/money/story/5607/9965361",
-   "src": "經濟日報"
+   "cat": "國際",
+   "title": "華爾街押注1月再升息1碼 聯準會會議紀錄成本週焦點",
+   "url": "https://news.pchome.com.tw/finance/sunmedia/20261228/index-79841187021274329003.html",
+   "src": "PChome新聞"
+  },
+  {
+   "cat": "國際",
+   "title": "〈台幣〉交投清淡收33.031元 升值1.2分",
+   "url": "https://news.cnyes.com/news/id/6706641",
+   "src": "鉅亨網"
   },
   {
    "cat": "數據",
-   "title": "美上周初領失業金18.1萬人 連兩周低於預期",
-   "url": "https://news.cnyes.com/news/id/6703162",
+   "title": "〈台股盤前要聞〉景氣燈號連12紅惟明年需觀察三大變數、00929換血聚焦半導體",
+   "url": "https://news.cnyes.com/news/id/6707040",
    "src": "鉅亨網"
+  },
+  {
+   "cat": "個股",
+   "title": "凌巨將於30日舉行線上法說會",
+   "url": "https://money.udn.com/money/story/5612/9966817",
+   "src": "經濟日報"
+  },
+  {
+   "cat": "個股",
+   "title": "伸興接單看到下季",
+   "url": "https://money.udn.com/money/story/5710/9967158",
+   "src": "經濟日報"
+  },
+  {
+   "cat": "個股",
+   "title": "新漢11月每股賺0.44元",
+   "url": "https://money.udn.com/money/story/11074/9967047",
+   "src": "經濟日報"
   }
  ]
 }
