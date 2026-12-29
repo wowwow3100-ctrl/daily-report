@@ -13,9 +13,9 @@
   },
   "market": {
     "kind": "market",
-    "ts": "2026-12-29T15:40:00",
-    "fetch": "no change 2026-12-28\n",
-    "status": "nochange"
+    "ts": "2026-12-29T16:39:57",
+    "fetch": "extra wrote cross.json 2879\nextra wrote year_2026.json 7325\nno change 2026-12-28\n",
+    "status": "pushed"
   },
   "material": {
     "kind": "material",

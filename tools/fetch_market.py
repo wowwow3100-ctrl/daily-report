@@ -214,9 +214,44 @@ def breadth_info():
     return out
 
 
+def publish_extras(outdir):
+    """2026-12-29 加：旺來資料庫（daily_breadth.py v1.1）另外算好的兩份，原樣帶上 data 分支：
+      cross_1000.json → market/cross.json        生命線日榜（今天站回／跌破名單），首頁 wl-cross.js 讀
+      year_YYYY.json  → market/year_YYYY.json    年度回顧，review2026.html 讀
+    內容沒變就不重寫；任何一份出錯只印訊息，不影響下面的大盤數字。"""
+    src_dir = os.path.dirname(BREADTH_FILE)
+    jobs = [("cross_1000.json", "cross.json")]
+    try:
+        for fn in sorted(os.listdir(src_dir)):
+            if fn.startswith("year_") and fn.endswith(".json"):
+                jobs.append((fn, fn))
+    except OSError:
+        pass
+    for src_name, dst_name in jobs:
+        try:
+            src = os.path.join(src_dir, src_name)
+            if not os.path.exists(src):
+                continue
+            with open(src, encoding="utf-8") as f:
+                txt = json.dumps(json.load(f), ensure_ascii=False, separators=(",", ":"))
+            dst = os.path.join(outdir, dst_name)
+            try:
+                with open(dst, encoding="utf-8") as f:
+                    old = f.read()
+            except OSError:
+                old = None
+            if old != txt:
+                with open(dst, "w", encoding="utf-8") as f:
+                    f.write(txt)
+                print("extra wrote", dst_name, len(txt))
+        except Exception as e:
+            print("extra fail", src_name, e)
+
+
 def main():
     outdir = sys.argv[1] if len(sys.argv) > 1 else "market"
     os.makedirs(outdir, exist_ok=True)
+    publish_extras(outdir)
     now = datetime.now(TW)
     res = {"updated": now.strftime("%Y-%m-%d %H:%M")}
     day = None
