@@ -272,6 +272,92 @@
   html:not([data-size=std]) .fb-cta{bottom:calc(1.2rem + 14px);}
   html:not([data-size=std]) .fb-note{left:18px;right:auto;bottom:8px;}
   @media (prefers-reduced-motion:reduce){.fb-dust,.fb-r1,.fb-r2,.fb-seal,.fb-line,.fb-glow,.fb-drop,.fb-chart>i,.fb-pk,.fb-mon{animation:none!important}}
+  /* 旺來生態鏈：四張圖卡排成一排左右滑 */
+  .eco{margin:0 0 18px;}
+  .eco-hd{display:flex;align-items:baseline;gap:10px;margin:2px 2px 8px;}
+  .eco-hd b{font-size:.95rem;font-weight:900;letter-spacing:2px;color:var(--gold);}
+  .eco-hd span{font-size:.74rem;color:var(--muted);margin-right:auto;}
+  .eco-arr{display:none;cursor:pointer;width:34px;height:34px;border-radius:50%;border:1px solid var(--gold-dim);background:var(--card);color:var(--gold);font-size:1.2rem;line-height:1;font-family:inherit;}
+  .eco-arr:hover{border-color:var(--gold);}
+  .eco-row{position:relative;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain;
+    scrollbar-width:none;margin:0 -12px;padding:6px 12px 16px;scroll-padding:0 12px;}
+  .eco-row::-webkit-scrollbar{display:none;}
+  .eco-row>a{flex:0 0 86%;max-width:440px;margin:0;scroll-snap-align:center;min-height:372px;}
+  .eco-row>a.off,.eco-row>a.off *{animation-play-state:paused!important;}
+  .eco-dots{display:flex;justify-content:center;gap:7px;margin-top:-4px;}
+  .eco-dots button{width:7px;height:7px;padding:0;border:none;border-radius:999px;background:var(--line);cursor:pointer;transition:width .25s,background .25s;}
+  .eco-dots button.on{width:22px;background:var(--gold);}
+  @media (min-width:760px){html:not(.mob) .eco-arr{display:inline-block;}html:not(.mob) .eco-row>a{flex-basis:54%;}html:not(.mob) .eco-row{margin:0;padding:6px 0 16px;scroll-padding:0;}}
+  /* 排進一排後卡片都是窄的：不管螢幕多寬都用手機版排法 */
+  .eco-row .sb-txt{padding:20px 18px 0}.eco-row .sb-txt b{font-size:1.8rem}.eco-row .sb-isle{width:150px;right:-10px;bottom:100px}.eco-row .sb-boat{left:46%;width:50px;height:50px}
+  .eco-row .sb-sun{width:64px;height:64px;right:8%;top:18px}.eco-row .sb-cta{left:18px}
+  .eco-row .fb-txt{padding:20px 18px 142px}.eco-row .fb-txt b{font-size:1.8rem;letter-spacing:3px}.eco-row .fb-txt small{letter-spacing:3px}
+  .eco-row .fb-dial{width:156px;height:156px;right:-30px;top:-30px;-webkit-mask-image:linear-gradient(180deg,#000 60%,transparent 92%);mask-image:linear-gradient(180deg,#000 60%,transparent 92%);}
+  .eco-row .fb-seal{font-size:25px}.eco-row .fb-cta{left:18px;padding:9px 17px}.eco-row .fb-note{right:14px}
+  .eco-row .gb-txt{padding:20px 18px 142px}.eco-row .gb-txt b{font-size:1.75rem}.eco-row .gb-txt small{letter-spacing:2px;padding-right:0;margin-top:46px}
+  .eco-row .gb-cta{left:18px;padding:8px 15px}.eco-row .gb-note{right:14px}.eco-row .gb-hud{right:12px;top:12px}
+  .eco-row svg.gb-k{left:54%;width:calc(46% - 14px);}
+  @media (max-width:400px){.eco-row .fb-cta,.eco-row .gb-cta,.eco-row .sb-cta{padding:8px 13px;font-size:.88rem}.eco-row .fb-txt small{letter-spacing:1.5px}.eco-row .lb-txt b{font-size:1.3rem}}
+  /* 排進一排後，生命線 App 那張改直式 */
+  .eco-row .lifebn{isolation:isolate;flex-direction:column;align-items:flex-start;gap:0;padding:22px 20px 0;}
+  .eco-row .lb-rain{z-index:-1;}
+  .eco-row .lb-pine{position:absolute;right:14px;top:8px;font-size:42px;}
+  .eco-row .lb-txt{position:static;gap:6px;max-width:100%;}
+  .eco-row .lb-txt small{padding-right:50px;}
+  .eco-row .lb-txt b{font-size:1.45rem;white-space:nowrap;}
+  .eco-row .lb-txt>span{font-size:.92rem;line-height:1.7;}
+  .eco-row .lb-txt em{position:absolute;left:20px;bottom:30px;margin:0;font-size:.95rem;padding:9px 18px;}
+  .eco-row .lb-note{right:16px;bottom:10px;}
+  .lb-list{display:none;}
+  .eco-row .lb-list{display:flex;flex-direction:column;gap:9px;position:absolute;left:20px;right:20px;bottom:92px;}
+  .lb-list i{position:relative;height:30px;border-radius:10px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);}
+  .lb-list i::before{content:"";position:absolute;left:9px;top:6px;width:16px;height:16px;border-radius:5px;border:2px solid #FFE9A6;}
+  .lb-list i::after{content:"✓";position:absolute;left:11px;top:1px;font-style:normal;font-weight:900;font-size:15px;color:#FFE58A;opacity:0;animation:lbTick 6s ease-in-out infinite;}
+  .lb-list i:nth-child(2)::after{animation-delay:.8s}.lb-list i:nth-child(3)::after{animation-delay:1.6s}
+  .lb-list i{background-image:linear-gradient(90deg,rgba(255,255,255,.5),rgba(255,255,255,.5));background-repeat:no-repeat;background-size:46% 6px;background-position:38px 50%;}
+  .lb-list i:nth-child(2){background-size:62% 6px}.lb-list i:nth-child(3){background-size:34% 6px}
+  @keyframes lbTick{0%,8%{opacity:0;transform:scale(.3)}14%{opacity:1;transform:scale(1.35)}18%,82%{opacity:1;transform:scale(1)}90%,100%{opacity:0;transform:scale(1)}}
+
+  /* 台股倖存者橫幅（像素 K 線） */
+  .gamebn{position:relative;display:block;overflow:hidden;text-decoration:none;margin:0 0 22px;min-height:316px;border-radius:24px;color:#f1ecff;isolation:isolate;
+    background:radial-gradient(90% 60% at 85% 0%,rgba(255,77,94,.26),transparent 68%),linear-gradient(180deg,#1b1038 0%,#140b2c 55%,#0c0720 100%);
+    box-shadow:0 22px 48px -22px rgba(14,6,40,.95),0 0 0 1px rgba(170,140,255,.45) inset;transition:transform .25s,box-shadow .25s;}
+  .gamebn:hover{transform:translateY(-3px);box-shadow:0 28px 56px -22px rgba(14,6,40,1),0 0 0 1px rgba(205,185,255,.85) inset;}
+  .gb-grid{position:absolute;inset:0;z-index:-1;opacity:.5;background-image:linear-gradient(rgba(170,140,255,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(170,140,255,.10) 1px,transparent 1px);background-size:16px 16px;
+    -webkit-mask-image:linear-gradient(180deg,transparent 30%,#000 75%);mask-image:linear-gradient(180deg,transparent 30%,#000 75%);}
+  .gb-hud{position:absolute;right:14px;top:14px;display:grid;grid-template-columns:auto auto;gap:3px 8px;align-items:center;padding:7px 10px;border:2px solid #cdb9ff;background:#0c0720;
+    box-shadow:3px 3px 0 rgba(0,0,0,.55);font-family:ui-monospace,Consolas,"Courier New",monospace;font-size:.72rem;line-height:1.3;z-index:1;}
+  .gb-hud u{text-decoration:none;color:#a996e6;}
+  .gb-hud b{color:#ffd84a;font-weight:700;min-width:4.6em;text-align:right;}
+  .gb-mask{letter-spacing:1px;animation:gbBlink 1.2s steps(2,jump-none) infinite;}
+  .gb-num{position:relative;display:block;height:1.3em;}
+  .gb-num i{position:absolute;right:0;top:0;font-style:normal;opacity:0;animation:gbNum 8s steps(1,end) infinite;}
+  .gb-num i:nth-child(1){animation-name:gbNum1}.gb-num i:nth-child(2){animation-name:gbNum2}.gb-num i:nth-child(3){animation-name:gbNum3}.gb-num i:nth-child(4){animation-name:gbNum4;color:#ff7482;}
+  .gb-scene{position:absolute;left:0;right:0;bottom:0;height:134px;z-index:-1;}
+  svg.gb-k{position:absolute;left:44%;top:0;width:calc(56% - 16px);height:102px;animation:gbMarch 8s steps(14,end) infinite;}
+  .gb-txt{position:relative;display:flex;flex-direction:column;gap:6px;padding:26px 26px 146px;max-width:520px;}
+  .gb-txt small{font-size:.74rem;letter-spacing:3px;color:#cdb9ff;font-weight:800;padding-right:150px;}
+  .gb-txt b{font-size:2.2rem;font-weight:900;letter-spacing:3px;line-height:1.15;color:#fff;text-shadow:3px 3px 0 #ff4d5e,6px 6px 0 rgba(0,0,0,.45);}
+  .gb-txt>span{font-size:.92rem;line-height:1.7;color:rgba(241,236,255,.94);text-shadow:0 1px 6px rgba(0,0,0,.6);}
+  .gb-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px;}
+  .gb-tags i{font-style:normal;font-size:.74rem;font-weight:700;color:#ece4ff;padding:3px 8px;border:1px solid rgba(205,185,255,.55);background:rgba(170,140,255,.14);}
+  .gb-cta{position:absolute;left:26px;bottom:30px;font-style:normal;font-weight:900;font-size:.95rem;color:#1b1038;background:#ffd84a;padding:9px 18px;border:2px solid #1b1038;box-shadow:4px 4px 0 #ff4d5e;}
+  .gb-cta i{font-style:normal;display:inline-block;transition:transform .25s;}
+  .gamebn:hover .gb-cta i{transform:translateX(5px);}
+  .gb-note{position:absolute;right:16px;bottom:10px;font-size:.66rem;color:rgba(226,216,255,.8);}
+  @keyframes gbBlink{0%{opacity:1}100%{opacity:.25}}
+  @keyframes gbMarch{0%{clip-path:inset(0 100% 0 0)}70%,100%{clip-path:inset(0 0 0 0)}}
+  @keyframes gbNum1{0%,24%{opacity:1}25%,100%{opacity:0}}
+  @keyframes gbNum2{0%,24%{opacity:0}25%,49%{opacity:1}50%,100%{opacity:0}}
+  @keyframes gbNum3{0%,49%{opacity:0}50%,69%{opacity:1}70%,100%{opacity:0}}
+  @keyframes gbNum4{0%,69%{opacity:0}70%,100%{opacity:1}}
+  @media (max-width:560px){.gb-txt{padding:20px 18px 142px}.gb-txt b{font-size:1.75rem}.gb-txt small{letter-spacing:2px;padding-right:0;margin-top:46px}.gb-cta{left:18px;padding:8px 15px}.gb-note{right:14px}.gb-hud{right:12px;top:12px}}
+  html:not([data-size=std]) .gb-scene{bottom:calc(2.82rem + 38px);}
+  html:not([data-size=std]) .gb-txt{padding-bottom:calc(2.82rem + 180px);}
+  html:not([data-size=std]) .gb-cta{bottom:calc(1.2rem + 14px);}
+  html:not([data-size=std]) .gb-note{left:18px;right:auto;bottom:8px;}
+  html:not([data-size=std]) .eco-row .lb-list{display:none;}
+  @media (prefers-reduced-motion:reduce){.gb-mask,.gb-k,.lb-list i::after{animation:none!important}.lb-list i::after{opacity:1}.gb-num i{animation:none!important}.gb-num i:nth-child(1){opacity:1}}
   .sister .sbox+.sbox{margin-top:10px;}
   .sbox.life{border-color:rgba(76,175,110,.55);}
   .sbox.life b,.sbox.life em{color:#4caf6e;}
@@ -344,7 +430,9 @@
 
   <div class="subtabs"><a class="on" href="wish.html">許願池</a><a href="reports.html">回憶過去</a><a class="ext" href="https://aboutlife-production.up.railway.app/" target="_blank" rel="noopener">旺來開運所 ↗</a></div>
 
-
+  <section class="eco" aria-label="旺來生態鏈">
+    <div class="eco-hd"><b>旺來生態鏈</b><span>左右滑，一共四站</span><button class="eco-arr" id="ecoPrev" type="button" aria-label="上一張">‹</button><button class="eco-arr" id="ecoNext" type="button" aria-label="下一張">›</button></div>
+    <div class="eco-row" id="ecoRow">
   <a class="lifebn" href="https://web-production-e1521.up.railway.app/" target="_blank" rel="noopener" aria-label="打開旺來台股生命線 App">
     <span class="lb-rain" aria-hidden="true"><i>🍍</i><i>🍍</i><i>🍍</i><i>🍍</i><i>🍍</i><i>🍍</i></span>
     <span class="lb-pine" aria-hidden="true">🍍</span>
@@ -354,9 +442,9 @@
       <span>條件自己勾、清單自己看的台股技術指標工具，附歷史回測統計</span>
       <em>打開 App <i>→</i></em>
     </span>
+    <span class="lb-list" aria-hidden="true"><i></i><i></i><i></i></span>
     <span class="lb-note">工具型 App．資料呈現，非投資建議</span>
   </a>
-
   <a class="seabn" href="https://wowwow3100-ctrl.github.io/stock-sea/" target="_blank" rel="noopener" aria-label="打開旺來群島：台股生命線航海課">
     <span class="sb-star" aria-hidden="true"></span>
     <span class="sb-sun" aria-hidden="true"></span>
@@ -375,11 +463,23 @@
     <em class="sb-cta">開船出航 <i>→</i></em>
     <span class="sb-note">工具介紹，並非投資建議</span>
   </a>
-
+  <a class="gamebn" href="https://w-game.github.io/trade/" target="_blank" rel="noopener" aria-label="打開台股倖存者：模擬交易遊戲">
+    <span class="gb-grid" aria-hidden="true"></span>
+    <span class="gb-hud" aria-hidden="true"><u>股名</u><b class="gb-mask">▓▓▓▓</b><u>身價</u><b class="gb-num"><i>100.0萬</i><i>386.2萬</i><i>0.12億</i><i>1.00億</i></b></span>
+    <span class="gb-scene" aria-hidden="true"><svg class="gb-k" viewBox="0 0 280 112" preserveAspectRatio="none" shape-rendering="crispEdges" aria-hidden="true"><path d="M0 78H20 V78H40 V80H60 V83H80 V85H100 V85H120 V85H140 V84H160 V83H180 V80H200 V74H220 V68H240 V61H260 V54H280 V54" fill="none" stroke="#ffd84a" stroke-width="2" stroke-dasharray="6 4" opacity=".85"/><rect x="9" y="64" width="2" height="10" fill="#ff4d5e"/><rect x="4" y="68" width="12" height="3" fill="#ff4d5e"/><rect x="29" y="61" width="2" height="15" fill="#2fd68a"/><rect x="24" y="68" width="12" height="3" fill="#2fd68a"/><rect x="49" y="62" width="2" height="20" fill="#2fd68a"/><rect x="44" y="69" width="12" height="10" fill="#2fd68a"/><rect x="69" y="76" width="2" height="15" fill="#2fd68a"/><rect x="64" y="79" width="12" height="9" fill="#2fd68a"/><rect x="89" y="72" width="2" height="24" fill="#ff4d5e"/><rect x="84" y="76" width="12" height="12" fill="#ff4d5e"/><rect x="109" y="71" width="2" height="9" fill="#2fd68a"/><rect x="104" y="76" width="12" height="3" fill="#2fd68a"/><rect x="129" y="65" width="2" height="16" fill="#ff4d5e"/><rect x="124" y="70" width="12" height="7" fill="#ff4d5e"/><rect x="149" y="56" width="2" height="18" fill="#ff4d5e"/><rect x="144" y="61" width="12" height="9" fill="#ff4d5e"/><rect x="169" y="54" width="2" height="15" fill="#ff4d5e"/><rect x="164" y="59" width="12" height="3" fill="#ff4d5e"/><rect x="189" y="43" width="2" height="21" fill="#ff4d5e"/><rect x="184" y="48" width="12" height="11" fill="#ff4d5e"/><rect x="209" y="36" width="2" height="16" fill="#ff4d5e"/><rect x="204" y="41" width="12" height="7" fill="#ff4d5e"/><rect x="229" y="27" width="2" height="17" fill="#ff4d5e"/><rect x="224" y="34" width="12" height="7" fill="#ff4d5e"/><rect x="249" y="22" width="2" height="18" fill="#ff4d5e"/><rect x="244" y="25" width="12" height="9" fill="#ff4d5e"/><rect x="269" y="15" width="2" height="18" fill="#ff4d5e"/><rect x="264" y="22" width="12" height="3" fill="#ff4d5e"/></svg></span>
+    <span class="gb-txt">
+      <small>模擬交易遊戲．每晚 21:00 開盤</small>
+      <b>台股倖存者</b>
+      <span>股名遮起來，只看 K 線判斷走勢。從 100 萬開始，一場一場把身價練上去。</span>
+      <span class="gb-tags"><i>歷史 K 線</i><i>100 萬起跳</i><i>對決可觀戰</i><i>免註冊</i></span>
+    </span>
+    <em class="gb-cta">開始挑戰 <i>→</i></em>
+    <span class="gb-note">純屬練習與娛樂，不是投資建議</span>
+  </a>
   <a class="fatebn" href="https://aboutlife-production.up.railway.app/" target="_blank" rel="noopener" aria-label="打開旺來開運所：2027 上半年運勢">
     <span class="fb-dust d1" aria-hidden="true"></span><span class="fb-dust d2" aria-hidden="true"></span>
     <span class="fb-dial" aria-hidden="true">
-      <svg class="fb-r1" viewBox="0 0 240 240" aria-hidden="true"><g font-family="'Noto Serif TC','Noto Serif CJK TC','Songti TC',PMingLiU,serif" font-size="14" font-weight="700" text-anchor="middle" fill="#efd394"><circle cx="120" cy="120" r="116" fill="none" stroke="#c9a45c" stroke-width=".7" opacity=".55"/><circle cx="120" cy="120" r="89" fill="none" stroke="#c9a45c" stroke-width=".7" opacity=".7"/><text x="120" y="23" transform="rotate(0 120 120)">星</text><path d="M120 4.5V30.5" transform="rotate(15 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(30 120 120)">肖</text><path d="M120 4.5V30.5" transform="rotate(45 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(60 120 120)">名</text><path d="M120 4.5V30.5" transform="rotate(75 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(90 120 120)">數</text><path d="M120 4.5V30.5" transform="rotate(105 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(120 120 120)">八</text><path d="M120 4.5V30.5" transform="rotate(135 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(150 120 120)">紫</text><path d="M120 4.5V30.5" transform="rotate(165 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(180 120 120)">圖</text><path d="M120 4.5V30.5" transform="rotate(195 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(210 120 120)">誕</text><path d="M120 4.5V30.5" transform="rotate(225 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(240 120 120)">血</text><path d="M120 4.5V30.5" transform="rotate(255 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(270 120 120)">牌</text><path d="M120 4.5V30.5" transform="rotate(285 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(300 120 120)">運</text><path d="M120 4.5V30.5" transform="rotate(315 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(330 120 120)">智</text><path d="M120 4.5V30.5" transform="rotate(345 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/></g></svg>
+      <svg class="fb-r1" viewBox="0 0 240 240" aria-hidden="true"><g font-family="'Noto Serif TC','Noto Serif CJK TC','Songti TC',PMingLiU,serif" font-size="14" font-weight="700" text-anchor="middle" fill="#efd394"><circle cx="120" cy="120" r="116" fill="none" stroke="#c9a45c" stroke-width=".7" opacity=".55"/><circle cx="120" cy="120" r="89" fill="none" stroke="#c9a45c" stroke-width=".7" opacity=".7"/><text x="120" y="23" transform="rotate(0 120 120)">星</text><path d="M120 4.5V30.5" transform="rotate(15 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(30 120 120)">肖</text><path d="M120 4.5V30.5" transform="rotate(45 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(60 120 120)">曜</text><path d="M120 4.5V30.5" transform="rotate(75 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(90 120 120)">數</text><path d="M120 4.5V30.5" transform="rotate(105 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(120 120 120)">八</text><path d="M120 4.5V30.5" transform="rotate(135 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(150 120 120)">紫</text><path d="M120 4.5V30.5" transform="rotate(165 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(180 120 120)">圖</text><path d="M120 4.5V30.5" transform="rotate(195 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(210 120 120)">誕</text><path d="M120 4.5V30.5" transform="rotate(225 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(240 120 120)">血</text><path d="M120 4.5V30.5" transform="rotate(255 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(270 120 120)">牌</text><path d="M120 4.5V30.5" transform="rotate(285 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(300 120 120)">運</text><path d="M120 4.5V30.5" transform="rotate(315 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/><text x="120" y="23" transform="rotate(330 120 120)">智</text><path d="M120 4.5V30.5" transform="rotate(345 120 120)" stroke="#c9a45c" stroke-width=".6" opacity=".45"/></g></svg>
       <svg class="fb-r2" viewBox="0 0 240 240" aria-hidden="true"><circle cx="120" cy="120" r="79" fill="none" stroke="#c9a45c" stroke-width="5" stroke-dasharray=".9 7.373" opacity=".7"/><circle cx="120" cy="120" r="79" fill="none" stroke="#efd394" stroke-width="9" stroke-dasharray="1.2 40.164" opacity=".8"/><circle cx="120" cy="120" r="68" fill="none" stroke="#c9a45c" stroke-width=".7" opacity=".6"/><circle cx="120" cy="120" r="54" fill="none" stroke="#c9a45c" stroke-width=".6" stroke-dasharray="2 4" opacity=".45"/><path d="M120 47.5l3.4 4.5-3.4 4.5-3.4-4.5z" transform="rotate(0 120 120)" fill="#efd394"/><path d="M120 47.5l3.4 4.5-3.4 4.5-3.4-4.5z" transform="rotate(90 120 120)" fill="#efd394"/><path d="M120 47.5l3.4 4.5-3.4 4.5-3.4-4.5z" transform="rotate(180 120 120)" fill="#efd394"/><path d="M120 47.5l3.4 4.5-3.4 4.5-3.4-4.5z" transform="rotate(270 120 120)" fill="#efd394"/></svg>
       <span class="fb-seal">旺</span>
     </span>
@@ -392,11 +492,14 @@
       <small>2027 丁未羊年．上半年運勢</small>
       <b>旺來開運所</b>
       <span>輸入生辰，八字、紫微、星座等十二門一次合參。上半年哪個月最旺，一條線看懂。</span>
-      <span class="fb-tags"><i>十二門合參</i><i>逐月運勢曲線</i><i>每日塔羅</i><i>資料不上傳</i></span>
+      <span class="fb-tags"><i>十二門合參</i><i>上半年運勢圖</i><i>今日運勢</i><i>資料不上傳</i></span>
     </span>
     <em class="fb-cta">開始問命 <i>→</i></em>
     <span class="fb-note">僅供娛樂參考，非投資建議</span>
   </a>
+    </div>
+    <div class="eco-dots" id="ecoDots"></div>
+  </section>
 
   <div class="intro">
     <div class="big">🌠 這裡是許願池</div>
@@ -430,6 +533,24 @@
   </footer>
 
 </div>
+<script>
+/* 旺來生態鏈：左右滑的圓點、箭頭；滑出畫面的圖卡先停動畫 */
+(function(){
+  var row=document.getElementById("ecoRow"),dots=document.getElementById("ecoDots");
+  if(!row||!dots)return;
+  var cards=[].slice.call(row.children);
+  function go(i){var c=cards[Math.max(0,Math.min(cards.length-1,i))];row.scrollTo({left:c.offsetLeft-(row.clientWidth-c.offsetWidth)/2,behavior:"smooth"});}
+  function cur(){var mid=row.scrollLeft+row.clientWidth/2,best=0,bd=1e9;for(var i=0;i<cards.length;i++){var d=Math.abs(cards[i].offsetLeft+cards[i].offsetWidth/2-mid);if(d<bd){bd=d;best=i;}}return best;}
+  cards.forEach(function(c,i){var b=document.createElement("button");b.type="button";b.setAttribute("aria-label","第 "+(i+1)+" 張");b.addEventListener("click",function(){go(i);});dots.appendChild(b);});
+  function upd(){var k=cur();for(var i=0;i<dots.children.length;i++)dots.children[i].className=i===k?"on":"";}
+  var t=0;row.addEventListener("scroll",function(){if(!t)t=requestAnimationFrame(function(){t=0;upd();});},{passive:true});
+  upd();
+  var p=document.getElementById("ecoPrev"),n=document.getElementById("ecoNext");
+  if(p)p.addEventListener("click",function(){go(cur()-1);});
+  if(n)n.addEventListener("click",function(){go(cur()+1);});
+  if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){e.target.classList.toggle("off",!e.isIntersecting);});},{root:row,threshold:0.02});cards.forEach(function(c){io.observe(c);});}
+})();
+</script>
 <nav class="bnav" aria-label="主選單">
   <a href="index.html"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="4.5" width="13" height="15" rx="2"/><path d="M16.5 8.5h3v9a2 2 0 0 1-2 2h-1"/><path d="M7 8.5h6M7 12h6M7 15.5h3.5"/></svg></span>情報站</a>
   <a href="revenue.html"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M7 15.5l3-3 2.5 2 4.5-5"/><path d="M14.5 9.5H17V12"/></svg></span>營收佈告欄</a>
