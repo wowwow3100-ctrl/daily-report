@@ -1,73 +1,55 @@
 {
- "updated": "2026-12-29 06:41",
- "date": "2026-12-29",
- "label": "12/29 06:41",
+ "updated": "2026-12-30 06:48",
+ "date": "2026-12-30",
+ "label": "12/30 06:48",
  "items": [
   {
    "cat": "美股",
-   "title": "〈美股盤後〉川普放行晶片管制法案 美軍空襲古巴 那指跌近0.4% 費半逆勢收漲",
-   "url": "https://news.cnyes.com/news/id/6707032",
+   "title": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4%",
+   "url": "https://news.cnyes.com/news/id/6708224",
    "src": "鉅亨網"
   },
   {
    "cat": "美股",
-   "title": "美空襲古巴、晶片出口管制 美股3大指數收黑",
-   "url": "https://www.ettoday.net/news/20261229/3296197.htm",
-   "src": "ETtoday"
+   "title": "美股收盤／美光大跌4.5% 晶片股齊跌 標普出現死亡交叉",
+   "url": "https://money.udn.com/money/story/123398/9969897",
+   "src": "經濟日報"
   },
   {
-   "cat": "美股",
-   "title": "美空襲古巴、晶片法案風波不斷 美股收黑、稀土股大漲",
-   "url": "https://worldjournal.com/wj/story/121477/9967505",
-   "src": "世界日報"
+   "cat": "國際",
+   "title": "聯準會公布會議紀要前夕 美債殖利率攀升美股收低",
+   "url": "https://www.cna.com.tw/news/afe/202612300013.aspx",
+   "src": "中央社"
   },
   {
    "cat": "期貨",
-   "title": "快新聞／費半逆勢漲助攻！台指期夜盤V轉狂飆收漲644點 台股今反彈有望",
-   "url": "https://www.ftvnews.com.tw/news/detail/2026C29W0068",
-   "src": "民視新聞"
+   "title": "美古衝突未見升溫 台指期夜盤醞釀表態",
+   "url": "https://udn.com/news/story/7255/9969464",
+   "src": "經濟日報"
   },
   {
-   "cat": "ADR",
-   "title": "川普突襲古巴！台指期夜盤急跌近500點 台積電ADR盤前重摔",
-   "url": "https://chinatimes.com/realtimenews/20261228003266-260410",
-   "src": "中時新聞網"
+   "cat": "個股",
+   "title": "〈台股盤前要聞〉凱基金廢止現增案、台股封關倒數外資連四買",
+   "url": "https://news.cnyes.com/news/id/6708361",
+   "src": "鉅亨網"
   },
   {
-   "cat": "國際",
-   "title": "華爾街押注1月再升息1碼 聯準會會議紀錄成本週焦點",
-   "url": "https://news.pchome.com.tw/finance/sunmedia/20261228/index-79841187021274329003.html",
-   "src": "PChome新聞"
-  },
-  {
-   "cat": "國際",
-   "title": "〈台幣〉交投清淡收33.031元 升值1.2分",
-   "url": "https://news.cnyes.com/news/id/6706641",
+   "cat": "個股",
+   "title": "台積電傳明年漲價10%！輝達、超微、蘋果誰埋單？外媒點名真正苦主",
+   "url": "https://news.cnyes.com/news/id/6708504",
    "src": "鉅亨網"
   },
   {
    "cat": "數據",
-   "title": "〈台股盤前要聞〉景氣燈號連12紅惟明年需觀察三大變數、00929換血聚焦半導體",
-   "url": "https://news.cnyes.com/news/id/6707040",
+   "title": "12月30日 五件財經大事搶先看",
+   "url": "https://money.udn.com/money/story/5607/9969820",
+   "src": "經濟日報"
+  },
+  {
+   "cat": "美股",
+   "title": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低",
+   "url": "https://news.cnyes.com/news/id/6708163",
    "src": "鉅亨網"
-  },
-  {
-   "cat": "個股",
-   "title": "凌巨將於30日舉行線上法說會",
-   "url": "https://money.udn.com/money/story/5612/9966817",
-   "src": "經濟日報"
-  },
-  {
-   "cat": "個股",
-   "title": "伸興接單看到下季",
-   "url": "https://money.udn.com/money/story/5710/9967158",
-   "src": "經濟日報"
-  },
-  {
-   "cat": "個股",
-   "title": "新漢11月每股賺0.44元",
-   "url": "https://money.udn.com/money/story/11074/9967047",
-   "src": "經濟日報"
   }
  ]
 }
