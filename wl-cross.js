@@ -1,4 +1,4 @@
-/* 旺來台股情報站：生命線日榜（v1，2026-12-29）
+/* 旺來台股情報站：生命線日榜（v2，2026-12-29）
    首頁「生命線失守比例」那格點下去，展開今天站回／跌破生命線的名單。
    資料：data 分支 market/cross.json，由這台電腦的旺來資料庫每天盤後算好
    （wanglai-db/daily_breadth.py v1.1），母體跟失守比例同一個：近 20 日均量 1,000 張以上、還原收盤價。
@@ -17,7 +17,7 @@
     st.textContent = [
       ".p-grid.has-cx .pt-br{cursor:pointer;}",
       ".p-grid.has-cx .pt-br .br-meta::after{content:'看今天站回／跌破名單 ›';color:var(--gold);font-weight:800;white-space:nowrap;}",
-      ".cx{margin:-12px 0 26px;}",
+      ".cx{margin:-12px 0 26px;scroll-margin-top:84px;}",
       ".cx details{border:1px solid var(--line);border-radius:14px;background:var(--card);overflow:hidden;}",
       ".cx summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:12px 14px;}",
       ".cx summary::-webkit-details-marker{display:none;}",
