@@ -7,26 +7,26 @@
   },
   "sectors": {
     "kind": "sectors",
-    "ts": "2026-12-30T14:45:04",
-    "fetch": "wrote 2026-12-30 ['資訊服務', '數位雲端', '油電燃氣', '航運', '塑膠']\n",
-    "status": "pushed"
+    "ts": "2026-12-30T17:45:00",
+    "fetch": "no change 2026-12-30\n",
+    "status": "nochange"
   },
   "market": {
     "kind": "market",
-    "ts": "2026-12-30T14:59:40",
-    "fetch": " 'breadth': {'pct': 66.3, 'below': 327, 'n': 493, 'chg_pp': -1.0, 'light': 'r', 'date': '2026-12-30', 'label': '12/30', 'hist': [70.0, 65.7, 67.1, 74.4, 70.9, 72.1, 68.0, 77.1, 77.8, 78.3, 76.9, 71.6, 72.4, 67.8, 68.0, 72.0, 70.3, 71.7, 67.3, 66.3], 'rule': '上市櫃普通股中，近 20 日均量 1,000 張以上者，還原收盤價低於生命線的比例', 'src': '旺來資料庫', 'all_pct': 78.8, 'taiex_dist': -7.7}, 'date': '2026-12-29', 'label': '12/29', 'fin_keep': {'rate': 159.01, 'n': 1255, 'chg': 6.17, 'date': '2026-12-29'}, 'keep': {'rate': 246.81, 'below': 12, 'call': 2, 'exe': 2, 'risk': 16, 'rate_chg': 5.52, 'risk_chg': -28, 'date': '20261229'}}\n",
-    "status": "pushed"
+    "ts": "2026-12-30T18:00:04",
+    "fetch": "no change 2026-12-29\n",
+    "status": "nochange"
   },
   "material": {
     "kind": "material",
-    "ts": "2026-12-30T14:15:01",
-    "fetch": "wrote 1210 details 12 days 8\n",
+    "ts": "2026-12-30T17:15:01",
+    "fetch": "detail fail 911868 code 406 查無相符資料\ndetail fail 9136 code 406 查無相符資料\nwrote 1295 details 29 days 8\n",
     "status": "pushed"
   },
   "dbupdate": {
     "kind": "dbupdate",
-    "ts": "2026-12-30T14:50:04",
-    "status": "spawned",
-    "fetch": "breadth_1000.json date=2026-12-29"
+    "ts": "2026-12-30T16:20:01",
+    "status": "uptodate",
+    "fetch": "breadth_1000.json date=2026-12-30"
   }
 }
