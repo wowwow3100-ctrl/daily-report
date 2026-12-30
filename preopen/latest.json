@@ -1,55 +1,73 @@
 {
- "updated": "2026-12-30 06:48",
- "date": "2026-12-30",
- "label": "12/30 06:48",
+ "updated": "2026-12-31 06:41",
+ "date": "2026-12-31",
+ "label": "12/31 06:41",
  "items": [
   {
    "cat": "美股",
-   "title": "〈美股盤後〉AI資安風暴延燒！標普驚現死亡交叉 費半挫近2% 美光摔逾4%",
-   "url": "https://news.cnyes.com/news/id/6708224",
+   "title": "〈美股盤後〉Fed會議紀錄曝鷹訊！道瓊跌近500點失守5萬點大關 輝達挫逾2%",
+   "url": "https://news.cnyes.com/news/id/6709348",
    "src": "鉅亨網"
   },
   {
    "cat": "美股",
-   "title": "美股收盤／美光大跌4.5% 晶片股齊跌 標普出現死亡交叉",
-   "url": "https://money.udn.com/money/story/123398/9969897",
+   "title": "AI疑慮升溫 美股收黑",
+   "url": "https://money.udn.com/money/story/123398/9972168",
    "src": "經濟日報"
   },
   {
-   "cat": "國際",
-   "title": "聯準會公布會議紀要前夕 美債殖利率攀升美股收低",
-   "url": "https://www.cna.com.tw/news/afe/202612300013.aspx",
-   "src": "中央社"
+   "cat": "美股",
+   "title": "鷹派升息+AI資安雙重利空！道瓊失守5萬點 美股全年仍有望連四紅",
+   "url": "https://www.ftvnews.com.tw/news/detail/2026C31W0065",
+   "src": "民視新聞"
+  },
+  {
+   "cat": "ADR",
+   "title": "美股收盤》道瓊跌493點連3黑！ 台積電ADR續挫",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5688528",
+   "src": "自由財經"
   },
   {
    "cat": "期貨",
-   "title": "美古衝突未見升溫 台指期夜盤醞釀表態",
-   "url": "https://udn.com/news/story/7255/9969464",
-   "src": "經濟日報"
+   "title": "【盤前】聯準會放鷹美股連3黑！台指夜盤狂瀉720點 台股漲勢恐中斷",
+   "url": "https://www.setn.com/news/1964338",
+   "src": "三立新聞"
   },
   {
-   "cat": "個股",
-   "title": "〈台股盤前要聞〉凱基金廢止現增案、台股封關倒數外資連四買",
-   "url": "https://news.cnyes.com/news/id/6708361",
+   "cat": "國際",
+   "title": "升息1碼還不夠？Fed會議紀要曝兩官員曾考慮升2碼 四大重點一次看",
+   "url": "https://news.cnyes.com/news/id/6709690",
    "src": "鉅亨網"
   },
   {
+   "cat": "國際",
+   "title": "Fed紀要釋升息訊號 道瓊跌近500點 聖誕行情消退",
+   "url": "https://www.worldjournal.com/wj/story/121477/9972208",
+   "src": "世界日報"
+  },
+  {
    "cat": "個股",
-   "title": "台積電傳明年漲價10%！輝達、超微、蘋果誰埋單？外媒點名真正苦主",
-   "url": "https://news.cnyes.com/news/id/6708504",
-   "src": "鉅亨網"
+   "title": "國家隊12月護盤 台積電成重心",
+   "url": "https://www.ctee.com.tw/news/20261231700231-439901",
+   "src": "工商時報"
+  },
+  {
+   "cat": "個股",
+   "title": "封關倒數 台股刷新十紀錄",
+   "url": "https://www.ctee.com.tw/news/20261231700061-439901",
+   "src": "工商時報"
   },
   {
    "cat": "數據",
-   "title": "12月30日 五件財經大事搶先看",
-   "url": "https://money.udn.com/money/story/5607/9969820",
+   "title": "12月31日 五件財經大事搶先看",
+   "url": "https://money.udn.com/money/story/5607/9972136",
    "src": "經濟日報"
   },
   {
-   "cat": "美股",
-   "title": "〈美股早盤〉聖誕行情再遇逆風！美債殖利率攀升、晶片戰陰影籠罩 主要指數開低",
-   "url": "https://news.cnyes.com/news/id/6708163",
-   "src": "鉅亨網"
+   "cat": "數據",
+   "title": "12月31日重要財經行事曆",
+   "url": "https://money.udn.com/money/story/5607/9972214",
+   "src": "經濟日報"
   }
  ]
 }
