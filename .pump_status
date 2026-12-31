@@ -1,7 +1,7 @@
 {
   "revenue": {
     "kind": "revenue",
-    "ts": "2026-12-31T08:25:00",
+    "ts": "2026-12-31T14:25:01",
     "fetch": "latest 2026-11 rows 1990 high12 0 changed False\n",
     "status": "nochange"
   },
@@ -19,9 +19,9 @@
   },
   "material": {
     "kind": "material",
-    "ts": "2026-12-31T13:15:02",
-    "fetch": "no change 1127\n",
-    "status": "nochange"
+    "ts": "2026-12-31T14:15:00",
+    "fetch": "detail fail 911868 code 406 查無相符資料\ndetail fail 911608 code 406 查無相符資料\nwrote 1156 details 29 days 8\n",
+    "status": "pushed"
   },
   "dbupdate": {
     "kind": "dbupdate",
