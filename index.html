@@ -263,7 +263,7 @@
     <h1 class="logo">旺來<small>台股情報站</small></h1>
     <div class="head-right">
       <div style="display:flex;gap:10px;align-items:center;">
-        <div class="stamp" id="updated">2027/01/01（週五）收盤場次</div>
+        <div class="stamp" id="updated">2027/01/01（週五）盤後場次</div>
         <div class="setwrap">
           <button class="setbtn" id="setbtn" title="顯示設定" aria-label="顯示設定"><svg class="wl-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2.2"/><circle cx="9" cy="17" r="2.2"/></svg>設定</button>
           <div class="setpanel" id="setpanel">
@@ -308,7 +308,7 @@
   <!-- ===== /WL:FEATURE ===== -->
 
   <!-- ===== DATA:MARKET ===== -->
-  <h2 id="mkt">大盤速覽<span class="muted" style="font-size:.75rem;letter-spacing:0;">（01/01 收盤場．元旦休市．加權指數、成交值、融資餘額、大盤融資維持率、信用風險戶數為 12/31 證交所官方；費城半導體為 12/31 美股收盤）</span></h2>
+  <h2 id="mkt">大盤速覽<span class="muted" style="font-size:.75rem;letter-spacing:0;">（01/01 盤後場．元旦休市．加權指數、成交值、融資餘額、大盤融資維持率、信用風險戶數為 12/31 證交所官方；費城半導體為 12/31 美股收盤）</span></h2>
   <div class="mkt">
     <div class="m"><div class="lbl">加權指數</div><div class="val">38,835.27</div><div class="chg down">-240.64（-0.62%）（12/31）</div></div>
     <div class="m"><div class="lbl">成交值（上市）</div><div class="val">5,501 億</div><div class="chg up">較前日 +15.8%（12/31）</div></div>
@@ -407,30 +407,75 @@
   </div>
 <!-- ===== /DATA:PREOPEN ===== -->
     <!-- ===== DATA:FOCUS_NEWS ===== -->
-  <h2 id="focus">今日焦點<span class="muted" style="font-size:.75rem;letter-spacing:0;">（01/01 收盤場．依時間由新到舊．共 20 則）</span></h2>
+  <h2 id="focus">今日焦點<span class="muted" style="font-size:.75rem;letter-spacing:0;">（01/01 盤後場．依時間由新到舊．共 20 則）</span></h2>
+  <div class="card">
+    <div class="news-title"><span class="cat">國際</span><span class="ntime">01/01 16:52</span>比特幣跌破 5 萬美元、報 49,420 美元 2026 年全年跌近 44%、連兩年收黑 《巴隆周刊》把比特幣、黃金、長債、天然氣列為 2027 年要看的落後資產 <a class="ref" href="#src-6373">[6373]</a><a class="ref" href="#src-6374">[6374]</a></div>
+    <div class="news-body">Investing.com（香港版）：比特幣 1/1 跌 3.1%，報價時點是美東時間上午 3:28；以太坊跌 2.1%、報 1,603.08 美元，2026 年全年跌 46%。XRP 全年跌近 60%、Solana 跌 52%，文中提到幣安有 64 億美元資產被盜。報導寫聯準會 2026 年累計升息 50 個基點，CME FedWatch 顯示 3 月利率升到 4.75% 的機率是 73.4%。鉅亨網 12:51（編譯《巴隆周刊》）：2026 年黃金跌約 17%、跌破每盎司 3,600 美元，iShares 20 年以上美國公債 ETF（TLT）跌近 10%、30 年期美債殖利率升破 5.5%，美國天然氣價格跌約三分之一；比特幣全年跌幅這篇寫約 45%，和 Investing.com 的近 44% 略有出入。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">個股</span><span class="ntime">01/01 16:50</span>Counterpoint 估台積電(2330) 2026 年營收 1,760 億美元、年增 44% 第 4 季全球晶圓代工營收增量近 9 成來自台積電 <a class="ref" href="#src-6375">[6375]</a></div>
+    <div class="news-body">鉅亨網（編譯 Wccftech）：Counterpoint Research 估 2026 年全球純晶圓代工市場營收 2,360 億美元、年增 37%，台積電以外的業者合計成長約 18%。台積電 2 奈米、3 奈米、5 奈米產能利用率約 97%；公司預估第 4 季毛利率 65%～67%、營業利益率 56.5%～58.5%。CoWoS 先進封裝產能受限，台積電把更多後段封裝外包給安可與矽品；英特爾晶圓代工等對手準備推進 18A 製程與 EMIB-T 封裝量產。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">個股</span><span class="ntime">01/01 16:33</span>義大利探針卡廠 Technoprobe 以私募入股景美科技 認購 308.8 萬股、每股 253 元、約 7.81 億元 取得 10% 股權 <a class="ref" href="#src-6376">[6376]</a></div>
+    <div class="news-body">中央社：景美科技是半導體測試介面結構件供應商，1/1 宣布與 Technoprobe 簽投資協議。認購價約是參考價 260.41 元的 97%，以現金繳款；交割後 Technoprobe 可提名 1 席董事候選人，雙方預計第 1 季完成交易。私募案 12/9 經股東臨時會通過、12/18 董事會訂價，資金用來充實營運資金。報導沒有寫景美科技的股票代號。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">01/01 16:20</span>分析師林漢偉：元月留意 AI 資安、機器人、太空算力三個題材 2026 年只有約 15.6% 的個股贏過大盤 <a class="ref" href="#src-6377">[6377]</a></div>
+    <div class="news-body">TVBS新聞網：林漢偉在 YouTube 節目說，2026 年指數漲 9,871 點（34.08%），個股平均卻跌約 7%；第 4 季受東南亞資料中心砍價、美國晶片管制影響，PCB、載板、記憶體、被動元件跌得比較多，他認為有跌深反彈的條件，但要等籌碼沉澱。他點名的資安股有全景軟體(8272)、普鴻(6590)、中華資安(7765)、立端(6245)、安碁資訊(6690)、瑞祺電通(6416)，並提醒資安股已漲 1～2 倍、不宜追價；機器人有大銀微系統(4576)、全球傳動(4540)、盟立(2464)、和大(1536)、上銀(2049)；太空算力與低軌衛星有碩禾(3691)、元晶(6443)、中美晶(5483)、啟碁(6285)、昇達科(3491)、健策(3653)。他另說台積電(2330) 呈雙底型態。以上是分析師個人看法，沒有評等與目標價。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">國際</span><span class="ntime">01/01 15:34</span>金融時報訪查 193 位經濟學家：2027 年不致出現 AI 失業潮 英美亞受訪者四分之三把 AI 投資與資產價格急跌列為最大風險 <a class="ref" href="#src-6378">[6378]</a></div>
+    <div class="news-body">中央社（編譯金融時報年度訪查）：約 55% 受訪者認為 AI 對主要經濟體的就業影響有限或沒有衝擊，36% 認為只會讓就業小幅減少；把「AI 導致失業」列為全球經濟最大威脅的不到 4%。穆迪首席經濟學家詹迪說，美國 AI 基礎建設帶動的營建、製造業職缺，會抵銷專業服務、資訊與金融業流失的職缺。花旗全球首席經濟學家席茨說，AI 建設是成長引擎，一旦逆轉會對全球股市帶來可觀的下行衝擊。超過半數受訪者把 AI 相關的資安事件列為全球成長的頭號威脅。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">產業</span><span class="ntime">01/01 14:53</span>矽晶圓三雄 2026 年股價：台勝科(3532) 漲 1.08 倍、合晶(6182) 漲 1.04 倍、環球晶(6488) 漲 48.7% <a class="ref" href="#src-6379">[6379]</a></div>
+    <div class="news-body">經濟日報：環球晶封關價 604 元（前一年 406 元），7 月到過歷史高點 1,600 元；台勝科封關價 198 元（前一年 95.1 元），7 月到過歷史高點 552 元；合晶封關價 62.9 元（前一年 30.8 元），7 月到過 194.5 元、是 2008 年以來高點。三檔的封關價都比 7 月高點低六成以上（本站依報導數字換算）。報導沒有列評等與目標價。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">國際</span><span class="ntime">01/01 14:51</span>全球主權基金 2026 年投資美國 1,070 億美元、占比由 48% 降到 35% 對中國（含香港）投資增到 4 倍、200 億美元 <a class="ref" href="#src-6380">[6380]</a></div>
+    <div class="news-body">中央社（綜合路透，引 Global SWF 年度報告）：2025 年投資美國的金額是 1,320 億美元、創紀錄，美國仍是最大目的地。已開發亞太市場吸引的資金年增 42%；含 AI 在內的科技投資 623 億美元，約占國有投資者總投入的 20%。主權財富基金管理的資產第一次超過 17 兆美元；2026 年各國政府投資機構共做 993 筆交易、投入 3,080 億美元，是歷來次高，中東基金占 42%。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">美股</span><span class="ntime">01/01 14:48</span>輝達 2026 年股價跌逾 27%、2022 年來最差 市值由約 5 兆美元降到 3.2 兆美元 FactSet：72 位分析師 56 位看多、平均目標價 223.88 美元 <a class="ref" href="#src-6381">[6381]</a><a class="ref" href="#src-6382">[6382]</a><a class="ref" href="#src-6371">[6371]</a></div>
+    <div class="news-body">中央社（編譯 MarketWatch）：Argent Capital 投資組合經理艾勒布魯克說，市場擔心輝達流失市占率是 2026 年股價受壓的主因，谷歌的 TPU 被看成最大威脅；谷歌已開始把自研晶片賣給第三方，Anthropic 是重要客戶。鉅亨網 12:25 編譯同一篇外電，另載 Baird 的 Mortonson 說，輝達對區域雲端業者改成保有系統所有權的做法會影響營收與毛利率，最新一季毛利率 74.8%、本季預估中值下調到 71.5%；董事會 9 月增加 1,500 億美元庫藏股額度。自由財經 09:42 引 Koyfin 的統計是 65 位分析師、51 位買進、平均目標價 231.90 美元，兩份統計的口徑不同。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">政策</span><span class="ntime">01/01 14:29</span>總統新年談話：2026 年經濟成長率估 13.28%、2027 年估 6.51% 每年編 250 億元協助中小微企業導入 AI 工總：方向肯定、但錢不夠 <a class="ref" href="#src-6383">[6383]</a><a class="ref" href="#src-6362">[6362]</a><a class="ref" href="#src-6363">[6363]</a></div>
+    <div class="news-body">中央社 14:29：政府要推「中小微企業轉型升級發展條例」修法，目標 2040 年前協助至少 100 萬家企業導入 AI。工總秘書長呂正華說國內中小微企業超過 170 萬家，建議細分產業需求；商總理事長許舒博說不能只靠美國單一市場，能源政策與兩岸和平穩定是企業界比較擔心的兩件事，他仍看好 2027 年經濟成長。中央社 10:59、10:25 載談話內容：出口破 9,000 億美元，未來 10 年政府與民間合作投入千億美元建主權 AI 基礎建設與 2GW 先進算力；最低工資月薪由 29,500 元調到 30,900 元、軍公教調薪 4%；普發現金 1 萬元農曆年前開始發。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">個股</span><span class="ntime">01/01 13:23</span>川湖(2059) 封關週漲 12.22%、收 6,200 元 新廠投資 197.12 億元 申請把 100 億元可轉債募集期間展延 3 個月 <a class="ref" href="#src-6384">[6384]</a></div>
+    <div class="news-body">鉅亨網：川湖本週漲 675 元，12/29 漲停到 6,455 元後連兩天回檔。子公司川益科技三廠、五廠的建置時程比原規劃提前 1.5～2 年，面積約是既有一、二期的 2 倍，主要生產 GPU 與 ASIC 伺服器滑軌。公司說客戶平台轉換影響近期出貨節奏，新平台放量時程遞延，上半年出貨量仍有成長空間。可轉債 11/25 申報生效，因資本市場波動已申請展延；展延獲准的話，最晚 2027/5/25 前要完成募資。</div>
+  </div>
   <div class="card">
     <div class="news-title"><span class="cat">產業</span><span class="ntime">01/01 13:16</span>法人看廠務工程仍是半導體擴產瓶頸 點名漢唐(2404)、帆宣(6196)、亞翔(6139) 等七檔 估台積電(2330) 2027 年資本支出 780～820 億美元 <a class="ref" href="#src-6356">[6356]</a></div>
     <div class="news-body">經濟日報：投顧法人（未具名）認為，近期 AI 雜音主要來自市場對短期需求兌現速度的期待過高，建廠趨勢沒變，廠務工程族群的評價還有上修空間。與台積電連結度高的是漢唐、兆聯實業(6944)、帆宣；客戶較分散或 2027 年專案較多的是亞翔、聖暉*(5536)、洋基工程(6691)、朋億*(6613)。法人估台積電 2026、2027、2028 年全球在建案量各 15、17、13 座，2027 年資本支出以中值算年增 29%；美光 2027 年資本支出估維持 500 億美元，日月光投控(3711)、南亞科(2408)、聯電(2303)、世界先進(5347) 也有擴廠或新廠計畫。報導沒有列個股評等與目標價。</div>
   </div>
   <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">01/01 12:43</span>台指期夜盤收 38,366 點、跌 509 點 盤中最低 38,065 點 台股 1/4 開盤 <a class="ref" href="#src-6357">[6357]</a><a class="ref" href="#src-6358">[6358]</a></div>
-    <div class="news-body">自由財經：12/31 夜盤以 38,780 點開出，一度翻紅到 39,041 點，之後由紅翻黑、最多跌 810 點。美股 12/31 連 4 個交易日收黑，費城半導體跌 1.60%；1/1 台股、美股都休市，下一個交易日是 1/4。風傳媒 09:34 載夜盤跌幅約 1.31%，台積電期貨跌 17 元、收 2,136 元，另引財經達人葉育碩的臉書貼文，提到美債殖利率走升是開盤壓力之一。自由財經載 PTT 網友對下週走勢看法兩極。</div>
+    <div class="news-title"><span class="cat">產業</span><span class="ntime">01/01 12:51</span>台積電(2330) 傳第 1 季先進製程漲價 5%～10% 台經院劉佩真：手機晶片廠成本壓力加重、雲端大廠仍會接受 <a class="ref" href="#src-6385">[6385]</a></div>
+    <div class="news-body">中央社：台經院產經資料庫總監劉佩真說，AI 與高速運算需求強，2 奈米到 5 奈米產能供不應求，加上原物料、設備與海外擴廠成本上升，是漲價主因。手機市況低迷，手機廠與手機晶片廠先前已經在吸收記憶體漲價；Android 陣營的晶片廠很難轉嫁成本，短期大幅減單的可能性不高，可能先保旗艦款、放慢中低階與成熟製程產品的拉貨。輝達等業者毛利率高，吸收得了 5%～10% 的代工漲幅。報導用的是「傳出」，沒有台積電的證實。</div>
+  </div>
+  <div class="card">
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">01/01 12:43</span>台指期夜盤收 38,366 點、跌 509 點 盤中最低 38,065 點 台股 1/4 開盤 <a class="ref" href="#src-6357">[6357]</a><a class="ref" href="#src-6358">[6358]</a><a class="ref" href="#src-6386">[6386]</a></div>
+    <div class="news-body">自由財經：12/31 夜盤以 38,780 點開出，一度翻紅到 39,041 點，之後由紅翻黑、最多跌 810 點。美股 12/31 連 4 個交易日收黑，費城半導體跌 1.60%；1/1 台股、美股都休市，下一個交易日是 1/4。風傳媒 09:34 載夜盤跌幅約 1.31%，台積電期貨跌 17 元、收 2,136 元，另引財經達人葉育碩的臉書貼文，提到美債殖利率走升是開盤壓力之一。自由財經載 PTT 網友對下週走勢看法兩極。Yahoo股市（中時新聞網）11:17 另載：外資 12/31 現貨賣超 214.71 億元，期貨空單減 1,642 口、未平倉空單 102,910 口；布蘭特原油 12/31 收 90.33 美元、漲 7.13%，10 年期美債殖利率升到 5.2%。</div>
   </div>
   <div class="card">
     <div class="news-title"><span class="cat">台股</span><span class="ntime">01/01 12:10</span>鉅亨網本周回顧：復華台灣科技優息(00929) 成分股 16 進 16 出 凱基金(2883) 申請廢止 7.2 億股現增案 11 月景氣燈號連 12 紅 <a class="ref" href="#src-6359">[6359]</a><a class="ref" href="#src-6345">[6345]</a></div>
     <div class="news-body">鉅亨網：00929 納入台積電(2330)、群聯(8299)、家登(3680)、環球晶(6488) 等，剔除鴻海(2317)、廣達(2382)、緯創(3231)、聯電(2303) 等。凱基金 12/29 董事會決議向金管會申請廢止原規劃發行 7.2 億股普通股的現金增資案。國發會 12/28 公布 11 月景氣對策信號 39 分、續亮紅燈，提醒 2027 年三個變數：美國 AI 監管政策、主要國家關稅與出口管制、全球貨幣政策。台積電封關收 2,150 元、全年漲 38.7%，市值約 55.8 兆元。以 11 月開戶數 1,486 萬 3,566 戶算，平均每位股民帳面增加約 223.4 萬元；自由財經 05:30 的估法是約 122.5 萬元，兩家數字不同。</div>
   </div>
   <div class="card">
-    <div class="news-title"><span class="cat">美股</span><span class="ntime">01/01 12:05</span>2026 年美股贏家是能源類股、全年漲約 40.4% 資訊科技類股第 4 季跌 16.5% 輝達全年跌 27.7% <a class="ref" href="#src-6360">[6360]</a></div>
-    <div class="news-body">自由財經（引路透與 MarketWatch）：布蘭特與西德州原油全年各漲約 48%、41%；醫療保健、必需消費類股各漲約 16.2%、15.5%。標普 500 資訊科技類股全年漲 6.7%，第 4 季跌 16.5%；費城半導體全年漲 31.9%，第 4 季跌 26%。莫德納全年漲 764%，是標普 500 成分股裡表現最好的；資安股 Fortinet 股價接近原來的 3 倍。到 12/29，羅素 1000 價值指數全年漲 21.7%、成長指數跌 4.5%。</div>
+    <div class="news-title"><span class="cat">產業</span><span class="ntime">01/01 11:37</span>OpenAI 硬體副總裁：不排除未來自建晶圓廠 2028 年在俄亥俄州啟用 8GW 資料中心、搭載自研 Jalapeno 加速器 <a class="ref" href="#src-6387">[6387]</a></div>
+    <div class="news-body">自由財經（引 Semafor 專訪）：OpenAI 硬體副總裁 Richard Ho 說「絕對不會排除」自建晶圓廠、走向垂直整合，也說沒有電力供應與高效率網路互連，晶片就沒有用。自由財經另引華爾街見聞：這番話還停在可能性的討論，沒有建廠計畫、投資規模或時間表。報導引美國國際貿易署資料，台灣占全球最先進晶片製造超過 90%；內文沒有直接提到台積電(2330)，只有標題點名。</div>
+  </div>
+  <details class="more"><summary>▾ 更多焦點（再看 5 則）</summary>
+  <div class="card">
+    <div class="news-title"><span class="cat">政策</span><span class="ntime">01/01 11:30</span>普發現金 1 萬元：約 458 萬人 1/26 直接入帳 1/20 起分流登記 財長：國安基金擬由 5,000 億元擴大到 1 兆元 <a class="ref" href="#src-6388">[6388]</a></div>
+    <div class="news-body">鉅亨網（財政部長莊翠雲接受線上節目專訪）：2027 年總預算編 2,357 億元發放，預算還要立法院三讀。領國保年金、勞保年金、勞退月退休金、老農津貼等固定帳戶的人直接入帳；登記入帳 1/20～1/24 依身分證尾數分流、1/25 全面開放；ATM 領現 2/15 開放、郵局領現 2/22 開始，領取期限到 8/31。國安基金部分，立法院財政委員會 12/23 初審通過擴大到 1 兆元、刪除向金融機構借款 2,000 億元的限額；基金 11/9 啟動第 10 次護盤。上市櫃市值由 2000 年的 9.24 兆元增到 2026 年底的 143.22 兆元，外資持股比例由 8.4% 升到 47%。</div>
   </div>
   <div class="card">
     <div class="news-title"><span class="cat">金融</span><span class="ntime">01/01 11:20</span>台新銀行併新光銀行、永豐銀行併京城銀行 1/1 生效 ATM 與網銀暫停到 1/2 下午 原新光銀行 ATM 1/3 晚間全面恢復 <a class="ref" href="#src-6361">[6361]</a></div>
     <div class="news-body">工商時報：台新銀行 1/1 04:00 起停機、預計 1/2 14:00 恢復；永豐銀行 1/1 05:00 起停機、預計 1/2 18:00 恢復；原新光銀行實體 ATM 從 12/31 15:20 停到 1/3 22:00，前後 78 小時 40 分。合併後台新銀行全台據點 204 處、總資產約 4.65 兆元，是國銀第七大；永豐銀行國內分行 189 家。銀行代碼原新光 103 改成 812、原京城 054 改成 807，舊帳號緩衝到 2027/12/31。永豐銀行 1/1 在逾 80 家指定分行加開臨櫃提款，每天最多領 12 萬元。兩家銀行的母公司是台新新光金(2887)、永豐金(2890)，名稱與代號為本站加註。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">政策</span><span class="ntime">01/01 10:59</span>總統新年談話：2026 年經濟成長率估 13.28%、出口破 9,000 億美元 2027 年成長率估 6.51% 普發現金 1 萬元農曆年前開始發 <a class="ref" href="#src-6362">[6362]</a><a class="ref" href="#src-6363">[6363]</a></div>
-    <div class="news-body">中央社：賴清德 1/1 發表新年談話、提出六個方向。AI 方面，未來 10 年政府與民間合作投入千億美元，建主權 AI 基礎建設與 2GW 先進算力；今年起每年編 250 億元，協助中小微企業、傳統產業與農業導入 AI。未來 6 年投入 7,602 億元治水，今年中央挹注地方經費約 1 兆 3,579 億元。中央社 10:25 另載：今年人均 GDP 估超過 5 萬美元，社福預算 1.34 兆元；最低工資月薪由 29,500 元調到 30,900 元、時薪由 196 元調到 205 元，軍公教調薪 4%。</div>
   </div>
   <div class="card">
     <div class="news-title"><span class="cat">個股</span><span class="ntime">01/01 10:32</span>台積電(2330) 1/14 法說會 市場看 2027 年資本支出 800～850 億美元 美系外資估 2028 年有機會到 920 億美元 <a class="ref" href="#src-6364">[6364]</a><a class="ref" href="#src-6365">[6365]</a></div>
@@ -441,53 +486,8 @@
     <div class="news-body">經濟日報：永豐投顧認為大盤有機會接近年線、開始測試壓力區，但提醒不要追高。報導列的風險有兩項：中國若以稀土反制美國晶片法案，半導體設備、電機與 AI 伺服器族群壓力較大；甲骨文、OpenAI、軟銀合作案與小型雲端業者若籌資不順、訂單取消或遞延，AI 伺服器二線組裝廠、主機板與被動元件會受影響。立法院財政委員會 12/23 初審通過國安基金可運用資金由 5,000 億元提高到 1 兆元，三讀時間未定；金管會 11/23 起全面禁止平盤以下放空，還沒公布終止日。</div>
   </div>
   <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">01/01 09:57</span>安聯投信：2027 年台股產業輪動加快、個股表現分化 驅動力由評價擴張轉為獲利成長 <a class="ref" href="#src-6367">[6367]</a></div>
-    <div class="news-body">時報資訊：安聯投信基金經理人蕭惠中說，近期反彈的成交量沒有同步放大，指數仍靠大型權值股；資金從全面追 AI 概念股，轉向有實質訂單、獲利成長與技術優勢的公司，矽智財、ABF 載板、資安、網通與光通訊受到關注。2027 年的 AI 投資機會可能從核心算力延伸到基礎設施升級、資安、智慧製造與企業數位轉型；美國利率政策、AI 資本支出與國際政經情勢是變數。台股 12/23 見低點後反彈，12/30 一度回到 39,000 點，封關日又失守。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">美股</span><span class="ntime">01/01 09:42</span>華爾街 65 位分析師看輝達：51 位買進、2 位看空 目標價最高 360 美元、最低 135 美元 12/30 收 136.67 美元 <a class="ref" href="#src-6371">[6371]</a></div>
-    <div class="news-body">自由財經（引外媒報導、Koyfin 彙整，截至 12/30）：平均目標價 231.90 美元，另有 12 位給「持有」。輝達 2027 會計年度第 3 季營收 1,158 億美元、年增 103%，淨利 653 億美元；報導提到 12 月財報確認財務報告內部控制有重大缺失、稱還沒造成財報錯誤，美國證管會、司法部、商務部仍在調查。富國銀行把超微列為 2027 年算力晶片首選之一；美光表示 2027 年 HBM 產能已售完，摩根大通估 2027 年 HBM 平均售價漲 96%。報導另載摩根士丹利估台積電(2330) 2027 年 EPS 148.64 元、維持目標價 3,088 元（本站 12/30 已收錄）。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">國際</span><span class="ntime">01/01 09:17</span>南韓 12 月出口年增 103.3%、1,413 億美元創單月新高 半導體出口 744.5 億美元、年增 258.5% 2026 全年出口增 68.2% <a class="ref" href="#src-6368">[6368]</a><a class="ref" href="#src-6369">[6369]</a></div>
-    <div class="news-body">民視財經網（路透，10:12 更新）：12 月出口連續第 19 個月年增，增幅是 1974 年 1 月以來最大；電腦相關出口增 421.9%，對美國出口增 163%、對中國增 147%、對東南亞增 111%。12 月進口增 39.0% 到 797.2 億美元，單月貿易順差 615.8 億美元。2026 全年出口 1.19 兆美元，增幅是 1973 年以來最大，全年貿易順差 4,048 億美元。東網 12:15 載顯示面板與無線通訊設備出貨下滑，原因是記憶體晶片漲價壓抑需求。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">美股</span><span class="ntime">01/01 06:24</span>美股封關日連 4 黑：道瓊跌 441.73 點收 49,520.78 點 費半跌 1.60% 收 9,339.92 點 標普 500 全年漲 6.14%、2022 年來最小 <a class="ref" href="#src-6334">[6334]</a><a class="ref" href="#src-6335">[6335]</a><a class="ref" href="#src-6336">[6336]</a><a class="ref" href="#src-6337">[6337]</a><a class="ref" href="#src-6338">[6338]</a><a class="ref" href="#src-6339">[6339]</a><a class="ref" href="#src-6340">[6340]</a></div>
-    <div class="news-body">民視新聞網：美伊緊張升溫、公債殖利率攀升、AI 投資疑慮三項利空下，12/31 道瓊跌 0.88%，標普 500 跌 65.83 點（0.90%）收 7,265.61 點，那斯達克跌 236.65 點（0.96%）收 24,493.17 點，費城半導體跌 151.43 點。鉅亨網 06:11 載全年道瓊漲 3.03%、標普 500 漲 6.14%、那斯達克漲 5.38%、費半漲 31.9%，標普 500 月線連四黑是 2011 年來最長；台積電(2330) ADR 收 339.09 美元、跌 0.67%，全年漲 11.58%；輝達全年跌 27.7%、蘋果全年漲 24.1%，美光連跌 9 天。自由財經（Beloud 轉載版）載輝達跌 1.33%、美光跌 2.61%、超微跌 1.41%。火報（Yahoo新聞）05:14 載美元指數全年漲約 9%、比特幣全年跌 44.5%，該篇指數用的是初步收盤值、與各家不同。中央社 06:00、路透（民視財經網 05:42）、三立（鏡週刊 05:44）的收盤數字相同。美股、美債 1/1 休市，1/4 恢復交易。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">國際</span><span class="ntime">01/01 06:12</span>川普考慮再對伊朗動武、稱還沒決定 布蘭特原油收 90.33 美元、漲 7.1% 西德州原油收 80.87 美元、漲 5.9% <a class="ref" href="#src-6341">[6341]</a><a class="ref" href="#src-6342">[6342]</a><a class="ref" href="#src-6343">[6343]</a><a class="ref" href="#src-6344">[6344]</a><a class="ref" href="#src-6334">[6334]</a></div>
-    <div class="news-body">NOWnews今日新聞（綜合 CNBC 等外媒）：白宮傳出考慮對伊朗發動新一輪大規模打擊，五角大廈拒絕評論，伊朗外長稱德黑蘭「已做好戰爭準備」。華爾街見聞（長橋轉載）載西德州原油 2 月期貨漲 4.51 美元、全年漲逾 41%，布蘭特全年漲約 47%，兩者都是 5 年來最大年度漲幅；川普在與以色列記者的通話中說「還沒有作出決定」，12/30 在海湖莊園與國安高層開會；國際能源總署（IEA）估 2027 年供給過剩約每日 250 萬桶。經濟日報 03:24 載伊朗近幾週襲擊荷莫茲海峽、未回應和談提案。民視新聞網 06:24 的收盤數字不同：布蘭特 90.15 美元（漲 6.91%）、西德州 80.64 美元（漲 5.61%）。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">01/01 05:30</span>2026 年上市櫃市值增加逾 34 兆元、單年新高 自由時報估平均每位股民資產增加約 122.5 萬元 <a class="ref" href="#src-6345">[6345]</a></div>
-    <div class="news-body">自由財經：集中市場市值增加 33 兆元、櫃買增加逾 1 兆元；以開戶人數約 1,490 萬人算，平均每人資產增加約 122.5 萬元（2025 年是 83.5 萬元），第一次單年超過百萬元。加權指數從 28,964 點起漲，全年漲 9,871 點、漲幅逾 34%，10 月盤中到過 49,968 點的歷史高點，封關日收 38,835 點。大華銀投信指數量化投資部門主管郭修誠認為 2027 年上半年「基本面有撐、評價面受限」，指數仍有機會上探 5 萬點。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">國際</span><span class="ntime">01/01 04:33</span>10 年期美債殖利率年底收 5.2% 全年升 104 個基點、2022 年來最大 CME FedWatch：1 月升息機率 87.3% <a class="ref" href="#src-6346">[6346]</a><a class="ref" href="#src-6335">[6335]</a><a class="ref" href="#src-6347">[6347]</a></div>
-    <div class="news-body">優分析：2026 年最後交易日單日升 14.4 個基點，是 2001 年以來第一次年底收在 5% 以上；2 年期升到 4.98%。報導列的原因有油價急漲加深通膨疑慮、聯準會 12 月會議紀錄顯示部分官員不排除單次升息超過 1 碼、AI 資料中心與企業和政府發債增加；市場押注 2027 年上半年升息 3 次。鉅亨網 06:11 的寫法不同：10 年期升 13 個基點、是 1999 年來最高的年終收盤，2 年期升 16 個基點到 4.99%。火報（Yahoo新聞）01:15 載盤中 10 年期 5.174%、是 10/14 以來最高。</div>
-  </div>
-  <details class="more"><summary>▾ 更多焦點（再看 5 則）</summary>
-  <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">01/01 03:44</span>13 家投顧估 2027 年台股高點 50,000～57,000 點、中位數 54,000 點 低點中位數 37,000 點 <a class="ref" href="#src-6348">[6348]</a><a class="ref" href="#src-6349">[6349]</a></div>
-    <div class="news-body">經濟日報：統計凱基、永豐、富邦、群益、統一、台新、兆豐、國泰、中信、玉山、宏遠、華南、第一金的預估，高點中位數比封關價 38,835 點高約 39%；低點區間 32,000～48,000 點，中位數比封關價低約 4.7%。報導歸納四個基調是「高點保底54K」「估值壓縮」「瘋牛變慢牛」「高波動」，高點可能落在第 4 季。凱基投顧董事長朱晏民的基本情境用本益比 18 倍；台新投顧策略長黃文清說，聯準會若 3 月確定停止升息，有機會轉守為攻。經濟日報 01:53 載加權指數連漲四年累計 174.7%，2026 年外資賣超 3.5 兆元、自營商賣超 1.77 兆元。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">產業</span><span class="ntime">01/01 03:42</span>永豐投顧黃柏棠：2027 年最看好資安、網通 漲多要留意震盪 中信投顧陳柏州：2026 年超過 300 檔個股贏過大盤 <a class="ref" href="#src-6350">[6350]</a></div>
-    <div class="news-body">經濟日報：永豐投顧總經理黃柏棠提醒記憶體要看報價與訂單成長幅度，已通過客戶驗證的光纖陣列（FAU）廠估 2027 年下半年量產。中國信託證券投顧總經理陳柏州相對看好切入資安的 IC 設計與資安龍頭。報導另列機器人、先進製程、先進封裝、水冷散熱、光通訊／CPO；文中沒有點名個股。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">台股</span><span class="ntime">01/01 03:42</span>統一投顧黎方國：外資 2020 年以來累計賣超 6.7 兆元 2027 年上市櫃獲利估成長約 25% 法人看外資 1 月有望回流 <a class="ref" href="#src-6351">[6351]</a></div>
-    <div class="news-body">經濟日報：外資 2026 年賣超台股 3.5 兆元、是歷年最大。統一投顧董事長黎方國說，2020 年以來只有 2023 年買超 2,700 多億元；上市櫃 2026 年獲利估 7.5 兆～7.8 兆元，2027 年估 9.5 兆～10 兆元。第一金投顧董事長黃詣庭說台股本益比約 16～17 倍、屬中性，融資餘額約 4,200 億元、與 4 月時相當，1 月上半月有營收、法說會與 CES 展；台積電(2330) 法說會在 1/14。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">個股</span><span class="ntime">01/01 03:33</span>長榮(2603) 年終獎金傳平均約 18 個月、前一年約 10 個月 前三季 EPS 32.77 元 法人估全年超過 50 元 <a class="ref" href="#src-6352">[6352]</a></div>
-    <div class="news-body">經濟日報：航運業界傳出 12/31 發放，部分員工拿到 20 個月；公司表示未證實市場傳聞，發放依營運與個人考績。第 3 季單季 EPS 21.53 元。長榮航(2618) 市場傳出年終平均約 6 個月、與前一年相當，2027 年非主管調薪 2,500 元。</div>
-  </div>
-  <div class="card">
-    <div class="news-title"><span class="cat">產業</span><span class="ntime">01/01 03:00</span>總統府元旦辦國防產業特展、11 家企業參展 海軍無人艇與無人機標案估 2027 年初開標 漢翔(2634) 通過 180 億元聯貸案 <a class="ref" href="#src-6370">[6370]</a></div>
-    <div class="news-body">工商時報：海軍編近 300 億元籌獲 1,320 艘小型自殺無人艇，先釋出 120 艘、預算逾 19.86 億元，業界估有機會 1 月投標、第 1 季或 4 月簽約。另編 359.7 億元籌購 280 架垂直起降無人機，第一次開標只有漢翔一家投標而流標，業界估 2027 年初有機會決標。漢翔 12/31 董事會通過 180 億元銀行聯貸案。報導關鍵字另列台船(2208)、龍德造船(6753)；股票代號為本站加註。</div>
+    <div class="news-title"><span class="cat">台股</span><span class="ntime">01/01 10:00</span>杜金龍維持 2027 年台股上看 53,000 點、認為 5 月有機會挑戰 提醒部分 AI 股 2026 年已見獲利與股價高峰 <a class="ref" href="#src-6389">[6389]</a></div>
+    <div class="news-body">旺得富理財網：加權指數從 2022 年底的 14,137.69 點到 2026 年封關的 38,835.27 點，四年漲 174.69%。杜金龍以 1988～1990 年為例，說台玻(1802)、南亞(1303)、永豐餘(1907) 等傳產股 1988 年先見波段高點，大盤隔年續創高；他認為今年即使大盤再創高，可能只有少數 AI 股強勢。CES 美國時間 1/6～1/9 在拉斯維加斯舉行，焦點是代理式 AI 與地端 AI 運算；聯發科(2454) 與輝達 2026 年 6 月公布 RTX Spark 合作，技嘉(2376) 預告展出個人 AI 工作站，華碩(2357)、微星(2377) 也有相關產品。以上是個人看法，不是券商評等。</div>
   </div>
   </details>
 <!-- ===== /DATA:FOCUS_NEWS ===== -->
@@ -559,6 +559,23 @@
   <details class="srcbox">
   <summary>📎 點開查看本日全部引用來源</summary>
   <ol class="srcs">
+    <li id="src-6373"><a href="https://hk.investing.com/news/cryptocurrency-news/article-1825558" target="_blank" rel="noopener">Investing.com｜比特幣跌破5萬美元關口，2027年加息陰霾持續籠罩（01/01 16:52）</a></li>
+    <li id="src-6374"><a href="https://news.cnyes.com/news/id/6710942" target="_blank" rel="noopener">鉅亨網｜去年輸家能翻身嗎？2027年《巴隆》點名比特幣、黃金、長債與天然氣（01/01 12:51）</a></li>
+    <li id="src-6375"><a href="https://news.cnyes.com/news/id/6711153" target="_blank" rel="noopener">鉅亨網｜台積電稱霸晶圓代工市場！研調估2026年Q4全球每增10美元營收 就有9美元進帳台積電（01/01 16:50）</a></li>
+    <li id="src-6376"><a href="https://www.cna.com.tw/news/afe/202701010160.aspx" target="_blank" rel="noopener">中央社｜探針卡廠Technoprobe入股景美科技　取10%股權（01/01 16:33）</a></li>
+    <li id="src-6377"><a href="https://news.tvbs.com.tw/money/4073945" target="_blank" rel="noopener">TVBS新聞網｜台股2027年元月行情開跑　分析師點名「17檔」個股接棒飆（01/01 16:20）</a></li>
+    <li id="src-6378"><a href="https://www.cna.com.tw/news/aopl/202701010148.aspx" target="_blank" rel="noopener">中央社｜金融時報：2027不致爆AI失業潮　估值修正方為隱憂（01/01 15:34，15:43 更新）</a></li>
+    <li id="src-6379"><a href="https://udn.com/news/story/7251/9975077" target="_blank" rel="noopener">經濟日報（聯合新聞網）｜矽晶圓三雄 兩家去年股價漲逾一倍（01/01 14:53）</a></li>
+    <li id="src-6380"><a href="https://www.cna.com.tw/news/aopl/202701010141.aspx" target="_blank" rel="noopener">中央社｜全球主權基金縮減對美投資　轉向中國及其他亞洲市場（01/01 14:51）</a></li>
+    <li id="src-6381"><a href="https://www.cna.com.tw/news/afe/202701010139.aspx" target="_blank" rel="noopener">中央社｜輝達股價創4年最差表現　華爾街仍看好2027翻身（01/01 14:48，15:00 更新）</a></li>
+    <li id="src-6382"><a href="https://news.cnyes.com/news/id/6710928" target="_blank" rel="noopener">鉅亨網｜輝達創2022年來最差年度表現 華爾街看好2027年強勢反彈（01/01 12:25）</a></li>
+    <li id="src-6383"><a href="https://www.cna.com.tw/news/afe/202701010131.aspx" target="_blank" rel="noopener">中央社｜總統新年談話　工商團體肯定轉型方向籲細分產業需求（01/01 14:29）</a></li>
+    <li id="src-6384"><a href="https://news.cnyes.com/news/id/6711135" target="_blank" rel="noopener">鉅亨網｜〈熱門股〉川湖本週強彈逾一成重振千金氣勢 拚2027上半年新平台放量（01/01 13:23）</a></li>
+    <li id="src-6385"><a href="https://www.cna.com.tw/news/afe/202701010115.aspx" target="_blank" rel="noopener">中央社｜台積電傳調漲先進製程價格　手機晶片廠壓力恐加劇（01/01 12:51，12:55 更新）</a></li>
+    <li id="src-6386"><a href="https://tw.stock.yahoo.com/news/2027%E5%8F%B0%E8%82%A1%E9%A6%96%E6%88%B0%E5%8D%B1%E9%9A%AA-%E5%B7%9D%E6%99%AE%E6%81%90%E5%86%8D%E6%89%93%E4%BC%8A%E6%9C%97-%E5%A4%9C%E7%9B%A4%E5%8F%88%E5%B4%A9509%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BBadr%E6%AE%BA%E4%BD%8E-031728197.html" target="_blank" rel="noopener">Yahoo股市（中時新聞網）｜台股夜盤又崩509點！川普恐再打伊朗 台積電ADR殺低 下周開盤不妙（01/01 11:17）</a></li>
+    <li id="src-6387"><a href="https://ec.ltn.com.tw/article/breakingnews/5689644" target="_blank" rel="noopener">自由財經｜台積電注意！「這大廠」鬆口不排除自建晶圓廠（01/01 11:37）</a></li>
+    <li id="src-6388"><a href="https://news.cnyes.com/news/id/6711080" target="_blank" rel="noopener">鉅亨網｜萬元紅包搶先領！第一批458萬人1/26先入帳 莊翠雲曝5大領取管道時程（01/01 11:30）</a></li>
+    <li id="src-6389"><a href="https://wantrich.chinatimes.com/news/20270101900007-420101" target="_blank" rel="noopener">旺得富理財網｜台股近4年飆漲近175％！杜金龍看5萬3卻揭AI股1隱憂 CES倒數、聯發科迎新戰場（01/01 10:00）</a></li>
     <li id="src-6372"><a href="https://udn.com/news/story/7252/9973824" target="_blank" rel="noopener">經濟日報（聯合新聞網）｜聯亞目標價 大摩從2,850元降至2,000元（12/31 23:58，01/01 01:34 更新）</a></li>
     <li id="src-6356"><a href="https://money.udn.com/money/story/5607/9974915" target="_blank" rel="noopener">經濟日報｜廠務族群評價具上修空間 法人點名優先關注七檔（01/01 13:16）</a></li>
     <li id="src-6357"><a href="https://ec.ltn.com.tw/article/breakingnews/5689687" target="_blank" rel="noopener">自由財經｜台股2027開盤不妙？台指期夜盤重摔 網看下週走勢好兩極（01/01 12:43）</a></li>
@@ -1276,7 +1293,7 @@
     <li id="src-5521"><a href="https://money.udn.com/money/story/123398/9943029" target="_blank" rel="noopener">經濟日報｜高盛喊買台積電：目標價調高至3,500元 樂觀情境上看5,000元（12/16 10:51）</a></li>
     <li id="src-5476"><a href="https://www.chinatimes.com/realtimenews/20261215001856-260410" target="_blank" rel="noopener">時報資訊｜《電零組》1.6T光模塊、摺疊手機及載板助攻 美系外資喊臻鼎值1070元（12/15 10:19）</a></li>
     <li id="src-5485"><a href="https://tw.news.yahoo.com/%E7%87%9F%E6%94%B6%E5%A4%A7%E5%A2%9E%E7%85%A7%E6%A8%A3%E8%A2%AB%E7%A0%8D-%E9%AB%98%E7%9B%9B%E4%B8%8B%E4%BF%AE%E7%8D%B2%E5%88%A9-%E8%81%AF%E9%9B%BB-%E4%B8%96%E7%95%8C%E6%9C%80%E6%96%B0%E7%9B%AE%E6%A8%99%E5%83%B91%E6%AC%A1%E7%9C%8B-190500802.html" target="_blank" rel="noopener">三立新聞網（Yahoo新聞）｜營收大增照樣被砍？高盛下修獲利：聯電、世界最新目標價1次看（12/14 11:05）</a></li>
-    <li id="src-5020"><a href="https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&amp;response=json" target="_blank" rel="noopener">臺灣證券交易所 FMTQIK／MI_MARGN／BFIJ4U_TREND（data/market 自動擷取 01/01 07:10 版，01/01 收盤場讀本機同步副本）：加權指數 38,835.27 點、成交值 5,501 億元、融資餘額 4,218.8 億元（+16.1 億）、大盤融資維持率 159.27%（-0.16）、信用風險戶數 10 戶（維持率不足 7／追繳 1／處分 2，較前日 +3 戶）、全市場擔保維持率 247.42%（-0.85）（資料日均為 12/31）；01/01 元旦休市，沒有新的交易日資料</a></li>
+    <li id="src-5020"><a href="https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261201&amp;response=json" target="_blank" rel="noopener">臺灣證券交易所 FMTQIK／MI_MARGN／BFIJ4U_TREND（data/market 自動擷取 01/01 15:04 版，01/01 盤後場讀本機同步副本）：加權指數 38,835.27 點、成交值 5,501 億元、融資餘額 4,218.8 億元（+16.1 億）、大盤融資維持率 159.27%（-0.16）、信用風險戶數 10 戶（維持率不足 7／追繳 1／處分 2，較前日 +3 戶）、全市場擔保維持率 247.42%（-0.85）（資料日均為 12/31）；01/01 元旦休市，沒有新的交易日資料</a></li>
     <li id="src-5022"><a href="https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261231&amp;type=IND&amp;response=json" target="_blank" rel="noopener">臺灣證券交易所 每日收盤行情 MI_INDEX（自動擷取，資料日 12/31）</a></li>
     <li id="src-5023"><a href="https://news.cnyes.com/news/id/6710487" target="_blank" rel="noopener">費城半導體指數 12/31 收盤 9,339.92 點（-151.43 點，-1.60%，前日 -1.49%）：鉅亨網〈美股盤後〉（01/01 06:11），中央社（經濟日報轉載 01/01 06:00）、民視新聞網（01/01 06:24）、NOWnews（01/01 06:12）、鏡週刊轉載三立新聞網（01/01 05:44）數字相同；data/market 01/01 07:10 版數字相同</a></li>
 </ol>
