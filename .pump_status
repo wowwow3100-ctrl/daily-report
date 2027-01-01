@@ -1,13 +1,13 @@
 {
   "revenue": {
     "kind": "revenue",
-    "ts": "2027-01-01T17:05:03",
-    "fetch": "latest 2026-11 rows 1990 high12 0 changed False\n",
+    "ts": "2027-01-01T20:05:04",
+    "fetch": "mops 2026-12 1 {'L0': 1, 'L1': 0, 'O0': 0, 'O1': 0}\nlatest 2026-12 rows 1 high12 0 changed False\n",
     "status": "nochange"
   },
   "sectors": {
     "kind": "sectors",
-    "ts": "2027-01-01T17:45:00",
+    "ts": "2027-01-01T20:45:02",
     "fetch": "no change 2026-12-31\n",
     "status": "nochange"
   },
@@ -19,13 +19,13 @@
   },
   "material": {
     "kind": "material",
-    "ts": "2027-01-01T17:15:04",
-    "fetch": "wrote 1121 details 3 days 8\n",
-    "status": "pushed"
+    "ts": "2027-01-01T20:15:04",
+    "fetch": "no change 1124\n",
+    "status": "nochange"
   },
   "dbupdate": {
     "kind": "dbupdate",
-    "ts": "2027-01-01T16:20:02",
+    "ts": "2027-01-01T19:20:03",
     "status": "spawned",
     "fetch": "breadth_1000.json date=2026-12-31"
   }
